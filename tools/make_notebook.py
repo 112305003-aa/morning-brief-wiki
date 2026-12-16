@@ -142,7 +142,9 @@ def sh(cmd):
 sh('git config user.name "morning-brief-agent" && git config user.email "morning-brief-agent@users.noreply.github.com"')
 sh(f'git add -A && git commit -qm "daily: {run.today_tw()} 早報與知識庫更新" || echo 沒有新的變更')
 if GH_TOKEN:
-    sh(f"git push -q https://x-access-token:{GH_TOKEN}@github.com/{REPO}.git HEAD:main")
+    url = f"https://x-access-token:{GH_TOKEN}@github.com/{REPO}.git"
+    sh(f"git pull -q --rebase {url} main")       # 先拿回 GitHub Actions 可能推上去的新內容
+    sh(f"git push -q {url} HEAD:main")
     print("✅ 已推送，約 1 分鐘後網站更新：https://112305003-aa.github.io/morning-brief-wiki/")
 """)
 
