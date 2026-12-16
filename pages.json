@@ -1,0 +1,156 @@
+[
+ {
+  "slug": "china-economy",
+  "path": "wiki/topics/china-economy.md",
+  "type": "topic",
+  "title": "中國經濟",
+  "summary": "中國數據、刺激政策、人民幣",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "fed-rates",
+  "path": "wiki/topics/fed-rates.md",
+  "type": "topic",
+  "title": "聯準會與美國利率",
+  "summary": "FOMC 決策、官員談話、降息／升息預期",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "geopolitics",
+  "path": "wiki/topics/geopolitics.md",
+  "type": "topic",
+  "title": "地緣政治與戰爭",
+  "summary": "戰爭、制裁、兩岸與國際衝突",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "oil-energy",
+  "path": "wiki/topics/oil-energy.md",
+  "type": "topic",
+  "title": "油價與能源",
+  "summary": "原油、OPEC+、天然氣",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "semiconductors-ai",
+  "path": "wiki/topics/semiconductors-ai.md",
+  "type": "topic",
+  "title": "半導體與 AI",
+  "summary": "晶片供應鏈、AI 需求、出口管制",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "taiwan-stocks",
+  "path": "wiki/topics/taiwan-stocks.md",
+  "type": "topic",
+  "title": "台股大盤",
+  "summary": "加權指數、外資買賣超、成交量",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "tariffs-trade",
+  "path": "wiki/topics/tariffs-trade.md",
+  "type": "topic",
+  "title": "關稅與貿易",
+  "summary": "美國關稅政策、貿易協議、出口數據",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "treasury-yields",
+  "path": "wiki/topics/treasury-yields.md",
+  "type": "topic",
+  "title": "美債殖利率",
+  "summary": "10 年期與 2 年期殖利率、債市動向",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "tw-central-bank",
+  "path": "wiki/topics/tw-central-bank.md",
+  "type": "topic",
+  "title": "台灣央行與新台幣",
+  "summary": "央行利率、匯率、選擇性信用管制",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "us-inflation",
+  "path": "wiki/topics/us-inflation.md",
+  "type": "topic",
+  "title": "美國通膨",
+  "summary": "CPI、PCE、PPI 與物價預期",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "us-jobs",
+  "path": "wiki/topics/us-jobs.md",
+  "type": "topic",
+  "title": "美國就業",
+  "summary": "非農就業、失業率、初領失業金",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "us-stocks",
+  "path": "wiki/topics/us-stocks.md",
+  "type": "topic",
+  "title": "美股大盤",
+  "summary": "道瓊、標普 500、那斯達克、費半",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "nvidia",
+  "path": "wiki/companies/nvidia.md",
+  "type": "company",
+  "title": "NVIDIA",
+  "summary": "NVIDIA 的重大新聞、財報與事件",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "tsmc",
+  "path": "wiki/companies/tsmc.md",
+  "type": "company",
+  "title": "台積電",
+  "summary": "台積電 的重大新聞、財報與事件",
+  "updated": "-",
+  "news_count": "0",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "log",
+  "path": "wiki/log.md",
+  "type": "meta",
+  "title": "工作日誌",
+  "summary": "Agent 每天做了什麼（只能往後加）"
+ },
+ {
+  "slug": "agents",
+  "path": "AGENTS.md",
+  "type": "meta",
+  "title": "規則手冊（AGENTS.md）",
+  "summary": "每日 Agent 與問答 Agent 都必須遵守的規則；提示詞直接讀取本文件的段落"
+ }
+]

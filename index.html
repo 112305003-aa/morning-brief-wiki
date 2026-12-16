@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>財經早報 Wiki｜會自己長大的台美市場知識庫</title>
+  <meta name="description" content="每天由 AI Agent 整理的台美財經早報，並累積成可追蹤主題演變的知識庫">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><span class="mark">早</span><span><b>財經早報 Wiki</b><small>會自己長大的台美市場知識庫</small></span></a>
+    <nav>
+      <a href="#/" data-nav="home">今日早報</a>
+      <a href="#/briefs" data-nav="briefs">歷史早報</a>
+      <a href="#/topics" data-nav="topics">主題</a>
+      <a href="#/companies" data-nav="companies">公司</a>
+      <a href="#/runs" data-nav="runs">Agent 紀錄</a>
+      <a href="#/p/agents" data-nav="agents">規則手冊</a>
+    </nav>
+    <input id="q" type="search" placeholder="搜尋新聞、主題…" autocomplete="off">
+  </header>
+  <main id="app"><p class="muted">載入中…</p></main>
+  <footer>由 AI Agent 依 <a href="#/p/agents">AGENTS.md</a> 每日整理｜只存標題、連結與 AI 摘要，細節以原文為準｜不構成投資建議</footer>
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/purify.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

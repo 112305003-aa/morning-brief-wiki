@@ -1,0 +1,5 @@
+aisuite[groq]
+feedparser
+gradio
+scikit-learn
+pandas
