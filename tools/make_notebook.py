@@ -26,8 +26,10 @@ md("""
 | 📘 規則手冊 | AGENTS.md |
 
 **使用前準備**：左側 🔑「密鑰」新增兩個 Secret，並打開「筆記本存取權」：
-- `GROQ_API_KEY`：Groq 的 API key（必填）
-- `GH_TOKEN`：GitHub fine-grained token，只給這個 repo 的 Contents 讀寫權限（第 4 部分推回 GitHub 用）
+- `Groq`：Groq 的 API key（必填）
+- `GitHub`：GitHub fine-grained token，只給這個 repo 的 Contents 讀寫權限（第 4 部分推回 GitHub 用）
+
+> 如果你的密鑰名稱不同，改下面「0. 安裝與設定」第二格的名稱即可。
 
 **模型**：aisuite → Groq `openai/gpt-oss-120b`；每日額度用完會自動改用 `gpt-oss-20b`、`llama-3.3-70b-versatile`。
 """)
@@ -45,9 +47,9 @@ if not os.path.exists(DIR):
 """)
 code("""
 from google.colab import userdata
-os.environ["GROQ_API_KEY"] = userdata.get("GROQ_API_KEY")
+os.environ["GROQ_API_KEY"] = userdata.get("Groq")      # ← Colab 密鑰名稱
 try:
-    GH_TOKEN = userdata.get("GH_TOKEN")
+    GH_TOKEN = userdata.get("GitHub")                   # ← Colab 密鑰名稱
 except Exception:
     GH_TOKEN = None
 print("Groq key：", "已設定" if os.environ["GROQ_API_KEY"] else "❌ 沒有設定")
