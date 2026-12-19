@@ -240,11 +240,20 @@ class LLM:
                 if use_json and ("json" in msg.lower() or "response_format" in msg):
                     use_json = False      # 模型回的 JSON 不合法時，改成一般模式再自己解析
                     continue
-                if attempt < 2 and ("500" in msg or "503" in msg or "timeout" in msg.lower()):
-                    time.sleep(5)
+                if "500" in msg or "503" in msg or "UNAVAILABLE" in msg or "overloaded" in msg.lower() or "timeout" in msg.lower():
+                    busy = getattr(self, "_busy_hits", 0) + 1
+                    self._busy_hits = busy
+                    if busy >= 3 and self.i + 1 < len(self.models):   # 這個模型一直忙線，換下一個
+                        self.log(f"   ⚠️ {self.model} 暫時忙線，改用 {self.models[self.i + 1]}")
+                        self.i += 1
+                        self._busy_hits = 0
+                        continue
+                    self.log(f"   ⏳ {self.model} 暫時忙線（{msg[:40]}），10 秒後重試")
+                    time.sleep(10)
                     continue
                 raise
             self._rate_hits = 0
+            self._busy_hits = 0
             text = resp.choices[0].message.content
             usage = getattr(resp, "usage", None)
             self.calls.append({
