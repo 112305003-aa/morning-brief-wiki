@@ -98,6 +98,24 @@ class LLM:
                         self.i += 1
                         continue
                     raise RuntimeError("清單中沒有可用的模型了") from e
+                if "tool_use_failed" in msg or "model called a tool" in msg:
+                    # 模型用了原生工具呼叫格式；錯誤訊息裡有它想呼叫的內容，轉成我們的 JSON 格式
+                    m = re.search(r"failed_generation['\"]?\s*:\s*['\"](.*)['\"]\s*\}\s*\}?\s*$", msg, re.S)
+                    try:
+                        gen = parse_json(m.group(1).encode().decode("unicode_escape") if m and "\\u" in m.group(1) else m.group(1))
+                        name = gen.get("name") or gen.get("action")
+                        args = gen.get("arguments") or gen.get("parameters") or gen.get("args") or {}
+                        if isinstance(args, str):
+                            args = parse_json(args)
+                        if name:
+                            self.calls.append({"task": task, "model": self.model, "seconds": 0,
+                                               "prompt_tokens": None, "completion_tokens": None})
+                            out = {"thought": "（模型以工具呼叫格式回覆，已自動轉換）", "action": name, "args": args}
+                            return out if json_mode else json.dumps(out, ensure_ascii=False)
+                    except Exception:
+                        pass
+                    messages = messages + [{"role": "user", "content": "請不要使用工具呼叫功能，只用純文字輸出 JSON 物件。"}]
+                    continue
                 if "output tokens per minute" in msg or "OTPM" in msg:
                     # 這個模型每分鐘能輸出的量很小：把輸出上限調到限制以內再試
                     m = re.search(r"Limit (\d+), Requested", msg)
