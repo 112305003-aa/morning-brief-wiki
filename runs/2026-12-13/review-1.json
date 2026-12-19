@@ -1,0 +1,13 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "companies/nvidia",
+   "where": "state",
+   "news": "2026-12-05-nvidia-ceo",
+   "sentence": "黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，可能影響 NVIDIA 股價走勢[[2026-12-05-nvidia-ceo]]。",
+   "problem": "引用的 slug 2026-12-05-nvidia-ceo 未在新聞卡中提供，無法驗證內容。",
+   "fix": "刪除或替換為已存在的新聞卡 slug，或提供相應新聞卡以支持此句子。"
+  }
+ ]
+}

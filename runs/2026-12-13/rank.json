@@ -1,0 +1,243 @@
+{
+ "top": [
+  {
+   "id": "nef688e",
+   "title_zh": "美聯儲再次加息並計畫進一步加息",
+   "summary": "美聯儲再次加息並計畫進一步加息",
+   "why": "可能改變利率路徑，影響整體經濟與股市波動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-raises-rates",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n888bda",
+   "title_zh": "美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮",
+   "summary": "美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮",
+   "why": "可能改變美股估值，影響整體市場走勢",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "us-stocks-valuation",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n4d58da",
+   "title_zh": "美股每週5天、每天23小時交易首週成績出爐！輝達、美光領軍夜盤 60%機構投資人沒興趣",
+   "summary": "美股每週5天、每天23小時交易首週成績出爐！輝達、美光領軍夜盤 60%機構投資人沒興趣",
+   "why": "可能帶動美股大盤波動，影響科技股表現",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    }
+   ],
+   "slug": "nvidia-micron-night-trade",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n4ee5f1",
+   "title_zh": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+   "summary": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+   "why": "可能改變利率路徑，影響整體經濟與股市波動",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-hike-prediction",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n1aa6ad",
+   "title_zh": "台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元",
+   "summary": "台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元",
+   "why": "可能推升台積電股價，影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-ai-order",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n7959e8",
+   "title_zh": "Anthropic上市全解析！Claude母公司賺多少？台積電入股原因| 雜誌",
+   "summary": "Anthropic上市全解析！Claude母公司賺多少？台積電入股原因| 雜誌",
+   "why": "可能影響AI股市走勢，台積電股價受關注",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "anthropic-tsmc",
+   "econ": 3,
+   "equity": 4,
+   "score": 7
+  },
+  {
+   "id": "n52dba7",
+   "title_zh": "不是輝達和美光！外媒點名台積電「最該逢低買進」 揭背後必勝關鍵",
+   "summary": "不是輝達和美光！外媒點名台積電「最該逢低買進」 揭背後必勝關鍵",
+   "why": "可能提升台積電股價，影響台股表現",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-buy-low",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n5f8ab9",
+   "title_zh": "外資終止連6賣、三大法人轉買超219億元！台積電撐盤守住3.7萬關",
+   "summary": "外資終止連6賣、三大法人轉買超219億元！台積電撐盤守住3.7萬關",
+   "why": "可能提升台股整體走勢，台積電股價受支撐",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-support",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n2a1542",
+   "title_zh": "台積電赴美投資加碼　根留台灣更要有可檢驗的指標",
+   "summary": "台積電赴美投資加碼　根留台灣更要有可檢驗的指標",
+   "why": "可能提升台積電股價，影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-us-invest",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n4d851b",
+   "title_zh": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+   "summary": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+   "why": "可能影響貿易流向，影響相關產業股價",
+   "status": "fact",
+   "topics": [
+    "tariffs-trade",
+    "china-economy"
+   ],
+   "companies": [],
+   "slug": "canada-india-trade",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  }
+ ],
+ "merged": [
+  [
+   "n4d58da",
+   "n4d58da"
+  ],
+  [
+   "n1aa6ad",
+   "n1aa6ad"
+  ],
+  [
+   "n52dba7",
+   "n52dba7"
+  ],
+  [
+   "n5f8ab9",
+   "n5f8ab9"
+  ],
+  [
+   "n4ee5f1",
+   "n4ee5f1"
+  ],
+  [
+   "n7959e8",
+   "n7959e8"
+  ],
+  [
+   "n2a1542",
+   "n2a1542"
+  ],
+  [
+   "n70cb32",
+   "n70cb32"
+  ],
+  [
+   "n888bda",
+   "n888bda"
+  ],
+  [
+   "n4d851b",
+   "n4d851b"
+  ],
+  [
+   "n5ba218",
+   "n5ba218"
+  ],
+  [
+   "n5fd952",
+   "n5fd952"
+  ]
+ ]
+}

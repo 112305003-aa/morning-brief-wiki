@@ -1,0 +1,21 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-05-us-rate-cut",
+   "sentence": "市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月初加碼調整利率[[2026-12-09-fed-hawkish-rate-hike]]。分析師指出若第四季不再升息，銀行存放利差將持續擴大，進一步壓力美國金融市場[[2026-12-05-us-rate-cut]]。美元因升息預期走強，帶動新台幣小幅上漲，顯示市場對美聯儲政策的敏感度仍高[[2026-12-09-fed-hawkish-us-stocks]]",
+   "problem": "引用了不存在的新聞卡 2026-12-05-us-rate-cut，且句子中提及銀行存放利差擴大及美元走強等細節未在任何新聞卡中得到支持",
+   "fix": "刪除或改寫未被新聞卡支持的細節，並移除對 2026-12-05-us-rate-cut 的引用"
+  },
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-11-29-foreign-buy-tsmc-83b",
+   "sentence": "台積電營收月減，市場預期可能跌破2100元[[2026-12-09-tsmc-revenue-drop]]。分析師指出，除息前買盤縮手仍有填息機會，可能支撐股價短期表現[[2026-12-09-tsmc-dividend-trading]]。然而，外資持續加碼買進，推升股價，顯示投資者對長期成長仍抱持信心[[2026-11-29-foreign-buy-tsmc-83b]]。⚠️ 預期轉變：小摩下調CoWoS需求預測後，市場對台積電未來需求的預期有所調整[[2026-12-18-moodys-cuts-tsmc-demand]]。",
+   "problem": "引用了不存在的新聞卡 2026-11-29-foreign-buy-tsmc-83b 和 2026-12-18-moodys-cuts-tsmc-demand，且提及外資加碼買進及小摩下調需求預測等細節未在任何新聞卡中得到支持",
+   "fix": "刪除或改寫未被新聞卡支持的細節，並移除對 2026-11-29-foreign-buy-tsmc-83b 和 2026-12-18-moodys-cuts-tsmc-demand 的引用"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "top": [
+  {
+   "id": "nfc2014",
+   "title_zh": "美聯儲官員暗示可能再升息一碼",
+   "summary": "通膨升溫，美聯儲官員暗示未來可能再升息一碼",
+   "why": "可能改變美國利率政策，影響總體經濟與股市走勢",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "fed-hint-rate-hike",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "na0db8e",
+   "title_zh": "聯準會與台灣央行升息前景分析",
+   "summary": "合庫首席經濟學家探討美國與台灣央行的升息可能性",
+   "why": "可能影響兩國利率走向，進而改變總體經濟與股市走勢",
+   "status": "opinion",
+   "topics": [
+    "fed-rates",
+    "tw-central-bank"
+   ],
+   "companies": [],
+   "slug": "fed-tw-rate-views",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n72e014",
+   "title_zh": "外資大量買進台積電，金額達83億",
+   "summary": "外資在台積電加碼83億元，並大量買進00981A",
+   "why": "可能推升台積電股價，影響台股權值股表現",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "foreign-buy-tsmc-83b",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "na1fc16",
+   "title_zh": "核心CPI不含能源與商品指標發布",
+   "summary": "美國公布不含能源與商品的核心CPI指標",
+   "why": "可能影響美聯儲利率決策，進而影響經濟與股市",
+   "status": "fact",
+   "topics": [
+    "us-inflation",
+    "fed-rates"
+   ],
+   "companies": [],
+   "slug": "core-cpi-release",
+   "econ": 5,
+   "equity": 2,
+   "score": 7
+  },
+  {
+   "id": "nfbcb82",
+   "title_zh": "全球利率緊縮與國銀存放利差擴大預期",
+   "summary": "央行Q4不升息下，全球利率緊縮將使國銀存放利差進一步擴大",
+   "why": "可能影響金融機構獲利，進而波及股市表現",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "global-rate-tightening",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n038d19",
+   "title_zh": "外資單日買超342億，ETF佔半",
+   "summary": "外資單日買超342億元，最受青睞的十檔ETF佔成交量一半",
+   "why": "可能帶動台股資金流入，提升大盤表現",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "foreign-buy-342b",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "nb5a7b0",
+   "title_zh": "美股持續走強，費半指數早盤上漲2%",
+   "summary": "美股延續上漲勢頭，費半指數早盤上漲2%",
+   "why": "可能提升科技股整體表現，影響美股大盤",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "us-stocks-fortune-semicon",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n94a19e",
+   "title_zh": "油價創新高推動新英格蘭熱泵需求",
+   "summary": "油價創新高提升新英格蘭地區熱泵的銷售需求",
+   "why": "可能刺激相關能源與設備產業的營收，影響股市走勢",
+   "status": "fact",
+   "topics": [
+    "oil-energy"
+   ],
+   "companies": [],
+   "slug": "oil-price-heat-pumps",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n9b8b30",
+   "title_zh": "外資11月賣超創紀錄，AI多頭關鍵揭示",
+   "summary": "外資11月賣超1.12兆創新高，法人指出AI多頭是關鍵",
+   "why": "可能影響外資資金流向與台股走勢，特別是AI相關股票",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "foreign-sell-record-ai",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "na884f6",
+   "title_zh": "CD與國庫券收益率比較，哪個更高？",
+   "summary": "比較CD與國庫券在25,000美元投資下的收益率",
+   "why": "可能影響投資者資金配置，間接影響股市資金流向",
+   "status": "opinion",
+   "topics": [
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "cd-vs-tb-yield",
+   "econ": 1,
+   "equity": 1,
+   "score": 2
+  }
+ ],
+ "merged": [
+  [
+   "n038d19",
+   "n4bc305",
+   "n2a45f7",
+   "n72352e"
+  ],
+  [
+   "n72e014",
+   "n93468a"
+  ],
+  [
+   "na0db8e",
+   "na17912"
+  ],
+  [
+   "na6a1e6",
+   "na1fc16"
+  ],
+  [
+   "nb5a7b0",
+   "nc7c933"
+  ],
+  [
+   "nfbcb82",
+   "n1befa2"
+  ],
+  [
+   "n94a19e",
+   "n391d8a"
+  ],
+  [
+   "na884f6",
+   "na4998c"
+  ],
+  [
+   "nfc2014",
+   "n1befa2"
+  ],
+  [
+   "n9b8b30",
+   "n9a642b"
+  ]
+ ]
+}

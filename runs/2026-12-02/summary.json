@@ -1,0 +1,14 @@
+{
+ "status": "blocked",
+ "candidates": 84,
+ "cards": 9,
+ "pages": 5,
+ "review_rounds": 1,
+ "review_issues": 0,
+ "lint_errors": 2,
+ "models": [
+  "groq:openai/gpt-oss-120b"
+ ],
+ "llm_calls": 4,
+ "tokens": 15863
+}

@@ -1,0 +1,14 @@
+{
+ "status": "published",
+ "candidates": 60,
+ "cards": 9,
+ "pages": 10,
+ "review_rounds": 2,
+ "review_issues": 5,
+ "lint_errors": 0,
+ "models": [
+  "groq:openai/gpt-oss-120b"
+ ],
+ "llm_calls": 7,
+ "tokens": 24565
+}

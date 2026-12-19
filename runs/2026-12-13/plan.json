@@ -1,0 +1,101 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新增美聯儲加息及預期加息資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-fed-raises-rates",
+     "text": "美聯儲再次加息並計畫進一步加息"
+    },
+    {
+     "news": "2026-12-12-fed-hike-prediction",
+     "text": "彭博預測央行周四升息半碼，業界仍保留按兵不動可能性"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股估值與夜盤表現資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-us-stocks-valuation",
+     "text": "美股估值飆至155年罕見高點，聯準會升息重擊市場引發修正疑慮"
+    },
+    {
+     "news": "2026-12-12-nvidia-micron-night-trade",
+     "text": "美股每週5天、每天23小時交易首週成績出爐，輝達、美光領軍夜盤，60%機構投資人沒興趣"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新增台積電AI訂單與Anthropic相關資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-tsmc-ai-order",
+     "text": "台積電AI訂單沒煞車，3奈米、CoWoS產能供不應求，投顧喊目標價3300元"
+    },
+    {
+     "news": "2026-12-12-anthropic-tsmc",
+     "text": "Anthropic上市全解析，Claude母公司賺多少，台積電入股原因"
+    }
+   ]
+  },
+  {
+   "page": "companies/nvidia",
+   "action": "update",
+   "name": "nvidia",
+   "reason": "新增夜盤交易表現資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-nvidia-micron-night-trade",
+     "text": "輝達在夜盤領軍，60%機構投資人沒興趣"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "新增台積電多項交易與投資資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-tsmc-ai-order",
+     "text": "台積電AI訂單沒煞車，3奈米、CoWoS產能供不應求"
+    },
+    {
+     "news": "2026-12-12-tsmc-buy-low",
+     "text": "外媒點名台積電「最該逢低買進」揭背後必勝關鍵"
+    },
+    {
+     "news": "2026-12-12-tsmc-support",
+     "text": "外資終止連6賣、三大法人轉買超219億元，台積電撐盤守住3.7萬關"
+    },
+    {
+     "news": "2026-12-12-tsmc-us-invest",
+     "text": "台積電赴美投資加碼，根留台灣更要有可檢驗的指標"
+    }
+   ]
+  },
+  {
+   "page": "topics/tariffs-trade",
+   "action": "update",
+   "name": "tariffs-trade",
+   "reason": "新增加拿大與印度貿易協議資訊",
+   "timeline": [
+    {
+     "news": "2026-12-12-canada-india-trade",
+     "text": "加拿大與印度宣布貿易協議，將減少或消除近乎所有關稅"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

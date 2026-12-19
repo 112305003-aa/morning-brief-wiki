@@ -1,0 +1,86 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "美聯儲於12月12日再次加息，並暗示未來可能持續加息，市場預期將進一步收緊貨幣政策[[2026-12-12-fed-raises-rates]]。彭博報導預測本週將升息半碼，業界仍保留按兵不動可能性[[2026-12-12-fed-hike-prediction]]。",
+  "timeline": [
+   {
+    "news": "2026-12-12-fed-raises-rates",
+    "text": "美聯儲再次加息並計畫進一步加息"
+   },
+   {
+    "news": "2026-12-12-fed-hike-prediction",
+    "text": "彭博預測央行周四升息半碼，業界仍保留按兵不動可能性"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "美股估值已飆升至155年罕見高點，聯準會升息引發市場修正疑慮[[2026-12-12-us-stocks-valuation]]。同日夜盤交易中，輝達與美光領軍，60%機構投資人未顯興趣[[2026-12-12-nvidia-micron-night-trade]]。",
+  "timeline": [
+   {
+    "news": "2026-12-12-us-stocks-valuation",
+    "text": "美股估值飆至155年罕見高點，聯準會升息重擊市場引發修正疑慮"
+   },
+   {
+    "news": "2026-12-12-nvidia-micron-night-trade",
+    "text": "美股每週5天、每天23小時交易首週成績出爐，輝達、美光領軍夜盤，60%機構投資人沒興趣"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "台積電AI訂單持續強勁，3奈米與CoWoS產能供不應求，投顧目標價上調至3300元[[2026-12-12-tsmc-ai-order]]。",
+  "timeline": [
+   {
+    "news": "2026-12-12-tsmc-ai-order",
+    "text": "台積電AI訂單沒煞車，3奈米、CoWoS產能供不應求，投顧喊目標價3300元"
+   },
+   {
+    "news": "2026-12-12-anthropic-tsmc",
+    "text": "Anthropic上市全解析，Claude母公司賺多少，台積電入股原因"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，可能影響 NVIDIA 股價走勢。",
+  "timeline": [
+   {
+    "news": "2026-12-12-nvidia-micron-night-trade",
+    "text": "輝達在夜盤領軍，60%機構投資人沒興趣"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "外資持續加碼買進台積電，外資買超推升股價，並在AI訂單強勁的背景下加碼投資[[2026-12-12-tsmc-ai-order]]。同時，外媒指出台積電是最該逢低買進的標的[[2026-12-12-tsmc-buy-low]]。",
+  "timeline": [
+   {
+    "news": "2026-12-12-tsmc-ai-order",
+    "text": "台積電AI訂單沒煞車，3奈米、CoWoS產能供不應求"
+   },
+   {
+    "news": "2026-12-12-tsmc-buy-low",
+    "text": "外媒點名台積電「最該逢低買進」揭背後必勝關鍵"
+   },
+   {
+    "news": "2026-12-12-tsmc-support",
+    "text": "外資終止連6賣、三大法人轉買超219億元，台積電撐盤守住3.7萬關"
+   },
+   {
+    "news": "2026-12-12-tsmc-us-invest",
+    "text": "台積電赴美投資加碼，根留台灣更要有可檢驗的指標"
+   }
+  ]
+ },
+ {
+  "page": "topics/tariffs-trade",
+  "state": "加拿大與印度宣布減免或消除近乎所有關稅的貿易協議，將對雙方貿易結構產生重大影響[[2026-12-12-canada-india-trade]]。",
+  "timeline": [
+   {
+    "news": "2026-12-12-canada-india-trade",
+    "text": "加拿大與印度宣布貿易協議，將減少或消除近乎所有關稅"
+   }
+  ]
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-07-fed-rate-hike",
+   "sentence": "市場預期美聯儲12/10將升息1碼，暗示未來仍有加息可能 [[2026-12-07-fed-rate-hike]]。",
+   "problem": "The referenced article is a fact report, not an expectation. The sentence treats it as an expectation.",
+   "fix": "Rewrite as: \"市場預期美聯儲12/10將升息1碼，根據報導暗示未來仍有加息可能 [[2026-12-07-fed-rate-hike]]。\""
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-11-30-christmas-market-fed-rate-forecast",
+   "sentence": "此前市場預期聖誕節前後再度升息 [[2026-11-30-christmas-market-fed-rate-forecast]]。",
+   "problem": "The slug [[2026-11-30-christmas-market-fed-rate-forecast]] does not exist in the provided news cards.",
+   "fix": "Remove the reference or add the missing news card."
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "timeline",
+   "news": "2026-12-07-fed-rate-hike",
+   "text": "聯準會升息關鍵利率，暗示將再加息",
+   "problem": "The article is a fact report; the text implies an expectation.",
+   "fix": "Change to: \"聯準會升息關鍵利率，報導指出可能再加息\""
+  }
+ ]
+}

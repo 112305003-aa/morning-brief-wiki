@@ -1,0 +1,34 @@
+---
+title: 台股血崩2077點！達人甩出2大應對策略：先求存活再談賺
+type: news
+date: 2026-12-05
+source: Yahoo股市
+url: https://news.google.com/rss/articles/CBMi4AJBVV95cUxObndCSFY3ZEcwT2ZwWkNyZVhtdVY2WHc5Y1ZZUWlQeWhxam9lbzlkMWFJUlJuT3huWGlHNVdiVEswdC1yODU1VWNnNEk5V3hqeElwZEtNLURpSUc1MG4tM1VRUl83UVVRUzUtODUyeUphbmIzbUx3VXF4eHhCVjIyZ21JdWNIdzkteF8ySkM5cUpBdURUX0JvbkQ3ZWZIWWJTTDV4YmdJRWx5aEE1dHhzZVlKYWtUbmdMb1UxTEd4Y1AzTFZfaGN3QVJaWXVpQ25NMlE0Y1FJWmJ2QjU3NHVkUGxCLWU4dVJ6dDdrMTVWTFJOOEprVV90Z3R6Wm95Z2xrRjJmX25mamprWkIyZGg5eG1MR3hGb180YlNvUjAzWkIzaUozVzBqQUNMY2VlNmZXSEEtR240eEdXakRJSm1OMVpSZFpOYjQ2RVhvY0tiYVpWTWhwWmZYcmZTYzBSWDJq?oc=5
+status: fact
+econ: 3
+equity: 5
+score: 8
+rank: 1
+topics: [taiwan-stocks]
+companies: []
+summary: 台股跌幅達2077點
+---
+
+## 一句話重點
+
+台股跌幅達2077點
+
+## 為什麼重要
+
+可能對台股造成大幅波動
+
+## 原始報導
+
+- 原標題：台股血崩2077點！達人甩出2大應對策略：先求存活再談賺
+- 媒體：Yahoo股市（2026-12-05）
+- 連結：<https://news.google.com/rss/articles/CBMi4AJBVV95cUxObndCSFY3ZEcwT2ZwWkNyZVhtdVY2WHc5Y1ZZUWlQeWhxam9lbzlkMWFJUlJuT3huWGlHNVdiVEswdC1yODU1VWNnNEk5V3hqeElwZEtNLURpSUc1MG4tM1VRUl83UVVRUzUtODUyeUphbmIzbUx3VXF4eHhCVjIyZ21JdWNIdzkteF8ySkM5cUpBdURUX0JvbkQ3ZWZIWWJTTDV4YmdJRWx5aEE1dHhzZVlKYWtUbmdMb1UxTEd4Y1AzTFZfaGN3QVJaWXVpQ25NMlE0Y1FJWmJ2QjU3NHVkUGxCLWU4dVJ6dDdrMTVWTFJOOEprVV90Z3R6Wm95Z2xrRjJmX25mamprWkIyZGg5eG1MR3hGb180YlNvUjAzWkIzaUozVzBqQUNMY2VlNmZXSEEtR240eEdXakRJSm1OMVpSZFpOYjQ2RVhvY0tiYVpWTWhwWmZYcmZTYzBSWDJq?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[taiwan-stocks]]

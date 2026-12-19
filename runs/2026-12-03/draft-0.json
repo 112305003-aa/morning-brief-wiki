@@ -1,0 +1,90 @@
+[
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "截至今日，市場仍預期台積電 CoWoS 需求因輝達與 Google 相關產品供應受限而下降 [[2026-12-18-moodys-cuts-tsmc-demand]]。AI 晶片相關股票持續表現強勁，推升納斯達克指數走高 [[2026-12-18-ai-chip-stocks-rebound]]。",
+  "timeline": [
+   {
+    "news": "2026-12-02-nvidia-bitcoin-market-swing",
+    "text": "比特幣大跌，納斯達克因 Nvidia 表現波動"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "比特幣大跌引發美股波動，分析師指出 Nvidia 股價亦受到此衝擊而出現短線調整 [[2026-12-02-nvidia-bitcoin-market-swing]]。市場仍關注其在 AI 及高效能運算領域的長期需求走向。",
+  "timeline": [
+   {
+    "news": "2026-12-02-nvidia-bitcoin-market-swing",
+    "text": "比特幣大跌，納斯達克因 Nvidia 表現波動"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "台積電 11 月營收預估將突破 5,890 億元，年增逾 60%，市場預期公司營收表現將持續強勁 [[2026-12-02-tsmc-nov-revenue-forecast]]。同時，小摩下調 CoWoS 需求預測，指出供應受限因素仍在 [[2026-12-18-moodys-cuts-tsmc-demand]]。",
+  "timeline": [
+   {
+    "news": "2026-12-02-tsmc-nov-revenue-forecast",
+    "text": "預期台積電 11 月營收將超過 5,890 億元，年增逾 60%"
+   }
+  ]
+ },
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲本月將加息，並於明年初再度加息 [[2026-12-02-fed-raises-rates-dec]]。華爾街券商亦押注 2027 年將再度升息，最早可能於 1 月展開行動 [[2026-12-02-wall-street-2027-rate-hike-bets]]。",
+  "timeline": [
+   {
+    "news": "2026-12-02-fed-raises-rates-dec",
+    "text": "預期美聯儲本月將升息，並於明年初再次升息"
+   },
+   {
+    "news": "2026-12-02-wall-street-2027-rate-hike-bets",
+    "text": "預期華爾街券商押注聯準會 2027 年再加息，多數看 1 月先行動"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "台股指數突破 42,000 點，顯示市場持續看好台灣股市表現 [[2026-12-02-taiwan-stock-42k]]。然而成交量縮減至不到 8 兆元，顯示資金進出節奏趨緩。",
+  "timeline": [
+   {
+    "news": "2026-12-02-taiwan-stock-42k",
+    "text": "台股指數突破 42,000 點，成交量低於 8 兆元"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-jobs",
+  "state": "最新美國就業數據顯示就業市場強勁，進一步推升金價走高 [[2026-12-02-us-jobs-gold-rise]]。同時，私營部門就業增幅低於預期，10 月資料亦被下修，顯示勞動市場仍有不確定因素 [[2026-12-02-us-private-payroll-below-forecast]]。",
+  "timeline": [
+   {
+    "news": "2026-12-02-us-jobs-gold-rise",
+    "text": "美國就業數據強勁，金價上漲"
+   },
+   {
+    "news": "2026-12-02-us-private-payroll-below-forecast",
+    "text": "美國私營部門就業增幅低於預期，10 月資料亦被下修"
+   }
+  ]
+ },
+ {
+  "page": "topics/oil-energy",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-02-oil-prices-fall-us-inventories",
+    "text": "油價因美國庫存上升與中東供應風險緩解而下跌"
+   }
+  ]
+ },
+ {
+  "page": "topics/tw-central-bank",
+  "state": "學者警告若央行明年升息，弱勢族群將面臨更大財務壓力 [[2026-11-30-rate-hike-weak-groups-impact]]。今日新台幣跌破33元，央行於尾盤介入守住32元關口，市場預期央行將持續干預匯率以防止進一步貶值 [[2026-12-02-twd-depreciates-cbank-intervention]]",
+  "timeline": [
+   {
+    "news": "2026-12-02-twd-depreciates-cbank-intervention",
+    "text": "新台幣盤中跌破 33 元，央行於尾盤出手守住 32 元關口"
+   }
+  ]
+ }
+]

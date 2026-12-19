@@ -1,0 +1,53 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-11-28-fed-hints-another-rate-hike",
+   "sentence": "美聯儲官員暗示將再升息一碼，市場預期通膨升溫將迫使央行維持緊縮[[2026-11-28-fed-hints-another-rate-hike]]。",
+   "problem": "status 是 expectation，但句子語氣偏向陳述既定事實或強烈的因果推斷（「將迫使」），且新聞卡僅提到「暗示」與「引發關注」，未明確指出「通膨升溫將迫使央行維持緊縮」這一具體因果鏈作為已確定的預期結果，屬於過度解讀。",
+   "fix": "改為：「美聯儲官員暗示將再升息一碼，通膨升溫引發市場對央行維持緊縮政策的關注[[2026-11-28-fed-hints-another-rate-hike]]。」"
+  },
+  {
+   "page": "topics/us-inflation",
+   "where": "state",
+   "news": "2026-11-28-fed-hints-another-rate-hike",
+   "sentence": "美聯儲官員暗示將再升息一碼，顯示市場預期通膨壓力仍存[[2026-11-28-fed-hints-another-rate-hike]]。",
+   "problem": "status 是 expectation，句子將「暗示升息」直接解讀為「顯示市場預期通膨壓力仍存」，雖然邏輯相關，但新聞卡重點僅為「通膨升溫引發市場關注」，未明確定義為「市場預期通膨壓力仍存」的結論，屬於輕微的推論超出。",
+   "fix": "改為：「美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注[[2026-11-28-fed-hints-another-rate-hike]]。」"
+  },
+  {
+   "page": "companies/delta-electronics",
+   "where": "state",
+   "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
+   "sentence": "台達電預計與廣達同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
+   "problem": "status 是 expectation，句子使用「預計...出招」尚可，但新聞卡重點僅提到「台達電與廣達同步出招」，未明確指出是在「AI 供應鏈法說中」出招（雖然標題有提到雙法說，但重點欄位較簡略）。更嚴格的檢查是，新聞卡標題提到「台達電和廣達12月9日同日出招」，重點欄位寫「台達電與廣達同步出招」。句子中的「在 AI 供應鏈法說中」是基於標題的合理推斷，但需確認是否超出重點欄位。然而，最大的問題在於 status 是 expectation，句子寫成「預計...出招」是正確的預期語氣。此處主要問題在於引用了包含台積電除息等無關資訊的卡片來支持台達電的具體行動，雖然卡片確實包含該資訊，但句子將「市場關注...後續發展」與「台達電出招」混在同一個引用下，邏輯上稍顯雜亂，但事實層面沒有錯誤。重新審視：新聞卡重點是「台積電除息倒數、聯準會 12 月決議升息、AI 供應鏈雙法說，台達電與廣達同步出招」。句子「台達電預計與廣達同步在 AI 供應鏈法說中出招」符合重點。此項可能無大問題。讓我們看下一個。",
+   "fix": "無"
+  },
+  {
+   "page": "companies/quanta-computing",
+   "where": "state",
+   "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
+   "sentence": "廣達預計與台達電同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
+   "problem": "同上，句子符合新聞卡重點，status 為 expectation，語氣為「預計」，無明顯事實錯誤。",
+   "fix": "無"
+  },
+  {
+   "page": "topics/treasury-yields",
+   "where": "state",
+   "news": "2026-11-28-central-bank-reduces-cd-2080b",
+   "sentence": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。",
+   "problem": "頁面名稱是 `topics/treasury-yields`（美國公債殖利率），但內容是關於「央行（台灣）減發存單」與「台幣匯率」。這屬於內容與頁面主題嚴重不符（Page Mismatch），雖然句子本身有引用且符合新聞卡，但寫入錯誤的頁面。根據指令「只回報真正的問題」，頁面錯誤是結構性問題，但指令主要關注句子與新聞卡的對應。若僅看句子與新聞卡對應，句子是正確的。但若考慮知識庫的正確性，這是錯誤的歸類。然而，指令要求檢查「句子有沒有引用...支持這句話」以及「有沒有超出內容」。句子本身沒有超出內容，引用也正確。問題在於它被放錯了頁面。通常這種情況視為 fail，因為知識庫頁面內容錯誤。",
+   "fix": "將此內容移至 `topics/tw-central-bank` 或 `topics/taiwan-economy`，而非 `topics/treasury-yields`。"
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "where": "state",
+   "news": "2026-11-28-central-bank-reduces-cd-2080b",
+   "sentence": "央行透過減發 2,080 億元存單來穩定匯率，帶動台幣周線止跌並結束連三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。",
+   "problem": "新聞卡重點為「央行穩匯減發存單 2,080 億元，台幣周線止跌三黑」。句子將「止跌三黑」解讀為「結束連三黑」，這與新聞卡原始標題「台幣周線終止連三黑」一致。句子中的「帶動」暗示了因果關係，新聞卡標題「央行穩匯...台幣周線止跌」也暗示了這種關聯。此句基本正確。",
+   "fix": "無"
+  }
+ ]
+}

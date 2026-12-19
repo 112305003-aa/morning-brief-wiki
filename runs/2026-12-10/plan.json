@@ -1,0 +1,145 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新增美聯儲升息相關新聞",
+   "timeline": [
+    {
+     "news": "2026-12-09-fed-hawkish-rate-hike",
+     "text": "美聯儲鷹式升息，台灣央行面臨壓力"
+    },
+    {
+     "news": "2026-12-09-fed-hawkish-us-stocks",
+     "text": "Fed升息，美光股價飆升11%"
+    },
+    {
+     "news": "2026-12-09-fed-hike-us-taiwan",
+     "text": "Fed升息1碼，美光股價飆升11%，台積電ADR漲1.12%"
+    },
+    {
+     "news": "2026-12-09-fed-fomc-meeting",
+     "text": "美聯儲12/8-9 FOMC會議"
+    },
+    {
+     "news": "2026-12-09-cpi-3-7",
+     "text": "美國消費者物價指數 3.7%"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "新增台股相關新聞",
+   "timeline": [
+    {
+     "news": "2026-12-09-fed-hawkish-rate-hike",
+     "text": "台灣央行面臨升息壓力"
+    },
+    {
+     "news": "2026-12-09-fed-hike-us-taiwan",
+     "text": "台積電ADR漲1.12%"
+    },
+    {
+     "news": "2026-12-09-taiwan-stock-crash",
+     "text": "台股重挫2100點，陳嘉偉揭4隱憂"
+    },
+    {
+     "news": "2026-12-09-tsmc-revenue-drop",
+     "text": "台積電營收月減，可能跌破2100元"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-impact",
+     "text": "台積電除息，台股開盤預計蒸發逾55點"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-trading",
+     "text": "台積電除息前買盤縮手，仍有填息機會"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股相關新聞",
+   "timeline": [
+    {
+     "news": "2026-12-09-fed-hawkish-us-stocks",
+     "text": "Fed升息，美光股價飆升11%"
+    },
+    {
+     "news": "2026-12-09-fed-hike-us-taiwan",
+     "text": "美光股價飆升11%"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新增半導體與 AI 相關新聞",
+   "timeline": [
+    {
+     "news": "2026-12-09-tsmc-revenue-drop",
+     "text": "台積電營收月減，可能跌破2100元"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-impact",
+     "text": "台積電除息，台股開盤預計蒸發逾55點"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-trading",
+     "text": "台積電除息前買盤縮手，仍有填息機會"
+    }
+   ]
+  },
+  {
+   "page": "topics/oil-energy",
+   "action": "update",
+   "name": "oil-energy",
+   "reason": "新增油價相關新聞",
+   "timeline": [
+    {
+     "news": "2026-12-09-oil-price-rise",
+     "text": "油價升高，因油輪攻擊"
+    }
+   ]
+  },
+  {
+   "page": "companies/nvidia",
+   "action": "update",
+   "name": "nvidia",
+   "reason": "更新 NVIDIA 股價波動",
+   "timeline": [
+    {
+     "news": "2026-12-09-fed-hawkish-us-stocks",
+     "text": "Fed升息，美光股價飆升11%"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "更新台積電營收與除息資訊",
+   "timeline": [
+    {
+     "news": "2026-12-09-tsmc-revenue-drop",
+     "text": "台積電營收月減，可能跌破2100元"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-impact",
+     "text": "台積電除息，台股開盤預計蒸發逾55點"
+    },
+    {
+     "news": "2026-12-09-tsmc-dividend-trading",
+     "text": "台積電除息前買盤縮手，仍有填息機會"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

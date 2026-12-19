@@ -1,0 +1,101 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-12-fed-raises-rates",
+   "sentence": "此前美聯儲已於12月12日再次加息，並暗示未來可能持續收緊貨幣政策[[2026-12-12-fed-raises-rates]]。",
+   "problem": "引用的新聞卡 slug `2026-12-12-fed-raises-rates` 不在提供的今日新聞卡列表中，屬於無效引用或超出範圍的內容。",
+   "fix": "刪除該句子，或僅保留有今日新聞卡支持的內容。"
+  },
+  {
+   "page": "topics/us-inflation",
+   "where": "state",
+   "news": "2026-11-29-core-cpi-release",
+   "sentence": "此前核心CPI指標顯示通膨壓力仍在，市場持續關注美國通膨走勢[[2026-11-29-core-cpi-release]]。",
+   "problem": "引用的新聞卡 slug `2026-11-29-core-cpi-release` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-12-12-us-stocks-valuation",
+   "sentence": "此前美股估值已飆升至155年罕見高點，聯準會升息引發市場修正疑慮[[2026-12-12-us-stocks-valuation]]。",
+   "problem": "引用的新聞卡 slug `2026-12-12-us-stocks-valuation` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "companies/nvidia",
+   "where": "state",
+   "news": "2026-12-12-nvidia-micron-night-trade",
+   "sentence": "此前輝達在夜盤領軍，但60%機構投資人沒興趣[[2026-12-12-nvidia-micron-night-trade]]。",
+   "problem": "引用的新聞卡 slug `2026-12-12-nvidia-micron-night-trade` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-10-taiwan-stock-3w9",
+   "sentence": "此前台股曾大幅下跌，外資再砍82億，三大法人賣超74.92億元[[2026-12-10-taiwan-stock-3w9]]。",
+   "problem": "引用的新聞卡 slug `2026-12-10-taiwan-stock-3w9` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-12-tsmc-ai-order",
+   "sentence": "台積電 AI 訂單依然強勁，3 奈米與 CoWoS 產能供不應求，投顧目標價上調至 3300 元[[2026-12-12-tsmc-ai-order]]。",
+   "problem": "引用的新聞卡 slug `2026-12-12-tsmc-ai-order` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-12-12-tsmc-ai-order",
+   "sentence": "外資持續加碼買進台積電，並在 AI 訂單強勁的背景下加碼投資[[2026-12-12-tsmc-ai-order]]。",
+   "problem": "引用的新聞卡 slug `2026-12-12-tsmc-ai-order` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/oil-energy",
+   "where": "state",
+   "news": "2026-12-18-oil-price-raises-on-attacks",
+   "sentence": "受中東油輪襲擊影響，油價預計本週上漲[[2026-12-18-oil-price-raises-on-attacks]]。",
+   "problem": "引用的新聞卡 slug `2026-12-18-oil-price-raises-on-attacks` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/oil-energy",
+   "where": "state",
+   "news": "2026-11-29-oil-price-heat-pumps",
+   "sentence": "此前油價創新高曾推動新英格蘭熱泵需求[[2026-11-29-oil-price-heat-pumps]]。",
+   "problem": "引用的新聞卡 slug `2026-11-29-oil-price-heat-pumps` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/treasury-yields",
+   "where": "state",
+   "news": "2026-11-29-cd-vs-tb-yield",
+   "sentence": "分析師認為 CD 與國庫券的收益率比較仍具吸引力，投資者可依需求選擇較佳工具[[2026-11-29-cd-vs-tb-yield]]。",
+   "problem": "引用的新聞卡 slug `2026-11-29-cd-vs-tb-yield` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/treasury-yields",
+   "where": "state",
+   "news": "2026-11-29-global-rate-tightening",
+   "sentence": "市場預期全球利率緊縮將持續，使國銀存放利差進一步擴大[[2026-11-29-global-rate-tightening]]。",
+   "problem": "引用的新聞卡 slug `2026-11-29-global-rate-tightening` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "where": "state",
+   "news": "2026-11-30-rate-hike-weak-groups-impact",
+   "sentence": "學者認為若央行明年升息，弱勢族群將面臨更大財務壓力[[2026-11-30-rate-hike-weak-groups-impact]]。",
+   "problem": "引用的新聞卡 slug `2026-11-30-rate-hike-weak-groups-impact` 不在提供的今日新聞卡列表中，屬於無效引用。",
+   "fix": "刪除該句子。"
+  }
+ ]
+}

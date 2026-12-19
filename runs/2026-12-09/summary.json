@@ -1,0 +1,14 @@
+{
+ "status": "skipped",
+ "candidates": 83,
+ "cards": 0,
+ "pages": 0,
+ "review_rounds": 0,
+ "review_issues": 0,
+ "lint_errors": 0,
+ "models": [
+  "groq:openai/gpt-oss-20b"
+ ],
+ "llm_calls": 2,
+ "tokens": 9661
+}

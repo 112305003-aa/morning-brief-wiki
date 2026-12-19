@@ -1,0 +1,34 @@
+---
+title: 美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211
+type: news
+date: 2026-12-10
+source: 永豐金證券
+url: https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5
+status: fact
+econ: 4
+equity: 4
+score: 8
+rank: 4
+topics: [us-stocks, us-inflation, semiconductors-ai]
+companies: []
+summary: 美股四大指數收黑
+---
+
+## 一句話重點
+
+美股四大指數收黑
+
+## 為什麼重要
+
+可能影響美股整體走勢
+
+## 原始報導
+
+- 原標題：美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211｜豐雲學堂 2026 年 12 月
+- 媒體：永豐金證券（2026-12-10）
+- 連結：<https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[us-stocks]]、[[us-inflation]]、[[semiconductors-ai]]

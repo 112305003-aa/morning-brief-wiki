@@ -1,0 +1,77 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-04-fed-expected-rate-hike",
+   "sentence": "市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月加息一次[[2026-12-04-fed-expected-rate-hike]]。",
+   "problem": "引用的新聞卡標題為『聯準會預計12月加息，投資者需調整投資策略』，並未說明聖誕節前後是否會再升息，且句子中加入了『聖誕節前後再度升息』的內容未在新聞卡中支持。",
+   "fix": "改為『市場預期美聯儲可能在12月加息一次[[2026-12-04-fed-expected-rate-hike]]。』"
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-04-fed-rate-forecast",
+   "sentence": "分析師指出若第四季不再升息，銀行存放利差將持續擴大[[2026-12-04-fed-rate-forecast]]。",
+   "problem": "新聞卡僅提到『聯準會估計升息一碼，市場討論標普500是否能持續上漲』，未提及銀行存放利差或第四季是否升息。",
+   "fix": "改為『分析師指出聯準會估計升息一碼[[2026-12-04-fed-rate-forecast]]，市場討論標普500是否能持續上漲。』"
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-04-fed-expected-rate-hike",
+   "sentence": "美元因升息預期走強，帶動新台幣小幅上漲[[2026-12-04-fed-expected-rate-hike]]。",
+   "problem": "新聞卡未提及美元走強或新台幣上漲。",
+   "fix": "刪除此句或改為僅引用升息預期。"
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-04-tsmc-us-fifth-facility",
+   "sentence": "截至今日，市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降。",
+   "problem": "新聞卡僅提到台積電美國第5廠動土與A14製程，未提及CoWoS需求或輝達、Google。",
+   "fix": "刪除此句或改為『截至今日，市場關注台積電美國第5廠動土。』"
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-04-ai-chip-watchlist",
+   "sentence": "AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲。",
+   "problem": "新聞卡僅說明投資者可關注3家AI晶片股，未提及股票表現或納斯達克指數。",
+   "fix": "改為『AI 晶片相關股票表現強勁[[2026-12-04-ai-chip-watchlist]]。』"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-04-nvidia-adr-drop",
+   "sentence": "外資單日買超342億元，其中ETF佔成交量一半。",
+   "problem": "新聞卡未提及外資買超342億元或ETF成交量。",
+   "fix": "刪除此句或改為僅引用台積電ADR跌超4%。"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-04-tsmc-outflow",
+   "sentence": "外資11月賣超創新高，法人指出AI多頭是關鍵因素。",
+   "problem": "新聞卡未提及外資11月賣超或AI多頭。",
+   "fix": "刪除此句或改為『外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。』"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-12-04-nvidia-adr-drop",
+   "sentence": "美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例。",
+   "problem": "新聞卡未提及美股11月大幅下跌、企業高層抄底或18個月新高。",
+   "fix": "刪除此句或改為『輝達下殺近8%[[2026-12-04-nvidia-adr-drop]]。』"
+  },
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-12-04-tsmc-outflow",
+   "sentence": "外資在台積電加碼83億元，外資買超持續推升股價。",
+   "problem": "新聞卡未提及外資加碼83億元或股價推升。",
+   "fix": "刪除此句或改為『外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。』"
+  }
+ ]
+}

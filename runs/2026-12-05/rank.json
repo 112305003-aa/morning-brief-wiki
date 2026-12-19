@@ -1,0 +1,224 @@
+{
+ "top": [
+  {
+   "id": "n6aa552",
+   "title_zh": "台積電美國第5廠正式動土，A14製程確定赴美亞利桑那布局",
+   "summary": "台積電宣布美國第5廠正式動土，A14製程將在亞利桑那州建設",
+   "why": "可能影響台股半導體板塊及美股科技股波動",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-us-fifth-facility",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n7c20c0",
+   "title_zh": "聯準會預計12月加息，投資者如何調整投資策略",
+   "summary": "聯準會預計12月加息，投資者需調整投資策略",
+   "why": "可能改變利率路徑，影響整體經濟與股市波動",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-expected-rate-hike",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n4e07a1",
+   "title_zh": "台積電美擴廠寫最大外資紀錄，川普現場喊加碼",
+   "summary": "台積電美國擴廠創最大外資紀錄，川普現場喊加碼",
+   "why": "可能提升台股半導體板塊與美股科技股表現",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-us-expansion-record",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n9b6b14",
+   "title_zh": "美股盤後非農意外爆冷，輝達下殺近8%，台積電ADR跌超4%",
+   "summary": "美股盤後非農意外爆冷，輝達下殺近8%，台積電ADR跌超4%",
+   "why": "可能影響美股科技板塊與台股半導體板塊",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "nvda",
+     "name": "輝達"
+    },
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "nvidia-adr-drop",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n7904ab",
+   "title_zh": "聯準會估升息一碼，標普500還能狂飆？",
+   "summary": "聯準會估計升息一碼，標普500是否能持續上漲？",
+   "why": "可能改變美股市場走勢與投資者情緒",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-rate-forecast",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n4aae7e",
+   "title_zh": "外資又翻空，台積電失血逾154億元，面板雙虎也淪刀下魂",
+   "summary": "外資翻空台積電，失血逾154億元，面板雙虎亦受影響",
+   "why": "可能導致台股科技板塊下跌",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    },
+    {
+     "slug": "panasonic",
+     "name": "松下"
+    },
+    {
+     "slug": "samsung",
+     "name": "三星"
+    }
+   ],
+   "slug": "tsmc-outflow",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n5a3cc7",
+   "title_zh": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+   "summary": "投資者可關注3家AI晶片股，因輝達控制力弱化披露",
+   "why": "可能影響美股科技股與台股半導體板塊",
+   "status": "expectation",
+   "topics": [
+    "semiconductors-ai",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "nvda",
+     "name": "輝達"
+    }
+   ],
+   "slug": "ai-chip-watchlist",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n4e9fe7",
+   "title_zh": "川普稱聯準會主席讚美經濟表現，預期將升息",
+   "summary": "川普稱聯準會主席讚美經濟表現，預期將升息",
+   "why": "可能影響美股市場與利率走勢",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "trump-fed-comments",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n7e8f7c",
+   "title_zh": "銀行搶存單，央行364天期降至1.551%探半年新低",
+   "summary": "銀行搶存單，央行364天期利率降至1.551%",
+   "why": "可能影響金融業利差與台股金融板塊",
+   "status": "fact",
+   "topics": [
+    "tw-central-bank",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "banking-savings-rate-drop",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n6f1d97",
+   "title_zh": "美股盤前費半逆勢大漲，資安類股大幅走強",
+   "summary": "美股盤前費半逆勢大漲，資安類股走強",
+   "why": "可能推動美股科技板塊上漲",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "fce",
+     "name": "費半"
+    }
+   ],
+   "slug": "fce-rally",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n6aa552",
+   "n7c20c0",
+   "n7e8f7c",
+   "n4e07a1",
+   "n4aae7e",
+   "n9b6b14",
+   "n5a3cc7",
+   "n7904ab",
+   "n6f1d97",
+   "n4f5d57",
+   "n4e9fe7"
+  ]
+ ]
+}

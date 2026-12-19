@@ -1,0 +1,153 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新增美聯儲升息事件",
+   "timeline": [
+    {
+     "news": "2026-12-10-fed-hike-1-code",
+     "text": "美聯準會宣布升息一碼"
+    },
+    {
+     "news": "2026-12-10-fed-hike-market-drop",
+     "text": "美股全線大跌"
+    },
+    {
+     "news": "2026-12-10-fed-hike-taiwan-pressure",
+     "text": "台灣央行面臨升息壓力增加"
+    },
+    {
+     "news": "2026-12-10-fed-hike-us-recovery",
+     "text": "Fed鷹派升息，美股尾盤收復跌幅"
+    },
+    {
+     "news": "2026-12-10-fed-hike-tsm-ad",
+     "text": "Fed升息1碼，美光飆11％、費半漲逾3％"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股市場反應",
+   "timeline": [
+    {
+     "news": "2026-12-10-fed-hike-market-drop",
+     "text": "美股全線大跌"
+    },
+    {
+     "news": "2026-12-10-us-stocks-black-1211",
+     "text": "美股四大指數收黑 1211"
+    },
+    {
+     "news": "2026-12-10-fed-hike-us-recovery",
+     "text": "美股尾盤收復跌幅"
+    },
+    {
+     "news": "2026-12-10-fed-hike-tsm-ad",
+     "text": "美股收盤，費半漲逾3％"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-inflation",
+   "action": "update",
+   "name": "us-inflation",
+   "reason": "新增美國通膨相關報導",
+   "timeline": [
+    {
+     "news": "2026-12-10-fed-hike-1-code",
+     "text": "美聯準會升息以抑制通膨"
+    },
+    {
+     "news": "2026-12-10-fed-hike-taiwan-pressure",
+     "text": "美國通膨壓力影響台灣央行政策"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "新增台股大盤跌幅與外資流出",
+   "timeline": [
+    {
+     "news": "2026-12-10-taiwan-stock-crash",
+     "text": "台股大盤失守37,000點"
+    },
+    {
+     "news": "2026-12-10-taiwan-stock-3w9",
+     "text": "台股失守3萬9關，外資再砍82億"
+    },
+    {
+     "news": "2026-12-10-tsm-0050-outflow",
+     "text": "台積電、0050遭外資提款逾3兆"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新增半導體與 AI 股價波動",
+   "timeline": [
+    {
+     "news": "2026-12-10-us-stocks-black-1211",
+     "text": "AI融資疑慮再起，美股四大指數收黑 1211"
+    },
+    {
+     "news": "2026-12-10-fed-hike-us-recovery",
+     "text": "費半漲逾3% 美光飆11%"
+    },
+    {
+     "news": "2026-12-10-fed-hike-tsm-ad",
+     "text": "台積電ADR漲1.12%"
+    },
+    {
+     "news": "2026-12-10-tsm-100-drop",
+     "text": "台積電盤中跌100元"
+    }
+   ]
+  },
+  {
+   "page": "companies/msft",
+   "action": "create",
+   "name": "Microsoft",
+   "reason": "新聞提及費半漲逾3%",
+   "timeline": [
+    {
+     "news": "2026-12-10-fed-hike-us-recovery",
+     "text": "費半漲逾3%"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsm",
+   "action": "create",
+   "name": "tsm",
+   "reason": "已有公司頁，新增外資流出資訊",
+   "timeline": [
+    {
+     "news": "2026-12-10-tsm-0050-outflow",
+     "text": "台積電遭外資提款逾3兆"
+    }
+   ]
+  },
+  {
+   "page": "companies/0050",
+   "action": "create",
+   "name": "0050 ETF",
+   "reason": "新聞提及外資提款逾3兆",
+   "timeline": [
+    {
+     "news": "2026-12-10-tsm-0050-outflow",
+     "text": "0050遭外資提款逾3兆"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

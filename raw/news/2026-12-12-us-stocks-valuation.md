@@ -1,0 +1,34 @@
+---
+title: 美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮
+type: news
+date: 2026-12-12
+source: 商傳媒
+url: https://news.google.com/rss/articles/CBMikwNBVV95cUxQV2NSWnJGMDJnNVNkRzdvd3dnanM5ZXE2NTcyal92VVRReFZqRElWOXQ4Zm1BajQ3N3RBSHRnNi1rRlJnNGk5UlM5NEFsSms0X0pxaWxFWEtzamc5Wm96YW9hdUNCQUpOY09LS3NtU19CbDBvN2dUZTU3UTZqSEpZdnFjcWptOE04Z1h4WDFCNG5PS1ZJTXQ0elFxRkRGSUpvNHVoZUxpS2ZQNTlheHl3TTlINW9fZTlWRjNZUXNWaDUtR0ZKcVFBYWNHdG91ZU5tcTJNZUxobXNPN3p3YVVHR2VqVHhTc3Zsek9yd3FMN3g3bzAzdnRVNXFGWGU2WTRRTDlFYzRQZ3pFTndfT2FIRFNQMDB6SERZaFlRcHlXOXYzYTZlV01IeDRkRnh2OXFVdEV6OFktTHF3R2VNZUlKOWRhYXFuM05DWjl4aEdNM1hRVk5qZUZYUTZrVUpyeUt0SFo3VkdHdEV6VThjVmMzUXZrNVFxNXBCVThaMEY3NFFiSUVDUkUyM0tNaGkzWXpWLTVZ?oc=5
+status: fact
+econ: 5
+equity: 4
+score: 9
+rank: 2
+topics: [fed-rates, us-stocks]
+companies: []
+summary: 美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮
+---
+
+## 一句話重點
+
+美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮
+
+## 為什麼重要
+
+可能改變美股估值，影響整體市場走勢
+
+## 原始報導
+
+- 原標題：美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮
+- 媒體：商傳媒（2026-12-12）
+- 連結：<https://news.google.com/rss/articles/CBMikwNBVV95cUxQV2NSWnJGMDJnNVNkRzdvd3dnanM5ZXE2NTcyal92VVRReFZqRElWOXQ4Zm1BajQ3N3RBSHRnNi1rRlJnNGk5UlM5NEFsSms0X0pxaWxFWEtzamc5Wm96YW9hdUNCQUpOY09LS3NtU19CbDBvN2dUZTU3UTZqSEpZdnFjcWptOE04Z1h4WDFCNG5PS1ZJTXQ0elFxRkRGSUpvNHVoZUxpS2ZQNTlheHl3TTlINW9fZTlWRjNZUXNWaDUtR0ZKcVFBYWNHdG91ZU5tcTJNZUxobXNPN3p3YVVHR2VqVHhTc3Zsek9yd3FMN3g3bzAzdnRVNXFGWGU2WTRRTDlFYzRQZ3pFTndfT2FIRFNQMDB6SERZaFlRcHlXOXYzYTZlV01IeDRkRnh2OXFVdEV6OFktTHF3R2VNZUlKOWRhYXFuM05DWjl4aEdNM1hRVk5qZUZYUTZrVUpyeUt0SFo3VkdHdEV6VThjVmMzUXZrNVFxNXBCVThaMEY3NFFiSUVDUkUyM0tNaGkzWXpWLTVZ?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[fed-rates]]、[[us-stocks]]

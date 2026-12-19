@@ -1,0 +1,208 @@
+{
+ "top": [
+  {
+   "id": "nfc2014",
+   "title_zh": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注",
+   "summary": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注",
+   "why": "可能改變利率走向，影響全球經濟與資本市場",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-inflation",
+    "us-jobs"
+   ],
+   "companies": [],
+   "slug": "fed-hints-another-rate-hike",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n1df2a3",
+   "title_zh": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注",
+   "summary": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注",
+   "why": "可能帶動 AI 晶片產業股價大幅波動，影響美股與台股權值股",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "Nvidia"
+    }
+   ],
+   "slug": "nvidia-ai-stock-rally",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n237852",
+   "title_zh": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策",
+   "summary": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策",
+   "why": "可能影響聯儲利率決策，進而波及全球資金成本",
+   "status": "expectation",
+   "topics": [
+    "us-jobs",
+    "fed-rates",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "us-job-growth-feds-watch",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n13481e",
+   "title_zh": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動",
+   "summary": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動",
+   "why": "可能帶動台股大幅上漲，影響本地市場情緒與資金流向",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-surge-ai-funds",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "ndaecbe",
+   "title_zh": "台積電除息倒數、聯準會 12 月決議升息、AI 供應鏈雙法說，台達電與廣達同步出招",
+   "summary": "台積電除息倒數、聯準會 12 月決議升息、AI 供應鏈雙法說，台達電與廣達同步出招",
+   "why": "可能同時影響台股除息節點與美國利率走向，帶動相關產業股價波動",
+   "status": "expectation",
+   "topics": [
+    "taiwan-stocks",
+    "fed-rates",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    },
+    {
+     "slug": "delta-electronics",
+     "name": "台達電"
+    },
+    {
+     "slug": "quanta-computing",
+     "name": "廣達"
+    }
+   ],
+   "slug": "tsmc-dividend-fed-rate-ai",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "nbbc8c6",
+   "title_zh": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅",
+   "summary": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅",
+   "why": "可能影響能源供給與通膨走向，進而衝擊股市與匯率",
+   "status": "expectation",
+   "topics": [
+    "oil-energy",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "oil-prices-wait-opec-decision",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "nd81031",
+   "title_zh": "外資賣超 3.5 兆台股，集中在兩檔重點標的",
+   "summary": "外資賣超 3.5 兆台股，集中在兩檔重點標的",
+   "why": "可能導致台股資金外流，影響市場流動性與股價走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "foreign-selloff-taiwan-stocks",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n53aa3b",
+   "title_zh": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產",
+   "summary": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產",
+   "why": "可能提升台積電在先進製程的競爭力，影響半導體產業股價",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-a14-ready-2028",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "n89b0f7",
+   "title_zh": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑",
+   "summary": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑",
+   "why": "可能影響台幣匯率與資金成本，對本地經濟有一定衝擊",
+   "status": "fact",
+   "topics": [
+    "tw-central-bank",
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "central-bank-reduces-cd-2080b",
+   "econ": 3,
+   "equity": 1,
+   "score": 4
+  }
+ ],
+ "merged": [
+  [
+   "31",
+   "35",
+   "77"
+  ],
+  [
+   "61",
+   "62",
+   "66"
+  ],
+  [
+   "49",
+   "51",
+   "54"
+  ],
+  [
+   "55",
+   "58",
+   "59"
+  ],
+  [
+   "1",
+   "5",
+   "11"
+  ],
+  [
+   "19",
+   "20",
+   "21",
+   "22",
+   "24"
+  ]
+ ]
+}

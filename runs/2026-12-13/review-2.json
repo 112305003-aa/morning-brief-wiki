@@ -1,0 +1,13 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-12-12-tsmc-ai-order",
+   "sentence": "外資持續加碼買進台積電，外資買超推升股價，並在AI訂單強勁的背景下加碼投資[[2026-12-12-tsmc-ai-order]]。",
+   "problem": "The referenced news only reports AI orders and supply constraints; it does not mention external investors buying or stock price support. The sentence adds unsupported claims.",
+   "fix": "Remove the unsupported claims or add a separate sentence citing a news card that actually reports external investment activity."
+  }
+ ]
+}

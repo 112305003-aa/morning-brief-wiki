@@ -1,0 +1,34 @@
+---
+title: 美聯儲官員暗示可能再升息一碼
+type: news
+date: 2026-11-29
+source: 商傳媒
+url: https://news.google.com/rss/articles/CBMi6wJBVV95cUxNaXVxM3kyUlBUZW8xYTF3eHhnZUV2VnN6NlZQYVFXOHpybGloMVVHTkdyTHZ6VWdGU05vRkhtTnBwci02S2tKVVlWbnAwc3dXdDk0ZEktRDBQWmFYcHRkNDAtZ2NIS2Z4Qm5kUkR5Mjl4WE9BM29jbHU4aktIcXc5SkVFZFRVaHc1aWt3RjZvdVp5QlRyRVU5XzNzdEpDOXZNblFhQ2FpdjVSdlNMZTdodjFLczd3d3UyeXFRXzE4ZzVLb0NveFJRcUx2SHNGU2M3NHYwUHpRYjFUTjE5ZzZCU0pPLW5USUVnWldFT2trOUZGU2c3bWY5aE9EVG1panRubnhBckJqU3FCdTF3ZllpbnlNUldJZkprNHRKQm93Rndyc0plbGZRcl9tRFVWZWNyUHluZDB0LVBsUmdtblg3NDJaNHBpZUowVm1CQ2VwbEhMVGNFN05MTTQ4NjhNSVBEOUtNM3hwSVBDWjA?oc=5
+status: expectation
+econ: 5
+equity: 3
+score: 8
+rank: 1
+topics: [fed-rates, us-inflation]
+companies: []
+summary: 通膨升溫，美聯儲官員暗示未來可能再升息一碼
+---
+
+## 一句話重點
+
+通膨升溫，美聯儲官員暗示未來可能再升息一碼
+
+## 為什麼重要
+
+可能改變美國利率政策，影響總體經濟與股市走勢
+
+## 原始報導
+
+- 原標題：通膨升溫擴散 美國聯準會官員噤聲前暗示升息一碼
+- 媒體：商傳媒（2026-11-29）
+- 連結：<https://news.google.com/rss/articles/CBMi6wJBVV95cUxNaXVxM3kyUlBUZW8xYTF3eHhnZUV2VnN6NlZQYVFXOHpybGloMVVHTkdyTHZ6VWdGU05vRkhtTnBwci02S2tKVVlWbnAwc3dXdDk0ZEktRDBQWmFYcHRkNDAtZ2NIS2Z4Qm5kUkR5Mjl4WE9BM29jbHU4aktIcXc5SkVFZFRVaHc1aWt3RjZvdVp5QlRyRVU5XzNzdEpDOXZNblFhQ2FpdjVSdlNMZTdodjFLczd3d3UyeXFRXzE4ZzVLb0NveFJRcUx2SHNGU2M3NHYwUHpRYjFUTjE5ZzZCU0pPLW5USUVnWldFT2trOUZGU2c3bWY5aE9EVG1panRubnhBckJqU3FCdTF3ZllpbnlNUldJZkprNHRKQm93Rndyc0plbGZRcl9tRFVWZWNyUHluZDB0LVBsUmdtblg3NDJaNHBpZUowVm1CQ2VwbEhMVGNFN05MTTQ4NjhNSVBEOUtNM3hwSVBDWjA?oc=5>
+- 性質：預期／預測
+
+## 寫進了哪些頁面
+
+[[fed-rates]]、[[us-inflation]]

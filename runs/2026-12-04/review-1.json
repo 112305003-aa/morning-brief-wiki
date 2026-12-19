@@ -1,0 +1,13 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/tsmc",
+   "where": "state",
+   "news": "2026-11-29-foreign-buy-tsmc-83b",
+   "sentence": "⚠️ 預期轉變：先前外資加碼83億元的正面預期已被外資持股下降所取代[[2026-11-29-foreign-buy-tsmc-83b]]。",
+   "problem": "引用了不存在的新聞 slug，且未在新聞卡中提供相關資訊。",
+   "fix": "刪除或替換為正確存在的 slug，例如使用 [[2026-12-03-tsmc-foreign-holdings-drop]]，或移除該句子。"
+  }
+ ]
+}

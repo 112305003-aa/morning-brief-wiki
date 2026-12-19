@@ -1,0 +1,190 @@
+{
+ "top": [
+  {
+   "id": "n689ce8",
+   "title_zh": "聯準會利率決策12/10公布！FOMC升息1碼機率、點陣圖與台股影響",
+   "summary": "聯準會12/10公布利率決策，FOMC升息1碼機率，點陣圖與台股影響",
+   "why": "可能因利率升息影響台股與美股波動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-decision-impacts",
+   "econ": 5,
+   "equity": 5,
+   "score": 10
+  },
+  {
+   "id": "n4872a7",
+   "title_zh": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+   "summary": "聯準會升息關鍵利率，暗示將再加息，儘管川普施壓",
+   "why": "可能改變美國利率路徑，影響全球金融市場與股市",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-rate-hike",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "nefbc0e",
+   "title_zh": "台積電收史上第3大跌點 台股重挫2077點失守39000點",
+   "summary": "台積電股價跌至史上第三大跌點，台股跌至2077點，失守39000點",
+   "why": "可能因台積電跌幅帶動台股整體下跌",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-third-largest-drop",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n3f22aa",
+   "title_zh": "緊縮潮再起？超級央行周登場 美國、加拿大、紐西蘭料接力升息",
+   "summary": "美國、加拿大、紐西蘭等央行接力升息，緊縮潮再起",
+   "why": "可能影響全球資金流向與股市波動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "super-central-banks-rate-hike",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n9d0d8a",
+   "title_zh": "台積電陷2100元保衛戰！遭黃仁勳、馬斯克夾擊 分析師：小心越撿越煩惱",
+   "summary": "台積電股價跌至2100元，遭黃仁勳與馬斯克夾擊",
+   "why": "可能因高層壓力影響台積電股價，進而影響台股",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-2100-attack",
+   "econ": 3,
+   "equity": 4,
+   "score": 7
+  },
+  {
+   "id": "n618bee",
+   "title_zh": "央行決議倒數9天！利率凍漲、房貸鬆綁兩大利多受矚目",
+   "summary": "央行決議倒數9天，利率凍漲、房貸鬆綁成焦點",
+   "why": "可能影響台灣金融市場與房市，進而影響股市與經濟",
+   "status": "fact",
+   "topics": [
+    "tw-central-bank",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-central-bank-decision",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n94b6ac",
+   "title_zh": "澳洲央行利率連凍維持4.85% 市場押注提前降息",
+   "summary": "澳洲央行利率連續凍結於4.85%，市場預期提前降息",
+   "why": "可能影響全球金融市場與貨幣政策走向",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "australia-rate-hold",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n72a452",
+   "title_zh": "靜待Fed決策出爐！ 新台幣連二日量縮盤整、央行守住32字頭",
+   "summary": "等待Fed決策，台幣量縮盤整，央行維持32字頭",
+   "why": "可能因Fed決策影響台幣走勢與台股",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-dollar-fed-anticipation",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n8f56ed",
+   "title_zh": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "summary": "資產經理大量押注美元，意外失業數據可能顛覆貿易",
+   "why": "可能因失業數據影響美元走勢與貿易政策，進而影響股市",
+   "status": "expectation",
+   "topics": [
+    "us-jobs",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "jobs-data-dollar-trade",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n557b11",
+   "title_zh": "台股暴跌2077點後今反彈！陳重銘砸295萬買進「這檔」100張 抗跌關鍵藏在金融股配置",
+   "summary": "台股在跌至2077點後反彈，陳重銘以295萬買進100張某檔金融股",
+   "why": "可能因金融股配置提升市場信心，影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-rebound",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n557b11",
+   "n9c0afd",
+   "nefbc0e",
+   "n9d0d8a",
+   "n618bee",
+   "n94b6ac",
+   "n72a452",
+   "n3f22aa",
+   "n4872a7",
+   "n689ce8",
+   "n8f56ed"
+  ]
+ ]
+}

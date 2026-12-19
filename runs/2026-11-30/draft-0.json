@@ -1,0 +1,88 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲官員暗示可能再升息一碼，進一步收緊貨幣政策 [[2026-11-29-fed-hint-rate-hike]]。分析師指出美國與台灣央行的升息前景相互影響，合庫首席經濟學家認為雙方升息可能同步進行 [[2026-11-29-fed-tw-rate-views]]。此外，全球央行在第四季若不再升息，預計利率緊縮將持續，使國銀存放利差擴大 [[2026-11-29-global-rate-tightening]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-fed-hint-rate-hike",
+    "text": "美聯儲官員暗示未來可能再升息一碼（預期）"
+   },
+   {
+    "news": "2026-11-29-fed-tw-rate-views",
+    "text": "合庫首席經濟學家認為美國與台灣央行可能升息"
+   },
+   {
+    "news": "2026-11-29-global-rate-tightening",
+    "text": "央行若Q4不升息，全球利率緊縮將使國銀存放利差進一步擴大（預期）"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-inflation",
+  "state": "市場持續關注2026年美國通膨走勢，近期核心CPI不含能源與商品指標已公布，顯示通膨壓力仍在 [[2026-11-29-core-cpi-release]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-core-cpi-release",
+    "text": "美國公布不含能源與商品的核心CPI指標"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "外資在台積電加碼83億元，顯示對公司未來表現持正面看法，外資買超持續推升股價 [[2026-11-29-foreign-buy-tsmc-83b]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-foreign-buy-tsmc-83b",
+    "text": "外資在台積電加碼83億元，並大量買進00981A"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "外資單日買超342億元，其中ETF佔成交量一半，顯示資金偏好台灣ETF市場 [[2026-11-29-foreign-buy-342b]]。同時，外資11月賣超創新高，法人指出AI多頭是關鍵因素，顯示資金流向仍受產業題材影響 [[2026-11-29-foreign-sell-record-ai]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-foreign-buy-342b",
+    "text": "外資單日買超342億元，ETF成交量佔一半"
+   },
+   {
+    "news": "2026-11-29-foreign-sell-record-ai",
+    "text": "外資11月賣超1.12兆，法人指出AI多頭是關鍵"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "美股持續走強，費半指數早盤上漲2%，顯示半導體板塊表現亮眼 [[2026-11-29-us-stocks-fortune-semicon]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-us-stocks-fortune-semicon",
+    "text": "美股持續走強，費半指數早盤上漲2%"
+   }
+  ]
+ },
+ {
+  "page": "topics/oil-energy",
+  "state": "油價創新高推動新英格蘭熱泵需求，顯示能源價格上漲正影響相關產業需求 [[2026-11-29-oil-price-heat-pumps]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-oil-price-heat-pumps",
+    "text": "油價創新高提升新英格蘭地區熱泵的銷售需求"
+   }
+  ]
+ },
+ {
+  "page": "topics/treasury-yields",
+  "state": "截至今日，美國 10 年期國債殖利率仍維持在 5% 以下，市場波動有限，顯示債市相對穩定[[2026-12-18-treasury-yields-stable]]。分析師認為 CD 與國庫券的收益率比較仍具吸引力，投資者可依需求選擇較佳工具[[2026-11-29-cd-vs-tb-yield]]。市場預期全球利率緊縮將持續，使國銀存放利差進一步擴大[[2026-11-29-global-rate-tightening]]。",
+  "timeline": [
+   {
+    "news": "2026-11-29-cd-vs-tb-yield",
+    "text": "分析師比較CD與國庫券在25,000美元投資下的收益率，認為哪個更高"
+   },
+   {
+    "news": "2026-11-29-global-rate-tightening",
+    "text": "央行若Q4不升息，全球利率緊縮將使國銀存放利差進一步擴大（預期）"
+   }
+  ]
+ }
+]

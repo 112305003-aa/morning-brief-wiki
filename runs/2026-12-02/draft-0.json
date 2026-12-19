@@ -1,0 +1,68 @@
+[
+ {
+  "page": "topics/us-stocks",
+  "state": "截至12月1日，美股AI相關板塊持續走高，費半指數大漲4.7%，三大指數全數收紅，顯示市場情緒仍偏樂觀[[2026-12-01-us-ai-stocks-rise]][[2026-12-01-us-major-indices-up]]",
+  "timeline": [
+   {
+    "news": "2026-12-01-us-ai-stocks-rise",
+    "text": "AI股持續上漲，費半指數大漲4.7％"
+   },
+   {
+    "news": "2026-12-01-us-major-indices-up",
+    "text": "美股三大指數收紅，費半指數大漲4.7％"
+   }
+  ]
+ },
+ {
+  "page": "topics/fed-rates",
+  "state": "市場仍預期聯準會鷹派立場將抑制金價，金價可能進一步下探[[2026-12-01-fed-hawkish-gold-down]]；同時升息預期支撐美元，使台幣呈現小幅震盪收紅[[2026-12-01-fed-rate-expectation-twd]]；分析師認為升息將對財政前景產生影響[[2026-12-01-interest-rate-fiscal-impact]]",
+  "timeline": [
+   {
+    "news": "2026-12-01-fed-hawkish-gold-down",
+    "text": "聯準會鷹派預期壓制黃金，金價可能進一步下探"
+   },
+   {
+    "news": "2026-12-01-fed-rate-expectation-twd",
+    "text": "聯準會升息預期支撐美元，新台幣震盪收小紅"
+   },
+   {
+    "news": "2026-12-01-interest-rate-fiscal-impact",
+    "text": "分析師認為2026年升息將影響財政前景"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "巴菲特於12月1日斥資41億美元增持台積電，顯示資金持續流入[[2026-12-01-buffett-buys-tsmc]]；美銀則看好台積電在CPO市場的前景，維持目標價3,260元[[2026-12-01-bof-raises-tsmc-target]]",
+  "timeline": [
+   {
+    "news": "2026-12-01-buffett-buys-tsmc",
+    "text": "巴菲特砸41億美元買入台積電"
+   },
+   {
+    "news": "2026-12-01-bof-raises-tsmc-target",
+    "text": "美銀認為台積電攻佔CPO市場，維持目標價3,260元"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-jobs",
+  "state": "12月1日公布的ADP報告顯示，美國私營部門11月新增約76,000個工作，接近市場預期[[2026-12-01-us-private-job-growth]]",
+  "timeline": [
+   {
+    "news": "2026-12-01-us-private-job-growth",
+    "text": "美國私營部門11月新增76,000工作，接近預期"
+   }
+  ]
+ },
+ {
+  "page": "topics/tw-central-bank",
+  "state": "學者持續警告，若央行明年升息，弱勢族群將面臨更大財務壓力[[2026-12-01-taiwan-rate-rise-concern]]",
+  "timeline": [
+   {
+    "news": "2026-12-01-taiwan-rate-rise-concern",
+    "text": "學者警告央行升息將雪上加霜弱勢族群"
+   }
+  ]
+ }
+]

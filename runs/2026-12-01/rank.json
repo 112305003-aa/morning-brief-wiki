@@ -1,0 +1,237 @@
+{
+ "top": [
+  {
+   "id": "n004293",
+   "title_zh": "聖誕行情對決美聯儲升息：美股本月走勢預測",
+   "summary": "探討美股在聖誕節期間受美聯儲升息預期的影響",
+   "why": "可能影響美國股市走勢與投資者情緒",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "christmas-market-fed-rate-forecast",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n798f59",
+   "title_zh": "美股早盤：NVIDIA GTC盛會好消息連發 股價上漲逾2%",
+   "summary": "NVIDIA在GTC大會公布多項新技術，帶動美股半導體指數上漲超過2%",
+   "why": "可能推升AI相關股價，影響美股大盤表現",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    }
+   ],
+   "slug": "nvidia-gtc-boosts-us-stocks",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n0884ff",
+   "title_zh": "10年期美國國債殖利率回升至5%以上",
+   "summary": "10年期美國國債殖利率重新突破5%大關",
+   "why": "可能影響美國整體資金成本與股市估值",
+   "status": "fact",
+   "topics": [
+    "treasury-yields",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "10yr-treasury-yield-above-5",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "ncd2d08",
+   "title_zh": "台積電面臨「記憶體牆」挑戰 AI或改寫代工模式",
+   "summary": "專家解析AI如何改變晶圓代工，台積電需突破記憶體產能瓶頸",
+   "why": "可能影響台積電營收與半導體產業走向",
+   "status": "opinion",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-memory-wall-ai",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n4a9d83",
+   "title_zh": "大摩點名台積電等10檔：半導體修正結束或迎新牛市",
+   "summary": "大摩列出10檔半導體股，認為修正已結束，市場有望進入牛市",
+   "why": "可能帶動台積電及相關半導體股大幅上漲",
+   "status": "opinion",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "damodaran-semiconductor-bull",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n955b19",
+   "title_zh": "MSCI調高台股比重 加權指數盤中升至42194點",
+   "summary": "MSCI提升台股在全球指數的權重，台指盤中突破42194點",
+   "why": "可能提升外資配置，帶動台股上漲",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "msci-raises-taiwan-weight",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "nfbcb82",
+   "title_zh": "全球利率緊縮下央行若Q4不升息，銀行存放利差或擴大",
+   "summary": "在全球利率緊縮環境中，若央行在第四季不再升息，銀行的存放利差可能進一步擴大",
+   "why": "可能影響金融股獲利與市場資金流向",
+   "status": "opinion",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "bank-spread-widen-no-q4-hike",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n7e1326",
+   "title_zh": "聯準會升息預期支撐美元 新台幣小幅上漲",
+   "summary": "因聯準會升息預期美元走強，新台幣收盤小幅上漲",
+   "why": "可能影響台灣匯率與進出口企業成本",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "tw-central-bank"
+   ],
+   "companies": [],
+   "slug": "fed-rate-expectation-usd-twd",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n35d092",
+   "title_zh": "美股11月大幅下跌 企業高層逆勢抄底",
+   "summary": "11月美股重挫，多位企業高層逆勢買進公司股票，創18個月新高比例",
+   "why": "可能顯示機構投資者對市場底部的看法，影響後市走勢",
+   "status": "fact",
+   "topics": [
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "us-stocks-bleed-then-buy",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "n0da5bb",
+   "title_zh": "銀行明年利率上升 學者警告弱勢族群受衝擊",
+   "summary": "學者指出若央行明年升息，弱勢族群將面臨更大財務壓力",
+   "why": "可能影響消費者信心與整體經濟成長",
+   "status": "opinion",
+   "topics": [
+    "tw-central-bank",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "rate-hike-weak-groups-impact",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n18d432",
+   "n2ce005",
+   "nbb26c2",
+   "n2cab80"
+  ],
+  [
+   "n6302df",
+   "nd08887"
+  ],
+  [
+   "n007f8f",
+   "na44d9b",
+   "nae07ad"
+  ],
+  [
+   "n038d19",
+   "ncb9c75",
+   "n6dcffc",
+   "naa0227",
+   "n2a45f7"
+  ],
+  [
+   "n77273a",
+   "n35d092",
+   "n798f59",
+   "n82a4e2",
+   "na8f6c2"
+  ],
+  [
+   "n004293",
+   "ne51fa1",
+   "na0db8e",
+   "n82c898",
+   "n7e1326"
+  ],
+  [
+   "n0b8524",
+   "n60f0b8",
+   "n93b86a"
+  ],
+  [
+   "n14ecdd",
+   "nedd163",
+   "nafaad3"
+  ],
+  [
+   "n0884ff",
+   "ncc0c6e",
+   "na850d1"
+  ],
+  [
+   "n3b56fd",
+   "na85a0a",
+   "n222649",
+   "n80c62a",
+   "n211efa"
+  ]
+ ]
+}

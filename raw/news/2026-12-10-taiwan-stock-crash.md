@@ -1,0 +1,34 @@
+---
+title: 台股大盤暴跌失守37,000點，晉泰、資拓宏宇、北極星藥業逆勢亮燈
+type: news
+date: 2026-12-10
+source: 永豐金證券
+url: https://news.google.com/rss/articles/CBMi9gNBVV95cUxONVRXQndyRWNnTlBCNW5yYW4xa0JZT1k3SUtIWjMwcjkwTU5SU3MwWDIzQ3dUREJBUjhRZ0JUNzhxSHdEUjI0MlQtS2FDU1NzckhkZUJvZVVRT1Z1NUJzN19RNHFscHRIaDRkbzRtSFVqam0yYkFQaVk2dE5LbWJiQWRJOVhZNFJFMEloRERtNWgwdHJPWXRmWjE3MW1pMmhKckVjS3Q3VGdTQ0lrc05qOWxnSk1heThFQmItZVREdTREY1Z2THpDYS1najktR2l1WWhLRVlTUkxYTHhkV0RrYUdVSjgwWWRwWVF5ak9tUXdGX05nemhUZThmWFJYTVozYk54QVY1VHZMZ1gzVEVQdnJFN0FNWlBGenZCb3JyTWo4Vmpma0FQeEJLSzZ5b0JfTWw1UlJad1JybVdJYVB6eUNkbDY1QWxEblZWQk9lYjd4MW5pQzdNM1BkRFRyeW8xaWE2T1RhanEwTlAzamdqUkptMDV4azV5OEFTU2dYdm1wOGNxb0FPbk90S1hDaXVCX3ZoczFKSHF2eENpQkptc2xoYW1WWlRTX19ZSlJwWHlrRTUxdUIxRGllUHJNVk4tbXNEMloweXpDeV9pejE4NDZUcXozMXZGclp6dElzWWRwRHpkdHkxY2xCWDg4Tm40TUJiWUpn?oc=5
+status: fact
+econ: 3
+equity: 5
+score: 8
+rank: 7
+topics: [taiwan-stocks]
+companies: []
+summary: 台股大盤暴跌失守37,000點
+---
+
+## 一句話重點
+
+台股大盤暴跌失守37,000點
+
+## 為什麼重要
+
+可能影響台股整體走勢
+
+## 原始報導
+
+- 原標題：今日漲停股｜台股大盤暴跌失守37,000點，晉泰、資拓宏宇、北極星藥業-KY逆勢亮燈1211｜豐雲學堂2026 年 12 月
+- 媒體：永豐金證券（2026-12-10）
+- 連結：<https://news.google.com/rss/articles/CBMi9gNBVV95cUxONVRXQndyRWNnTlBCNW5yYW4xa0JZT1k3SUtIWjMwcjkwTU5SU3MwWDIzQ3dUREJBUjhRZ0JUNzhxSHdEUjI0MlQtS2FDU1NzckhkZUJvZVVRT1Z1NUJzN19RNHFscHRIaDRkbzRtSFVqam0yYkFQaVk2dE5LbWJiQWRJOVhZNFJFMEloRERtNWgwdHJPWXRmWjE3MW1pMmhKckVjS3Q3VGdTQ0lrc05qOWxnSk1heThFQmItZVREdTREY1Z2THpDYS1najktR2l1WWhLRVlTUkxYTHhkV0RrYUdVSjgwWWRwWVF5ak9tUXdGX05nemhUZThmWFJYTVozYk54QVY1VHZMZ1gzVEVQdnJFN0FNWlBGenZCb3JyTWo4Vmpma0FQeEJLSzZ5b0JfTWw1UlJad1JybVdJYVB6eUNkbDY1QWxEblZWQk9lYjd4MW5pQzdNM1BkRFRyeW8xaWE2T1RhanEwTlAzamdqUkptMDV4azV5OEFTU2dYdm1wOGNxb0FPbk90S1hDaXVCX3ZoczFKSHF2eENpQkptc2xoYW1WWlRTX19ZSlJwWHlrRTUxdUIxRGllUHJNVk4tbXNEMloweXpDeV9pejE4NDZUcXozMXZGclp6dElzWWRwRHpkdHkxY2xCWDg4Tm40TUJiWUpn?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[taiwan-stocks]]

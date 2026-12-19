@@ -1,0 +1,77 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-05-us-rate-cut",
+   "sentence": "市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動[[2026-12-05-us-rate-cut]]。",
+   "problem": "status is expectation but sentence treats it as fact",
+   "fix": "將句子改為「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動。」"
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-05-us-rate-cut",
+   "sentence": "分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益[[2026-12-05-us-rate-cut]]。",
+   "problem": "status is expectation but sentence treats it as fact",
+   "fix": "將句子改為「分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益。」"
+  },
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-05-trump-fed-critique",
+   "sentence": "同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策[[2026-12-05-trump-fed-critique]]。",
+   "problem": "status is opinion but sentence treats it as fact",
+   "fix": "將句子改為「同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策。」"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-05-taiwan-stock-crash",
+   "sentence": "台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱[[2026-12-05-taiwan-stock-crash]]。",
+   "problem": "status is fact but sentence uses future tense \"今日大幅下跌\" implying future; should be past tense",
+   "fix": "將句子改為「台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱。」"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-05-tsmc-drop",
+   "sentence": "外資在前一個交易日已大量買進台積電，然而今日跌勢仍使其股價受挫[[2026-12-05-tsmc-drop]]。",
+   "problem": "status is fact but sentence uses future tense \"今日跌勢\"; should be past tense",
+   "fix": "將句子改為「外資在前一個交易日已大量買進台積電，然而昨日跌勢仍使其股價受挫。」"
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-18-moodys-cuts-tsmc-demand",
+   "sentence": "市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降，進一步影響其營收預測[[2026-12-18-moodys-cuts-tsmc-demand]]。",
+   "problem": "引用的新聞 slug 不在新聞卡中",
+   "fix": "刪除或改為正確的 slug；若無可用新聞，移除引用"
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-18-ai-chip-stocks-rebound",
+   "sentence": "AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲，顯示投資者仍對 AI 產業保持熱情[[2026-12-18-ai-chip-stocks-rebound]]。",
+   "problem": "引用的新聞 slug 不在新聞卡中",
+   "fix": "刪除或改為正確的 slug；若無可用新聞，移除引用"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-12-05-us-extended-trading",
+   "sentence": "美股延長交易7日上路，可能對台股及台灣投資人產生影響，市場情緒仍保持樂觀[[2026-12-05-us-extended-trading]]。",
+   "problem": "status is fact but sentence uses future tense \"可能對台股\"; should be past tense",
+   "fix": "將句子改為「美股延長交易7日上路，對台股及台灣投資人產生影響，市場情緒仍保持樂觀。」"
+  },
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-12-05-tsmc-drop",
+   "sentence": "外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價[[2026-12-05-tsmc-drop]]。",
+   "problem": "status is fact but sentence使用未來式 \"加碼\"；應改為過去式",
+   "fix": "將句子改為「外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價。」"
+  }
+ ]
+}

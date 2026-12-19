@@ -1,0 +1,168 @@
+{
+ "top": [
+  {
+   "id": "n99b2e1",
+   "title_zh": "外資僅賣107億！台股暴跌2077點 內行人揭心酸關鍵",
+   "summary": "外資賣超107億，台股跌2077點",
+   "why": "可能因外資拋售引發市場恐慌，影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "foreign-traders-sell-107b",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n188c93",
+   "title_zh": "台股暴跌2,077點！三大法人竟僅賣超207億元",
+   "summary": "台股跌2077點，三大法人賣超207億元",
+   "why": "可能因法人拋售引發市場恐慌，影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "three-entities-sell-207b",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n1881e0",
+   "title_zh": "三大法人買賣超 – 外資買超(6669)緯穎、(3443)創意，投信買超(6213)聯茂、(2357)華碩，法人合計賣超207.31億元",
+   "summary": "外資、投信買超，法人合計賣超207.31億元",
+   "why": "可能因法人拋售引發市場波動，影響台股走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "firms-sell-207b",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n3f7ccc",
+   "title_zh": "澳洲央行暫停緊縮！利率守在18年高點 抗通膨恐延至2027年底才降息",
+   "summary": "澳洲央行暫停緊縮，利率維持18年高點",
+   "why": "可能影響全球資金流向及美元走勢，進而影響美股與台股",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "rba-pauses-tightening",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n87a865",
+   "title_zh": "超級央行週登場美國加拿大紐西蘭料接力升息抗通膨| 國際",
+   "summary": "美國、加拿大、紐西蘭央行接力升息抗通膨",
+   "why": "可能推升全球利率，影響美股與台股市場情緒",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "super-central-banks-rate-hike",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n3dd26e",
+   "title_zh": "美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5%",
+   "summary": "美股四大指數走低，特斯拉、輝達、台積電ADR下跌",
+   "why": "可能因科技股跌幅擴散，影響美股與台股表現",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsla",
+     "name": "特斯拉"
+    },
+    {
+     "slug": "nvda",
+     "name": "輝達"
+    },
+    {
+     "slug": "tsec",
+     "name": "台積電ADR"
+    }
+   ],
+   "slug": "tech-stocks-sell-off",
+   "econ": 3,
+   "equity": 4,
+   "score": 7
+  },
+  {
+   "id": "n0ff883",
+   "title_zh": "台灣升息條件已成熟？國泰世華：12月、明年3月都有半碼空間 央行陷兩難",
+   "summary": "台灣央行升息條件成熟，可能在12月或明年3月升息半碼",
+   "why": "可能提升利率，影響台股與金融業表現",
+   "status": "expectation",
+   "topics": [
+    "tw-central-bank",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-rate-hike-possibility",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n54bc18",
+   "title_zh": "美股啟動「23/5交易」新模式 對台灣投資人可能有何影響？",
+   "summary": "美股啟動23/5交易模式，可能影響台灣投資人",
+   "why": "可能改變美股交易時間，影響跨時區投資決策",
+   "status": "expectation",
+   "topics": [
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "us-23-5-trading",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n99b2e1",
+   "n188c93",
+   "nbc082e",
+   "n1881e0",
+   "n0ff883",
+   "n188c93"
+  ],
+  [
+   "n3f7ccc",
+   "n87a865"
+  ],
+  [
+   "n54bc18",
+   "ncb41f7"
+  ],
+  [
+   "n3dd26e",
+   "n3f7ccc"
+  ]
+ ]
+}

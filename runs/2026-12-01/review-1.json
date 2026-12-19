@@ -1,0 +1,37 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-11-30-christmas-market-fed-rate-forecast",
+   "sentence": "市場預期美聯儲可能在聖誕節前後再度升息以因應通膨壓力",
+   "problem": "b",
+   "fix": "刪除「以因應通膨壓力」或改為僅描述市場預期升息"
+  },
+  {
+   "page": "companies/nvidia",
+   "where": "timeline",
+   "news": "2026-11-30-nvidia-gtc-boosts-us-stocks",
+   "sentence": "NVIDIA在GTC大會公布多項新技術，帶動美股半導體指數上漲超過2%",
+   "problem": "b",
+   "fix": "改為「NVIDIA在GTC大會公布多項新技術，股價上漲逾2%」或僅引用新聞中提到的資訊"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-12-18-us-stocks-rally",
+   "sentence": "近期四大指數持續收紅，市場情緒仍然樂觀，標普指數短暫回彈",
+   "problem": "a",
+   "fix": "移除未提供的新聞引用或加入相應的新聞卡"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-11-30-us-stocks-bleed-then-buy",
+   "sentence": "美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例的持股比例",
+   "problem": "b",
+   "fix": "僅保留新聞卡中提到的「11月美股大幅下跌，多位企業高層逆勢買進公司股票，創18個月新高比例」"
+  }
+ ]
+}

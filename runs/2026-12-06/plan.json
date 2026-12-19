@@ -1,0 +1,118 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新增美國降息預期與特朗普批評",
+   "timeline": [
+    {
+     "news": "2026-12-05-us-rate-cut",
+     "text": "美國降息預期提前到明年下半年"
+    },
+    {
+     "news": "2026-12-05-trump-fed-critique",
+     "text": "特朗普批評聯準會預期升息"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "新增台股血崩與台積電跌幅",
+   "timeline": [
+    {
+     "news": "2026-12-05-taiwan-stock-crash",
+     "text": "台股跌幅達2077點"
+    },
+    {
+     "news": "2026-12-05-tsmc-drop",
+     "text": "台積電跌120元"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新增台積電美國工廠動土與OpenAI營收",
+   "timeline": [
+    {
+     "news": "2026-12-05-tsmc-us-factory",
+     "text": "台積電美國第5廠正式動土"
+    },
+    {
+     "news": "2026-12-05-openai-revenue",
+     "text": "OpenAI營收不及預期，費半重挫逾6%"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股延長交易與OpenAI營收",
+   "timeline": [
+    {
+     "news": "2026-12-05-us-extended-trading",
+     "text": "美股延長交易7日上路"
+    },
+    {
+     "news": "2026-12-05-openai-revenue",
+     "text": "OpenAI營收不及預期，費半重挫逾6%"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "新增台積電美國工廠動土與跌幅",
+   "timeline": [
+    {
+     "news": "2026-12-05-tsmc-drop",
+     "text": "台積電跌120元"
+    },
+    {
+     "news": "2026-12-05-tsmc-us-factory",
+     "text": "台積電美國第5廠正式動土"
+    }
+   ]
+  },
+  {
+   "page": "companies/nvidia",
+   "action": "update",
+   "name": "nvidia",
+   "reason": "新增黃仁勳去留與降息觀點",
+   "timeline": [
+    {
+     "news": "2026-12-05-nvidia-ceo",
+     "text": "黃仁勳去留由輝達董事會決定"
+    }
+   ]
+  },
+  {
+   "page": "companies/amd",
+   "action": "create",
+   "name": "AMD",
+   "reason": "OpenAI營收不及預期提及AMD",
+   "timeline": [
+    {
+     "news": "2026-12-05-openai-revenue",
+     "text": "OpenAI營收不及預期，費半重挫逾6%"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "news": "2026-12-05-india-rate-hike",
+   "reason": "與中國經濟無關"
+  },
+  {
+   "news": "2026-12-05-taiwan-stock-divergence",
+   "reason": "與現有主題無關"
+  }
+ ]
+}

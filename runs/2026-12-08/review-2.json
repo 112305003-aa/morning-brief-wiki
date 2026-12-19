@@ -1,0 +1,13 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "companies/tsmc",
+   "where": "timeline",
+   "news": "2026-12-07-tsmc-third-largest-drop",
+   "sentence": "外資在台積電加碼83億元，外資買超持續推升股價",
+   "problem": "引用的新聞卡未提及外資加碼83億元，內容超出新聞卡範圍",
+   "fix": "改為\"台積電股價跌至史上第三大跌點，台股跌至2077點，失守39000點\"或刪除未支持的數字"
+  }
+ ]
+}

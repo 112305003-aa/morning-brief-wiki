@@ -1,0 +1,109 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新聞涉及美聯儲升息預期與市場影響",
+   "timeline": [
+    {
+     "news": "2026-11-30-christmas-market-fed-rate-forecast",
+     "text": "市場預期美聯儲升息將影響本月美股走勢"
+    },
+    {
+     "news": "2026-11-30-bank-spread-widen-no-q4-hike",
+     "text": "若央行在第四季不再升息，銀行存放利差可能進一步擴大"
+    },
+    {
+     "news": "2026-11-30-fed-rate-expectation-usd-twd",
+     "text": "因聯準會升息預期美元走強，新台幣收盤小幅上漲"
+    }
+   ]
+  },
+  {
+   "page": "companies/nvidia",
+   "action": "update",
+   "name": "nvidia",
+   "reason": "NVIDIA在GTC公布新技術，影響美股半導體指數",
+   "timeline": [
+    {
+     "news": "2026-11-30-nvidia-gtc-boosts-us-stocks",
+     "text": "NVIDIA在GTC大會公布多項新技術，帶動美股半導體指數上漲超過2%"
+    }
+   ]
+  },
+  {
+   "page": "topics/treasury-yields",
+   "action": "update",
+   "name": "treasury-yields",
+   "reason": "10年期美國國債殖利率突破5%",
+   "timeline": [
+    {
+     "news": "2026-11-30-10yr-treasury-yield-above-5",
+     "text": "10年期美國國債殖利率重新突破5%大關"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "AI與記憶體產能議題影響台積電",
+   "timeline": [
+    {
+     "news": "2026-11-30-tsmc-memory-wall-ai",
+     "text": "專家認為AI或改寫代工模式，台積電面臨記憶體牆挑戰"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "大摩點名半導體股牛市前景",
+   "timeline": [
+    {
+     "news": "2026-11-30-damodaran-semiconductor-bull",
+     "text": "大摩指出台積電等10檔半導體股修正已結束，市場有望進入牛市"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "MSCI提升台股權重導致指數上升",
+   "timeline": [
+    {
+     "news": "2026-11-30-msci-raises-taiwan-weight",
+     "text": "MSCI提升台股在全球指數的權重，台指盤中突破42194點"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "美股11月大跌後企業高層逆勢買進",
+   "timeline": [
+    {
+     "news": "2026-11-30-us-stocks-bleed-then-buy",
+     "text": "11月美股大幅下跌，多位企業高層逆勢買進公司股票，創18個月新高比例"
+    }
+   ]
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "action": "update",
+   "name": "tw-central-bank",
+   "reason": "學者警告升息對弱勢族群影響",
+   "timeline": [
+    {
+     "news": "2026-11-30-rate-hike-weak-groups-impact",
+     "text": "學者警告若央行明年升息，弱勢族群將面臨更大財務壓力"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

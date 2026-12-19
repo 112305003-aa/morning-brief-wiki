@@ -1,0 +1,109 @@
+{
+ "steps": [
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新聞涉及 Nvidia 與比特幣市場波動，屬於半導體與 AI 主題",
+   "timeline": [
+    {
+     "news": "2026-12-02-nvidia-bitcoin-market-swing",
+     "text": "比特幣大跌，納斯達克因 Nvidia 表現波動"
+    }
+   ]
+  },
+  {
+   "page": "companies/nvidia",
+   "action": "update",
+   "name": "nvidia",
+   "reason": "新聞提及 Nvidia 表現",
+   "timeline": [
+    {
+     "news": "2026-12-02-nvidia-bitcoin-market-swing",
+     "text": "比特幣大跌，納斯達克因 Nvidia 表現波動"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "台積電 11 月營收預估屬公司新聞",
+   "timeline": [
+    {
+     "news": "2026-12-02-tsmc-nov-revenue-forecast",
+     "text": "預期台積電 11 月營收將超過 5,890 億元，年增逾 60%"
+    }
+   ]
+  },
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "多則新聞關於美聯儲升息計畫與市場預期",
+   "timeline": [
+    {
+     "news": "2026-12-02-fed-raises-rates-dec",
+     "text": "預期美聯儲本月將升息，並於明年初再次升息"
+    },
+    {
+     "news": "2026-12-02-wall-street-2027-rate-hike-bets",
+     "text": "預期華爾街券商押注聯準會 2027 年再加息，多數看 1 月先行動"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "台股指數突破 42,000 點的市場行情",
+   "timeline": [
+    {
+     "news": "2026-12-02-taiwan-stock-42k",
+     "text": "台股指數突破 42,000 點，成交量低於 8 兆元"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-jobs",
+   "action": "update",
+   "name": "us-jobs",
+   "reason": "涉及美國就業數據與私營部門就業增幅",
+   "timeline": [
+    {
+     "news": "2026-12-02-us-jobs-gold-rise",
+     "text": "美國就業數據強勁，金價上漲"
+    },
+    {
+     "news": "2026-12-02-us-private-payroll-below-forecast",
+     "text": "美國私營部門就業增幅低於預期，10 月資料亦被下修"
+    }
+   ]
+  },
+  {
+   "page": "topics/oil-energy",
+   "action": "update",
+   "name": "oil-energy",
+   "reason": "油價因庫存與供應風險變化而下跌",
+   "timeline": [
+    {
+     "news": "2026-12-02-oil-prices-fall-us-inventories",
+     "text": "油價因美國庫存上升與中東供應風險緩解而下跌"
+    }
+   ]
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "action": "update",
+   "name": "tw-central-bank",
+   "reason": "新台幣匯率與央行介入的新聞",
+   "timeline": [
+    {
+     "news": "2026-12-02-twd-depreciates-cbank-intervention",
+     "text": "新台幣盤中跌破 33 元，央行於尾盤出手守住 32 元關口"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

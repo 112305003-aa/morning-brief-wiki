@@ -1,0 +1,81 @@
+{
+ "steps": [
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股AI相關行情",
+   "timeline": [
+    {
+     "news": "2026-12-01-us-ai-stocks-rise",
+     "text": "AI股持續上漲，費半指數大漲4.7％"
+    },
+    {
+     "news": "2026-12-01-us-major-indices-up",
+     "text": "美股三大指數收紅，費半指數大漲4.7％"
+    }
+   ]
+  },
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "加入聯準會相關預期與影響",
+   "timeline": [
+    {
+     "news": "2026-12-01-fed-hawkish-gold-down",
+     "text": "聯準會鷹派預期壓制黃金，金價可能進一步下探"
+    },
+    {
+     "news": "2026-12-01-fed-rate-expectation-twd",
+     "text": "聯準會升息預期支撐美元，新台幣震盪收小紅"
+    },
+    {
+     "news": "2026-12-01-interest-rate-fiscal-impact",
+     "text": "分析師認為2026年升息將影響財政前景"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "台積電相關重大交易與分析",
+   "timeline": [
+    {
+     "news": "2026-12-01-buffett-buys-tsmc",
+     "text": "巴菲特砸41億美元買入台積電"
+    },
+    {
+     "news": "2026-12-01-bof-raises-tsmc-target",
+     "text": "美銀認為台積電攻佔CPO市場，維持目標價3,260元"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-jobs",
+   "action": "update",
+   "name": "us-jobs",
+   "reason": "新增美國私營部門就業數據",
+   "timeline": [
+    {
+     "news": "2026-12-01-us-private-job-growth",
+     "text": "美國私營部門11月新增76,000工作，接近預期"
+    }
+   ]
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "action": "update",
+   "name": "tw-central-bank",
+   "reason": "加入學者對央行升息的警示",
+   "timeline": [
+    {
+     "news": "2026-12-01-taiwan-rate-rise-concern",
+     "text": "學者警告央行升息將雪上加霜弱勢族群"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

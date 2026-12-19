@@ -1,0 +1,94 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲可能在12月加息一次[[2026-12-04-fed-expected-rate-hike]]。分析師指出聯準會估計升息一碼[[2026-12-04-fed-rate-forecast]]，市場討論標普500是否能持續上漲。",
+  "timeline": [
+   {
+    "news": "2026-12-04-fed-expected-rate-hike",
+    "text": "聯準會預計12月加息，投資者需調整投資策略"
+   },
+   {
+    "news": "2026-12-04-fed-rate-forecast",
+    "text": "聯準會估計升息一碼，市場討論標普500是否能持續上漲"
+   },
+   {
+    "news": "2026-12-04-trump-fed-comments",
+    "text": "川普稱聯準會主席讚美經濟表現，預期將升息"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "截至今日，市場關注台積電美國第5廠動土。 AI 晶片相關股票表現強勁[[2026-12-04-ai-chip-watchlist]]。",
+  "timeline": [
+   {
+    "news": "2026-12-04-tsmc-us-fifth-facility",
+    "text": "台積電美國第5廠正式動土，A14製程將在亞利桑那州建設"
+   },
+   {
+    "news": "2026-12-04-tsmc-us-expansion-record",
+    "text": "台積電美國擴廠創最大外資紀錄，川普現場喊加碼"
+   },
+   {
+    "news": "2026-12-04-ai-chip-watchlist",
+    "text": "投資者可關注3家AI晶片股，因輝達控制力弱化披露"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。",
+  "timeline": [
+   {
+    "news": "2026-12-04-nvidia-adr-drop",
+    "text": "台積電ADR跌超4%"
+   },
+   {
+    "news": "2026-12-04-tsmc-outflow",
+    "text": "外資翻空台積電，失血逾154億元"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "輝達下殺近8%[[2026-12-04-nvidia-adr-drop]]。",
+  "timeline": [
+   {
+    "news": "2026-12-04-nvidia-adr-drop",
+    "text": "輝達下殺近8%"
+   },
+   {
+    "news": "2026-12-04-fce-rally",
+    "text": "美股盤前費半逆勢大漲，資安類股走強"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。",
+  "timeline": [
+   {
+    "news": "2026-12-04-tsmc-us-fifth-facility",
+    "text": "台積電美國第5廠正式動土，A14製程將在亞利桑那州建設"
+   },
+   {
+    "news": "2026-12-04-tsmc-us-expansion-record",
+    "text": "台積電美國擴廠創最大外資紀錄，川普現場喊加碼"
+   },
+   {
+    "news": "2026-12-04-tsmc-outflow",
+    "text": "外資翻空台積電，失血逾154億元"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "（尚無資料）",
+  "timeline": [
+   {
+    "news": "2026-12-04-nvidia-adr-drop",
+    "text": "輝達下殺近8%"
+   }
+  ]
+ }
+]

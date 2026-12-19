@@ -1,0 +1,227 @@
+{
+ "top": [
+  {
+   "id": "n0c4af3",
+   "title_zh": "美股AI股持續上漲，費半指數大漲4.7％",
+   "summary": "美股收盤／AI股續彈、費半漲4.7%那斯達克升1.31%，標普500連三漲",
+   "why": "可能帶動美股大盤走高，尤其是半導體與AI相關權值股",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    },
+    {
+     "slug": "amd",
+     "name": "AMD"
+    }
+   ],
+   "slug": "us-ai-stocks-rise",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n9bf535",
+   "title_zh": "美股三大指數收紅，費半指數大漲4.7％",
+   "summary": "美股收盤／三大指數收紅 費半大漲4.7% 黃仁勳聽證輝達反彈領 AI 股續漲",
+   "why": "可能推升美股整體走勢，尤其是科技板塊的資金流入",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    },
+    {
+     "slug": "amd",
+     "name": "AMD"
+    }
+   ],
+   "slug": "us-major-indices-up",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n36293d",
+   "title_zh": "聯準會鷹派預期壓制黃金，金價或進一步下探",
+   "summary": "聯準會鷹派預期壓制黃金金價恐進一步下探",
+   "why": "可能影響全球資金流向與美元走勢，進而牽動大盤與商品市場",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "oil-energy"
+   ],
+   "companies": [],
+   "slug": "fed-hawkish-gold-down",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n7e1326",
+   "title_zh": "聯準會升息預期支撐美元，台幣震盪收小紅",
+   "summary": "聯準會升息預期撐腰美元 新台幣震盪1.22角收小紅",
+   "why": "可能影響匯率與台股外資流入，對台灣市場產生波動",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-rate-expectation-twd",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n8b1aec",
+   "title_zh": "巴菲特砸41億美元買入台積電",
+   "summary": "巴菲特砸41億美元買台積電！短短半年出清「原因」曝",
+   "why": "可能提升台積電股價與外資對台股的信心，帶動台股權值股上揚",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "buffett-buys-tsmc",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "nb13c9e",
+   "title_zh": "美銀看好台積電攻佔CPO市場，目標價3,260元",
+   "summary": "台積電搶攻 CPO 市場 美銀看好三大優勢、維持目標價3,260元",
+   "why": "可能提升台積電營收預期，影響台股半導體板塊表現",
+   "status": "opinion",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "bof-raises-tsmc-target",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n14ecdd",
+   "title_zh": "2026年升息如何影響財政前景",
+   "summary": "How rising interest rates in 2026 have shaped the fiscal outlook",
+   "why": "可能影響美國財政赤字與債務成本，進而波及全球資金成本",
+   "status": "opinion",
+   "topics": [
+    "fed-rates",
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "interest-rate-fiscal-impact",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n9969e6",
+   "title_zh": "美國私營部門11月新增76,000工作，接近預期",
+   "summary": "ADP National Employment Report: Private-Sector Employment Increased by 76,000 Jobs in November",
+   "why": "可能影響美聯儲利率決策與市場對經濟健康的判斷",
+   "status": "fact",
+   "topics": [
+    "us-jobs",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "us-private-job-growth",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n0da5bb",
+   "title_zh": "學者警告央行升息將雪上加霜弱勢族群",
+   "summary": "銀行明年利率走升 學者：央行若升息 弱勢族群雪上加霜",
+   "why": "可能影響整體金融環境與消費者信貸需求，對經濟與股市有波及",
+   "status": "opinion",
+   "topics": [
+    "tw-central-bank",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "taiwan-rate-rise-concern",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n9874a9",
+   "n328586",
+   "n59f561",
+   "n50496a"
+  ],
+  [
+   "nb818f3",
+   "n08cee3",
+   "ne16e6d"
+  ],
+  [
+   "n8b1aec",
+   "nc4c2ba",
+   "ne5d362"
+  ],
+  [
+   "nb13c9e",
+   "nc4c2ba"
+  ],
+  [
+   "n0da5bb",
+   "nf8f6d6",
+   "n1361a5"
+  ],
+  [
+   "n36293d",
+   "n4487cc",
+   "n7e1326"
+  ],
+  [
+   "n0c4af3",
+   "n9bf535",
+   "n71c6d3"
+  ],
+  [
+   "n68e51",
+   "n685e51"
+  ],
+  [
+   "n14ecdd",
+   "n556581",
+   "ncec2a5"
+  ],
+  [
+   "n9969e6",
+   "n9746e7",
+   "n54501c"
+  ]
+ ]
+}

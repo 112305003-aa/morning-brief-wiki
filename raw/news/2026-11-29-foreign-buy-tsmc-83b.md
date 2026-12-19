@@ -1,0 +1,34 @@
+---
+title: 外資大量買進台積電，金額達83億
+type: news
+date: 2026-11-29
+source: Yahoo股市
+url: https://news.google.com/rss/articles/CBMi_ANBVV95cUxQV2RMN0lOY0o2SWZpdk1OZnRkaTBEWVhDem9DV2hiaEZicUd1UFdZbWdnWXFMVTZDeEpFc1l0UzFObkRqUE9KdFpCUFZlXzVOQ1JqaDZSM3JLcHZ6a1ZlWTdLTU8xS0JFNExUa05jVmxLMjRBYlVlMDlHcGdoX1hyMFNjdVZRclowZ09MZUJ5MkppWHBuMHlxcmZVNUxEQXhjLWd2VkluQ05LOWREWjhFYUpoTE9qaFZzSzI1aWp5YVJWbVZWbjEyQ3VPTjJPUDVCWGpPQnVLbFdVeGc0N0dpaW51SndVQWEybUFBN0lxM0l5Um5LSlpIeGFTSUJUbU5PNnRQUVhRWE1DSVQyblk2dDV4V3NUWnpRVm8ydjZUbUtuSmU3Y1VrRFpQSGJlaGozQlJpZWpQbTVabzdSdFZ6NF9SWmdyQ0NTSVN2R0hMN2Y5UFZqcEF4eFlXR2J2elk2LWFuUkpzRnkzVnI1blZEUUZ6R3pJZE5oRXZtWXpucGNyc1Z1bzFkcXZ4TVc5M19hM3RrV1psSFgwdXdWbTZXaTB0QkxORHFzZEJRUTVQMEE2TjVCcE5zODdQWU0xaFdzQVdrRENqdV9vcXpWZ1ZzV3p5SWxaUHE0bEd2NndWN241RWZiNEJaNWdVaTVKQVIxMl9Tc09aejFGMEhx?oc=5
+status: fact
+econ: 2
+equity: 5
+score: 7
+rank: 3
+topics: [taiwan-stocks, semiconductors-ai]
+companies: [tsmc]
+summary: 外資在台積電加碼83億元，並大量買進00981A
+---
+
+## 一句話重點
+
+外資在台積電加碼83億元，並大量買進00981A
+
+## 為什麼重要
+
+可能推升台積電股價，影響台股權值股表現
+
+## 原始報導
+
+- 原標題：【Follow法人】外資狂掃「瑤池金母」00981A逾7萬張！台積電獲加碼83億元 金融股成提款機
+- 媒體：Yahoo股市（2026-11-29）
+- 連結：<https://news.google.com/rss/articles/CBMi_ANBVV95cUxQV2RMN0lOY0o2SWZpdk1OZnRkaTBEWVhDem9DV2hiaEZicUd1UFdZbWdnWXFMVTZDeEpFc1l0UzFObkRqUE9KdFpCUFZlXzVOQ1JqaDZSM3JLcHZ6a1ZlWTdLTU8xS0JFNExUa05jVmxLMjRBYlVlMDlHcGdoX1hyMFNjdVZRclowZ09MZUJ5MkppWHBuMHlxcmZVNUxEQXhjLWd2VkluQ05LOWREWjhFYUpoTE9qaFZzSzI1aWp5YVJWbVZWbjEyQ3VPTjJPUDVCWGpPQnVLbFdVeGc0N0dpaW51SndVQWEybUFBN0lxM0l5Um5LSlpIeGFTSUJUbU5PNnRQUVhRWE1DSVQyblk2dDV4V3NUWnpRVm8ydjZUbUtuSmU3Y1VrRFpQSGJlaGozQlJpZWpQbTVabzdSdFZ6NF9SWmdyQ0NTSVN2R0hMN2Y5UFZqcEF4eFlXR2J2elk2LWFuUkpzRnkzVnI1blZEUUZ6R3pJZE5oRXZtWXpucGNyc1Z1bzFkcXZ4TVc5M19hM3RrV1psSFgwdXdWbTZXaTB0QkxORHFzZEJRUTVQMEE2TjVCcE5zODdQWU0xaFdzQVdrRENqdV9vcXpWZ1ZzV3p5SWxaUHE0bEd2NndWN241RWZiNEJaNWdVaTVKQVIxMl9Tc09aejFGMEhx?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[taiwan-stocks]]、[[semiconductors-ai]]、[[tsmc]]

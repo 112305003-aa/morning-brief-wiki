@@ -1,0 +1,74 @@
+{
+ "steps": [
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "新增台股跌幅及法人買賣資訊",
+   "timeline": [
+    {
+     "news": "2026-12-06-foreign-traders-sell-107b",
+     "text": "外資賣超107億，台股跌2077點"
+    },
+    {
+     "news": "2026-12-06-three-entities-sell-207b",
+     "text": "三大法人賣超207億元，台股跌2077點"
+    },
+    {
+     "news": "2026-12-06-firms-sell-207b",
+     "text": "外資買超(6669)緯穎、(3443)創意，投信買超(6213)聯茂、(2357)華碩，法人合計賣超207.31億元"
+    }
+   ]
+  },
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新增澳洲央行與美國等央行升息動向",
+   "timeline": [
+    {
+     "news": "2026-12-06-rba-pauses-tightening",
+     "text": "澳洲央行暫停緊縮，利率維持18年高點"
+    },
+    {
+     "news": "2026-12-06-super-central-banks-rate-hike",
+     "text": "美國、加拿大、紐西蘭央行接力升息抗通膨"
+    }
+   ]
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "action": "update",
+   "name": "semiconductors-ai",
+   "reason": "新增台積電ADR跌及AI股表現",
+   "timeline": [
+    {
+     "news": "2026-12-06-tech-stocks-sell-off",
+     "text": "台積電ADR跌5%"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "新增美股指數走低及公司股價跌幅",
+   "timeline": [
+    {
+     "news": "2026-12-06-tech-stocks-sell-off",
+     "text": "美股四大指數走低，特斯拉跌12%"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "news": "2026-12-06-taiwan-rate-hike-possibility",
+   "reason": "預期性新聞，無實際事實可寫入時間軸"
+  },
+  {
+   "news": "2026-12-06-us-23-5-trading",
+   "reason": "預期性新聞，無實際事實可寫入時間軸"
+  }
+ ]
+}

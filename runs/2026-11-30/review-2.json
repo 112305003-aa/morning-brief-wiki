@@ -1,0 +1,53 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "companies/tsmc",
+   "where": "state",
+   "news": "2026-11-29-foreign-buy-tsmc-83b",
+   "sentence": "外資在台積電加碼83億元，顯示對公司未來表現持正面看法，外資買超持續推升股價 [[2026-11-29-foreign-buy-tsmc-83b]]。",
+   "problem": "b",
+   "fix": "刪除或改寫推論部分，例如改為「外資在台積電加碼83億元，外資買超持續推升股價」"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-11-29-foreign-buy-342b",
+   "sentence": "外資單日買超342億元，其中ETF佔成交量一半，顯示資金偏好台灣ETF市場 [[2026-11-29-foreign-buy-342b]]。",
+   "problem": "b",
+   "fix": "刪除「顯示資金偏好台灣ETF市場」的推論"
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-11-29-foreign-sell-record-ai",
+   "sentence": "同時，外資11月賣超創新高，法人指出AI多頭是關鍵因素，顯示資金流向仍受產業題材影響 [[2026-11-29-foreign-sell-record-ai]]。",
+   "problem": "b",
+   "fix": "刪除「顯示資金流向仍受產業題材影響」的推論"
+  },
+  {
+   "page": "topics/us-stocks",
+   "where": "state",
+   "news": "2026-11-29-us-stocks-fortune-semicon",
+   "sentence": "美股持續走強，費半指數早盤上漲2%，顯示半導體板塊表現亮眼 [[2026-11-29-us-stocks-fortune-semicon]]。",
+   "problem": "b",
+   "fix": "刪除「顯示半導體板塊表現亮眼」的推論"
+  },
+  {
+   "page": "topics/oil-energy",
+   "where": "state",
+   "news": "2026-11-29-oil-price-heat-pumps",
+   "sentence": "油價創新高推動新英格蘭熱泵需求，顯示能源價格上漲正影響相關產業需求 [[2026-11-29-oil-price-heat-pumps]]。",
+   "problem": "b",
+   "fix": "刪除「顯示能源價格上漲正影響相關產業需求」的推論"
+  },
+  {
+   "page": "topics/treasury-yields",
+   "where": "state",
+   "news": "",
+   "sentence": "截至今日，美國 10 年期國債殖利率仍低於 5%，市場波動有限，顯示債市相對穩定。",
+   "problem": "a",
+   "fix": "加入相應的新聞卡引用，或刪除未被新聞支持的內容"
+  }
+ ]
+}

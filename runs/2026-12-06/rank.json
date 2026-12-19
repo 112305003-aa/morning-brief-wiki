@@ -1,0 +1,211 @@
+{
+ "top": [
+  {
+   "id": "n05ee02",
+   "title_zh": "台股血崩2077點！達人甩出2大應對策略：先求存活再談賺",
+   "summary": "台股跌幅達2077點",
+   "why": "可能對台股造成大幅波動",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-crash",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "nb1bfcf",
+   "title_zh": "台股收盤／台股狂殺2077點、台積電重摔120元！年線失守 下一道防線曝光",
+   "summary": "台股跌2077點，台積電跌120元",
+   "why": "可能對台股造成大幅波動",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-drop",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n521c7d",
+   "title_zh": "美國降息提前到明年下半年- 日報",
+   "summary": "美國降息提前到明年下半年",
+   "why": "可能改變利率路徑與市場預期",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "us-rate-cut",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n4cbe31",
+   "title_zh": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
+   "summary": "台股進入類股分化期，法人聚焦FOMC與美CPI",
+   "why": "可能影響台股整體走勢",
+   "status": "expectation",
+   "topics": [
+    "taiwan-stocks",
+    "fed-rates",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-divergence",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n6aa552",
+   "title_zh": "台積電美國第5廠正式動土！A14製程確定赴美亞利桑那布局橫跨4代製程- 產業",
+   "summary": "台積電在美國亞利桑那正式動土第5廠",
+   "why": "可能提升台積電產能與美股表現",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-us-factory",
+   "econ": 4,
+   "equity": 3,
+   "score": 7
+  },
+  {
+   "id": "n9b6b14",
+   "title_zh": "美股盤後｜OpenAI營收不及預期，AI投資疑慮再起，費半重挫逾6% 1207｜豐雲學堂2026 年 12 月",
+   "summary": "OpenAI營收不及預期，費半重挫逾6%",
+   "why": "可能影響美股AI板塊表現",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    },
+    {
+     "slug": "amd",
+     "name": "AMD"
+    }
+   ],
+   "slug": "openai-revenue",
+   "econ": 3,
+   "equity": 4,
+   "score": 7
+  },
+  {
+   "id": "n9ca120",
+   "title_zh": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券",
+   "summary": "美股延長交易7日上路",
+   "why": "可能影響台股投資人交易時間與流動性",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "us-extended-trading",
+   "econ": 3,
+   "equity": 4,
+   "score": 7
+  },
+  {
+   "id": "n9d11c9",
+   "title_zh": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
+   "summary": "黃仁勳去留由輝達董事會決定，降息或能抑制通膨",
+   "why": "可能影響美股AI板塊與利率走勢",
+   "status": "opinion",
+   "topics": [
+    "us-stocks",
+    "fed-rates",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    }
+   ],
+   "slug": "nvidia-ceo",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n8d297d",
+   "title_zh": "印度央行升息2碼至6%",
+   "summary": "印度央行升息2碼至6%",
+   "why": "可能影響全球資金流向與新興市場股市",
+   "status": "fact",
+   "topics": [
+    "china-economy",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "india-rate-hike",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "n0b64a4",
+   "title_zh": "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+   "summary": "Trump批評聯準會預期升息",
+   "why": "可能影響美股市場情緒與利率預期",
+   "status": "opinion",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "trump-fed-critique",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  }
+ ],
+ "merged": [
+  [
+   "n05ee02",
+   "nb1bfcf"
+  ],
+  [
+   "n9b6b14",
+   "n9ca120"
+  ],
+  [
+   "n6aa552",
+   "n4cbe31"
+  ],
+  [
+   "n8d297d",
+   "na0336f"
+  ],
+  [
+   "n521c7d",
+   "n0b64a4"
+  ]
+ ]
+}

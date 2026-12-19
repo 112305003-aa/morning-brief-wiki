@@ -1,0 +1,134 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "美聯儲於12月10日宣布升息一碼[[2026-12-10-fed-hike-1-code]]。此舉導致美股全線大跌[[2026-12-10-fed-hike-market-drop]]。美國聯準會鷹式升息亦使台灣央行面臨更大壓力[[2026-12-10-fed-hike-taiwan-pressure]]。美股尾盤因升息訊息而收復跌幅，費半與美光分別飆升超3%與11%[[2026-12-10-fed-hike-us-recovery]]",
+  "timeline": [
+   {
+    "news": "2026-12-10-fed-hike-1-code",
+    "text": "美聯準會宣布升息一碼"
+   },
+   {
+    "news": "2026-12-10-fed-hike-market-drop",
+    "text": "美股全線大跌"
+   },
+   {
+    "news": "2026-12-10-fed-hike-taiwan-pressure",
+    "text": "台灣央行面臨升息壓力增加"
+   },
+   {
+    "news": "2026-12-10-fed-hike-us-recovery",
+    "text": "Fed鷹派升息，美股尾盤收復跌幅"
+   },
+   {
+    "news": "2026-12-10-fed-hike-tsm-ad",
+    "text": "Fed升息1碼，美光飆11％、費半漲逾3％"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "美股在12月10日因升息擔憂而全線大跌，四大指數收黑[[2026-12-10-us-stocks-black-1211]]。然而，Fed升息後美股尾盤仍有回復，費半與美光分別上漲超3%與11%[[2026-12-10-fed-hike-us-recovery]]。台積電ADR在升息訊息中亦上漲1.12%，顯示部分科技股仍具韌性[[2026-12-10-fed-hike-tsm-ad]]",
+  "timeline": [
+   {
+    "news": "2026-12-10-fed-hike-market-drop",
+    "text": "美股全線大跌"
+   },
+   {
+    "news": "2026-12-10-us-stocks-black-1211",
+    "text": "美股四大指數收黑 1211"
+   },
+   {
+    "news": "2026-12-10-fed-hike-us-recovery",
+    "text": "美股尾盤收復跌幅"
+   },
+   {
+    "news": "2026-12-10-fed-hike-tsm-ad",
+    "text": "美股收盤，費半漲逾3％"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-inflation",
+  "state": "市場持續關注美國通膨走勢，核心CPI不含能源與商品指標顯示通膨壓力仍在[[2026-11-29-core-cpi-release]]。美聯儲升息一碼後，投資者對AI融資疑慮再起[[2026-12-10-us-stocks-black-1211]]。",
+  "timeline": [
+   {
+    "news": "2026-12-10-fed-hike-1-code",
+    "text": "美聯準會升息以抑制通膨"
+   },
+   {
+    "news": "2026-12-10-fed-hike-taiwan-pressure",
+    "text": "美國通膨壓力影響台灣央行政策"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "台股於12月10日大幅下跌，外資再砍82億，三大法人賣超74.92億元[[2026-12-10-taiwan-stock-3w9]]。台積電與0050遭外資提款逾3兆，顯示外資對台積電的信心受挫[[2026-12-10-tsm-0050-outflow]]。",
+  "timeline": [
+   {
+    "news": "2026-12-10-taiwan-stock-crash",
+    "text": "台股大盤失守37,000點"
+   },
+   {
+    "news": "2026-12-10-taiwan-stock-3w9",
+    "text": "台股失守3萬9關，外資再砍82億"
+   },
+   {
+    "news": "2026-12-10-tsm-0050-outflow",
+    "text": "台積電、0050遭外資提款逾3兆"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "AI晶片相關股票於12月10日表現強勁，推升納斯達克指數[[2026-12-10-fed-hike-tsm-ad]]。",
+  "timeline": [
+   {
+    "news": "2026-12-10-us-stocks-black-1211",
+    "text": "AI融資疑慮再起，美股四大指數收黑 1211"
+   },
+   {
+    "news": "2026-12-10-fed-hike-us-recovery",
+    "text": "費半漲逾3% 美光飆11%"
+   },
+   {
+    "news": "2026-12-10-fed-hike-tsm-ad",
+    "text": "台積電ADR漲1.12%"
+   },
+   {
+    "news": "2026-12-10-tsm-100-drop",
+    "text": "台積電盤中跌100元"
+   }
+  ]
+ },
+ {
+  "page": "companies/msft",
+  "state": "（尚無資料）",
+  "timeline": [
+   {
+    "news": "2026-12-10-fed-hike-us-recovery",
+    "text": "費半漲逾3%"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsm",
+  "state": "台積電今日遭外資大規模提款，外資總額逾3兆，成為今年賣超近九成的主要原因[[2026-12-10-tsm-0050-outflow]]。此舉顯示外資對台積電短期現金流的擔憂[[2026-12-10-tsm-0050-outflow]]。",
+  "timeline": [
+   {
+    "news": "2026-12-10-tsm-0050-outflow",
+    "text": "台積電遭外資提款逾3兆"
+   }
+  ]
+ },
+ {
+  "page": "companies/0050",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-10-tsm-0050-outflow",
+    "text": "0050遭外資提款逾3兆"
+   }
+  ]
+ }
+]

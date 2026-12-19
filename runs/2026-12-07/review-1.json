@@ -1,0 +1,13 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/taiwan-stocks",
+   "where": "state",
+   "news": "2026-12-06-foreign-traders-sell-107b",
+   "sentence": "外資今日仍持續買超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-foreign-traders-sell-107b]]。",
+   "problem": "The referenced news card reports 外資賣超107億, not 買超. The sentence incorrectly states that 外資買超.",
+   "fix": "改為『外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-foreign-traders-sell-107b]]。』"
+  }
+ ]
+}

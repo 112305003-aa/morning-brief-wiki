@@ -1,0 +1,182 @@
+{
+ "top": [
+  {
+   "id": "nbb1c60",
+   "title_zh": "美聯儲下週可能升息，預計2027年再加兩次",
+   "summary": "美聯儲預計下週升息，2027年將再加兩次利率",
+   "why": "可能影響全球資金成本與股市走向",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-expected-rate-hike",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n9b6b14",
+   "title_zh": "美股非農數據意外低迷，輝達跌近8% 台積電ADR跌超4%",
+   "summary": "非農數據低於預期，導致輝達與台積電ADR大幅下跌",
+   "why": "可能引發市場對科技股的拋售壓力",
+   "status": "fact",
+   "topics": [
+    "us-jobs",
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "輝達"
+    },
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "us-nonfarm-nvidia-tsmc-drop",
+   "econ": 4,
+   "equity": 5,
+   "score": 9
+  },
+  {
+   "id": "na88092",
+   "title_zh": "外資持股創21年低點　台積電失寵　外媒揭示原因",
+   "summary": "外資持有台積電比例降至21年新低，顯示失寵",
+   "why": "可能導致台積電股價波動與市場情緒變化",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-foreign-holdings-drop",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n4a0ce4",
+   "title_zh": "台股大跌1,079點 收於40,963點 三大法人賣超411.47億元",
+   "summary": "台股單日跌逾千點，法人賣超逾411億",
+   "why": "可能影響投資人信心與短線資金流向",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-market-drop-1k",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n5485af",
+   "title_zh": "市場仍在等待下週Fed升息　交易員已大額押注明年底降息",
+   "summary": "交易員大量押注Fed明年底降息，市場關注下週升息決策",
+   "why": "可能影響債券與股市的資金配置",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "market-bets-fed-rate-decision",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n36cad8",
+   "title_zh": "新台幣盤中跌破33元，央行尾盤出手守住32元關口",
+   "summary": "新台幣匯率跌破33元，央行於收盤前介入防守",
+   "why": "可能影響台灣進出口成本與資金流向",
+   "status": "fact",
+   "topics": [
+    "tw-central-bank",
+    "geopolitics"
+   ],
+   "companies": [],
+   "slug": "twd-depreciation-cbank-action",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "neb1004",
+   "title_zh": "油價因美國失業與庫存上升跌至83美元/桶",
+   "summary": "美國失業增加與庫存上升導致油價下跌",
+   "why": "可能降低能源成本並影響相關產業股價",
+   "status": "fact",
+   "topics": [
+    "oil-energy"
+   ],
+   "companies": [],
+   "slug": "oil-price-fall-us-job-inventory",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n0a9739",
+   "title_zh": "Nvidia之外的AI晶片股推薦　三檔值得關注",
+   "summary": "介紹三檔除Nvidia外的AI晶片股票",
+   "why": "可能吸引資金流入新興AI半導體公司",
+   "status": "opinion",
+   "topics": [
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "ai-chip-stocks-alternative",
+   "econ": 1,
+   "equity": 4,
+   "score": 5
+  },
+  {
+   "id": "n1bd8c2",
+   "title_zh": "外資買超363億　三大法人合計買進526億　台股突破42,000點",
+   "summary": "外資與投信大幅買超，台股站上42,000點",
+   "why": "可能推升台股指數與提升市場流動性",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "foreign-buying-boosts-taiwan-index",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "n4cabc1",
+   "title_zh": "川普稱聯準會主席沃什讚揚經濟，仍預告將持續升息",
+   "summary": "川普表示聯準會主席讚揚經濟但將繼續升息",
+   "why": "可能影響市場對未來升息路徑的預期",
+   "status": "opinion",
+   "topics": [
+    "fed-rates"
+   ],
+   "companies": [],
+   "slug": "trump-fed-chair-praise-rate-hike",
+   "econ": 4,
+   "equity": 1,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n4cabc1",
+   "n4e21c7",
+   "n26f658",
+   "nbb1c60"
+  ]
+ ]
+}

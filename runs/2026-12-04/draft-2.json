@@ -1,0 +1,92 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲將於下週再度升息，且預計2027年將再加兩次利率[[2026-12-03-fed-expected-rate-hike]]。交易員持續押注年底前可能降息，顯示市場對短期升息仍保持高度關注[[2026-12-03-market-bets-fed-rate-decision]]。前總統川普認為聯準會主席沃什讚揚經濟表現，但仍將持續升息，屬於個人觀點[[2026-12-03-trump-fed-chair-praise-rate-hike]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-fed-expected-rate-hike",
+    "text": "美聯儲預計下週升息，並預期2027年再加兩次"
+   },
+   {
+    "news": "2026-12-03-market-bets-fed-rate-decision",
+    "text": "交易員預期Fed明年底降息，並關注下週升息決策"
+   },
+   {
+    "news": "2026-12-03-trump-fed-chair-praise-rate-hike",
+    "text": "川普認為聯準會主席讚揚經濟，但將持續升息"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "今日台股大跌逾千點，三大法人合計賣超超過411億元，顯示市場情緒轉弱[[2026-12-03-taiwan-market-drop-1k]]。同時外資買超363億，三大法人合計買進526億，助推台指突破42,000點，顯示資金流向仍有支撐力量[[2026-12-03-foreign-buying-boosts-taiwan-index]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-taiwan-market-drop-1k",
+    "text": "台股單日跌逾千點，法人賣超逾411億"
+   },
+   {
+    "news": "2026-12-03-foreign-buying-boosts-taiwan-index",
+    "text": "外資與投信大幅買超，台股站上42,000點"
+   }
+  ]
+ },
+ {
+  "page": "topics/tw-central-bank",
+  "state": "新台幣盤中跌破33元，央行於收盤前介入守住32元關口，顯示央行仍積極維持匯率穩定[[2026-12-03-twd-depreciation-cbank-action]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-twd-depreciation-cbank-action",
+    "text": "新台幣匯率跌破33元，央行於收盤前介入防守"
+   }
+  ]
+ },
+ {
+  "page": "topics/oil-energy",
+  "state": "油價因美國失業率上升與庫存增加而回落至每桶83美元[[2026-12-03-oil-price-fall-us-job-inventory]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-oil-price-fall-us-job-inventory",
+    "text": "美國失業增加與庫存上升導致油價跌至83美元/桶"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "美股非農數據低於預期，導致輝達股價跌近8%且台積電ADR跌超4%，對AI晶片需求前景帶來短暫衝擊[[2026-12-03-us-nonfarm-nvidia-tsmc-drop]]。分析師則提出除Nvidia外的其他AI晶片股票值得關注，屬於個人觀點[[2026-12-03-ai-chip-stocks-alternative]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-us-nonfarm-nvidia-tsmc-drop",
+    "text": "非農數據低於預期，導致輝達跌近8%與台積電ADR跌超4%"
+   },
+   {
+    "news": "2026-12-03-ai-chip-stocks-alternative",
+    "text": "作者推薦除Nvidia外的三檔AI晶片股值得關注"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "美股非農數據不佳使輝達股價跌近8%，顯示短期內市場對其業績持保留態度[[2026-12-03-us-nonfarm-nvidia-tsmc-drop]]",
+  "timeline": [
+   {
+    "news": "2026-12-03-us-nonfarm-nvidia-tsmc-drop",
+    "text": "非農數據低於預期，導致Nvidia股價跌近8%"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "截至今日，外資持有台積電比例已跌至21年新低，顯示近期失寵的趨勢持續[[2026-12-03-tsmc-foreign-holdings-drop]]。⚠️ 預期轉變：先前外資加碼83億元的正面預期已被外資持股下降所取代[[2026-11-29-foreign-buy-tsmc-83b]]。同時，美國非農就業數據不及預期，導致輝達與台積電ADR同步大幅下跌，市場預期短期內股價波動加劇[[2026-12-03-us-nonfarm-nvidia-tsmc-drop]]。",
+  "timeline": [
+   {
+    "news": "2026-12-03-us-nonfarm-nvidia-tsmc-drop",
+    "text": "非農數據低於預期，導致台積電ADR跌超4%"
+   },
+   {
+    "news": "2026-12-03-tsmc-foreign-holdings-drop",
+    "text": "外資持有台積電比例降至21年新低，顯示失寵"
+   }
+  ]
+ }
+]

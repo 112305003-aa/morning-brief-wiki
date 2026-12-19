@@ -1,0 +1,225 @@
+{
+ "top": [
+  {
+   "id": "n9587ff",
+   "title_zh": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
+   "summary": "美聯準會宣布升息一碼",
+   "why": "可能影響美股與台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-inflation",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-hike-1-code",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n1d83e1",
+   "title_zh": "華爾街擔憂美聯儲加息過猛：美股全線大跌，黃金白銀同步跳水！",
+   "summary": "美股全線大跌",
+   "why": "可能影響美股整體走勢",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-hike-market-drop",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n1d4200",
+   "title_zh": "美國聯準會鷹式升息中經院：台灣央行壓力增加",
+   "summary": "美國聯準會鷹式升息中",
+   "why": "可能影響台灣央行政策與股市",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-inflation",
+    "tw-central-bank"
+   ],
+   "companies": [],
+   "slug": "fed-hike-taiwan-pressure",
+   "econ": 5,
+   "equity": 3,
+   "score": 8
+  },
+  {
+   "id": "n120d14",
+   "title_zh": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211",
+   "summary": "美股四大指數收黑",
+   "why": "可能影響美股整體走勢",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "us-inflation",
+    "semiconductors-ai"
+   ],
+   "companies": [],
+   "slug": "us-stocks-black-1211",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n4b5f8e",
+   "title_zh": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
+   "summary": "Fed鷹派升息，美股尾盤收復跌幅",
+   "why": "可能帶動美股波動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "msft",
+     "name": "微軟"
+    }
+   ],
+   "slug": "fed-hike-us-recovery",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n90cfa8",
+   "title_zh": "美股收盤》Fed升息1碼！美光飆11％、費半漲逾3％ 台積電ADR漲1.12％",
+   "summary": "Fed升息1碼，美光飆11％",
+   "why": "可能影響美股與台股ADR",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "msft",
+     "name": "微軟"
+    },
+    {
+     "slug": "tsm",
+     "name": "台積電"
+    }
+   ],
+   "slug": "fed-hike-tsm-ad",
+   "econ": 4,
+   "equity": 4,
+   "score": 8
+  },
+  {
+   "id": "n372848",
+   "title_zh": "台股大盤暴跌失守37,000點，晉泰、資拓宏宇、北極星藥業逆勢亮燈",
+   "summary": "台股大盤暴跌失守37,000點",
+   "why": "可能影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-crash",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "ncec497",
+   "title_zh": "台股失守3萬9關 外資再砍82億、三大法人賣超74.92億元",
+   "summary": "台股失守3萬9關",
+   "why": "可能影響台股整體走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-3w9",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n7b6e64",
+   "title_zh": "占今年賣超近9成！台積電、0050遭外資提款逾3兆 網曝原因：清楚台灣人信仰",
+   "summary": "台積電、0050遭外資提款逾3兆",
+   "why": "可能影響台股權值股走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsm",
+     "name": "台積電"
+    },
+    {
+     "slug": "0050",
+     "name": "0050"
+    }
+   ],
+   "slug": "tsm-0050-outflow",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "nbea5b3",
+   "title_zh": "台積電盤中跌100元「史上第7大」！陷2000元保衛戰 分析師：先別接刀",
+   "summary": "台積電盤中跌100元",
+   "why": "可能影響台股權值股走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsm",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsm-100-drop",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  }
+ ],
+ "merged": [
+  [
+   "n372848",
+   "nc44f73",
+   "nbc1685",
+   "nd84f68",
+   "n0abfd5",
+   "nccc4cc",
+   "n903b77",
+   "nbea5b3",
+   "nb316a8",
+   "nbec135",
+   "n821836",
+   "n7b6e64",
+   "nd74b0e",
+   "nb8daac"
+  ],
+  [
+   "n120d14",
+   "n4b5f8e",
+   "n90cfa8"
+  ],
+  [
+   "n1d4200",
+   "n9587ff"
+  ],
+  [
+   "n1d83e1"
+  ]
+ ]
+}

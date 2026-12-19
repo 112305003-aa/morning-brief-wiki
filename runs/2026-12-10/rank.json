@@ -1,0 +1,215 @@
+{
+ "top": [
+  {
+   "id": "n1d4200",
+   "title_zh": "美聯儲鷹式升息 台灣央行壓力加大",
+   "summary": "美聯儲鷹式升息，台灣央行面臨壓力",
+   "why": "可能影響台灣利率走向及資金流動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "fed-hawkish-rate-hike",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n4b5f8e",
+   "title_zh": "美股盤後Fed鷹派升息 美光飆11%",
+   "summary": "Fed升息，美光股價飆升11%",
+   "why": "可能帶動美股科技股大幅波動",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    }
+   ],
+   "slug": "fed-hawkish-us-stocks",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n90cfa8",
+   "title_zh": "美股收盤 Fed升息1碼 美光飆11% 台積電ADR漲1.12%",
+   "summary": "美股收盤 Fed升息1碼，美光飆11%，台積電ADR漲1.12%",
+   "why": "可能帶動美股科技股及台積電ADR走勢",
+   "status": "fact",
+   "topics": [
+    "fed-rates",
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    },
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "fed-hike-us-taiwan",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n3f6a07",
+   "title_zh": "美聯儲12/8-9 FOMC會議",
+   "summary": "美聯儲12/8-9 FOMC會議",
+   "why": "可能決定利率政策，影響市場走勢",
+   "status": "fact",
+   "topics": [
+    "fed-rates"
+   ],
+   "companies": [],
+   "slug": "fed-fomc-meeting",
+   "econ": 5,
+   "equity": 4,
+   "score": 9
+  },
+  {
+   "id": "n32edad",
+   "title_zh": "台股重挫2100點 陳嘉偉揭4隱憂",
+   "summary": "台股重挫2100點，陳嘉偉揭4隱憂",
+   "why": "可能影響台股整體走勢及投資者情緒",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-crash",
+   "econ": 3,
+   "equity": 5,
+   "score": 8
+  },
+  {
+   "id": "n12c709",
+   "title_zh": "台積電營收月減 可能跌破2100元",
+   "summary": "台積電營收月減，可能跌破2100元",
+   "why": "可能影響台積電股價及台股表現",
+   "status": "expectation",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-revenue-drop",
+   "econ": 3,
+   "equity": 3,
+   "score": 6
+  },
+  {
+   "id": "n457c9d",
+   "title_zh": "美國消費者物價指數 3.7%",
+   "summary": "美國消費者物價指數 3.7%",
+   "why": "可能影響美聯儲政策走向及市場預期",
+   "status": "fact",
+   "topics": [
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "cpi-3-7",
+   "econ": 4,
+   "equity": 2,
+   "score": 6
+  },
+  {
+   "id": "nc8f6a2",
+   "title_zh": "台積電除息 台股開盤預計蒸發逾55點",
+   "summary": "台積電除息，台股開盤預計蒸發逾55點",
+   "why": "可能影響台股開盤表現及投資者行為",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-dividend-impact",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "ne1dbb4",
+   "title_zh": "台積電除息前買盤縮手 仍有填息機會",
+   "summary": "台積電除息前買盤縮手，仍有填息機會",
+   "why": "可能影響台積電除息日股價波動",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-dividend-trading",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "n840537",
+   "title_zh": "油價升高 由於油輪攻擊",
+   "summary": "油價升高，因油輪攻擊",
+   "why": "可能影響能源市場及相關股價",
+   "status": "fact",
+   "topics": [
+    "oil-energy"
+   ],
+   "companies": [],
+   "slug": "oil-price-rise",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  }
+ ],
+ "merged": [
+  [
+   "n1d4200",
+   "n4b5f8e",
+   "n90cfa8",
+   "n3f6a07"
+  ],
+  [
+   "n32edad",
+   "nc8f6a2",
+   "ne1dbb4"
+  ],
+  [
+   "n12c709"
+  ],
+  [
+   "n457c9d"
+  ],
+  [
+   "n6d5b8c"
+  ],
+  [
+   "n840537"
+  ]
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動。分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益。同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策。",
+  "timeline": [
+   {
+    "news": "2026-12-05-us-rate-cut",
+    "text": "美國降息預期提前到明年下半年"
+   },
+   {
+    "news": "2026-12-05-trump-fed-critique",
+    "text": "特朗普批評聯準會預期升息"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱。外資在前一個交易日已大量買進台積電，然而昨日跌勢仍使其股價受挫。",
+  "timeline": [
+   {
+    "news": "2026-12-05-taiwan-stock-crash",
+    "text": "台股跌幅達2077點"
+   },
+   {
+    "news": "2026-12-05-tsmc-drop",
+    "text": "台積電跌120元"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降，進一步影響其營收預測。AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲，顯示投資者仍對 AI 產業保持熱情。",
+  "timeline": [
+   {
+    "news": "2026-12-05-tsmc-us-factory",
+    "text": "台積電美國第5廠正式動土"
+   },
+   {
+    "news": "2026-12-05-openai-revenue",
+    "text": "OpenAI營收不及預期，費半重挫逾6%"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "美股延長交易7日上路，對台股及台灣投資人產生影響，市場情緒仍保持樂觀。",
+  "timeline": [
+   {
+    "news": "2026-12-05-us-extended-trading",
+    "text": "美股延長交易7日上路"
+   },
+   {
+    "news": "2026-12-05-openai-revenue",
+    "text": "OpenAI營收不及預期，費半重挫逾6%"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價。",
+  "timeline": [
+   {
+    "news": "2026-12-05-tsmc-drop",
+    "text": "台積電跌120元"
+   },
+   {
+    "news": "2026-12-05-tsmc-us-factory",
+    "text": "台積電美國第5廠正式動土"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，並可能影響 NVIDIA 的股價走勢[[2026-12-05-nvidia-ceo]]。",
+  "timeline": [
+   {
+    "news": "2026-12-05-nvidia-ceo",
+    "text": "黃仁勳去留由輝達董事會決定"
+   }
+  ]
+ },
+ {
+  "page": "companies/amd",
+  "state": "截至今日，AMD 尚未公布任何新動態，市場對其未來表現仍保持觀望態度。市場預期未有重大變動，並未收到任何關於產品或財報的更新。分析師認為，AMD 仍需等待下一季財報以評估其競爭力。",
+  "timeline": [
+   {
+    "news": "2026-12-05-openai-revenue",
+    "text": "OpenAI營收不及預期，費半重挫逾6%"
+   }
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-12-10-fed-hike-1-code",
+   "sentence": "美聯儲於12月10日宣布升息一碼，市場預期通膨將回落至2%目標水準[[2026-12-10-fed-hike-1-code]]。",
+   "problem": "The news card only states that the Fed raised rates; it does not mention expectations that inflation will return to 2%.",
+   "fix": "Remove the inflation expectation or cite a news card that actually reports it."
+  },
+  {
+   "page": "topics/us-inflation",
+   "where": "state",
+   "news": "2026-11-29-core-cpi-release",
+   "sentence": "市場持續關注美國通膨走勢，核心CPI不含能源與商品指標顯示通膨壓力仍在[[2026-11-29-core-cpi-release]]。",
+   "problem": "The referenced slug is not present in the provided news cards.",
+   "fix": "Replace with a valid slug or remove the citation."
+  },
+  {
+   "page": "topics/us-inflation",
+   "where": "state",
+   "news": "2026-12-10-fed-hike-1-code",
+   "sentence": "美聯儲升息一碼後，通膨壓力被視為未減，投資者對AI融資疑慮再起[[2026-12-10-us-stocks-black-1211]]。",
+   "problem": "The news card does not state that inflation pressure is seen as unchanged; it only reports market reaction.",
+   "fix": "Omit the claim about unchanged inflation pressure or find a supporting news card."
+  },
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "2026-12-18-moodys-cuts-tsmc-demand",
+   "sentence": "台積電CoWoS需求因輝達與Google供應受限而下降，市場預期需求將進一步減弱[[2026-12-18-moodys-cuts-tsmc-demand]]。",
+   "problem": "The referenced slug is not present in the provided news cards.",
+   "fix": "Replace with a valid slug or remove the citation."
+  }
+ ]
+}

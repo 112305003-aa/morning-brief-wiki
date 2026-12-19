@@ -1,0 +1,34 @@
+---
+title: 台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元
+type: news
+date: 2026-12-12
+source: Yahoo股市
+url: https://news.google.com/rss/articles/CBMigwNBVV95cUxNM1RkTElGaEQ5R1oyZk51QW5VSlRnNDRCR2w1MzVQZ3VvY2haRDR4SVhzM3RZcTVUbXlPcHhFRmtWLXFLUlo2b2I4ZUMtb2JBaVBYdFdkR3h1X1BQaE5UTW5QdUF0dWgzMnJxVWFSc2RIYkRiUkd4cTA5NktfMHBiX0pHYzVlaUtwLXdmQzhxd3prbWZYTFlfV3RXaXo0ZVpLWmdNa1JfNGIyZGtzZ0QzMktKUjFUR2tXRzV4RU9adXc3Vlc3MlhaUVJ6RzN4Zll6WHJ1YVZvSzJKUE9CR1dYcmFSSkVEV1ZVTEVCZjQ0cTZHTGVPRE43QUZmTU1oclBJcFprcnF0MXBLWmN0QTdIV2h0Qk8xeDZJZ3dFLUV1YlhxT2k4T3hZNkZCV29aT0NZb0dxZ3MyRkwxUHhPT09yclVvMnprbTEyZ1VWY3E4QmF5QjFEb25xWDhxSGlmcERidXEtelpSWHN0VDE0TnhEN1o3UEVYYjBETkhxRlVkXzFJQUE?oc=5
+status: fact
+econ: 2
+equity: 5
+score: 7
+rank: 5
+topics: [taiwan-stocks, semiconductors-ai]
+companies: [tsmc]
+summary: 台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元
+---
+
+## 一句話重點
+
+台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元
+
+## 為什麼重要
+
+可能推升台積電股價，影響台股整體走勢
+
+## 原始報導
+
+- 原標題：台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元
+- 媒體：Yahoo股市（2026-12-12）
+- 連結：<https://news.google.com/rss/articles/CBMigwNBVV95cUxNM1RkTElGaEQ5R1oyZk51QW5VSlRnNDRCR2w1MzVQZ3VvY2haRDR4SVhzM3RZcTVUbXlPcHhFRmtWLXFLUlo2b2I4ZUMtb2JBaVBYdFdkR3h1X1BQaE5UTW5QdUF0dWgzMnJxVWFSc2RIYkRiUkd4cTA5NktfMHBiX0pHYzVlaUtwLXdmQzhxd3prbWZYTFlfV3RXaXo0ZVpLWmdNa1JfNGIyZGtzZ0QzMktKUjFUR2tXRzV4RU9adXc3Vlc3MlhaUVJ6RzN4Zll6WHJ1YVZvSzJKUE9CR1dYcmFSSkVEV1ZVTEVCZjQ0cTZHTGVPRE43QUZmTU1oclBJcFprcnF0MXBLWmN0QTdIV2h0Qk8xeDZJZ3dFLUV1YlhxT2k4T3hZNkZCV29aT0NZb0dxZ3MyRkwxUHhPT09yclVvMnprbTEyZ1VWY3E4QmF5QjFEb25xWDhxSGlmcERidXEtelpSWHN0VDE0TnhEN1o3UEVYYjBETkhxRlVkXzFJQUE?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[taiwan-stocks]]、[[semiconductors-ai]]、[[tsmc]]

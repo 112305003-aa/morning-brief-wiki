@@ -1,0 +1,105 @@
+{
+ "steps": [
+  {
+   "page": "topics/fed-rates",
+   "action": "update",
+   "name": "fed-rates",
+   "reason": "新聞卡涉及聯準會升息預期與全球利率緊縮",
+   "timeline": [
+    {
+     "news": "2026-11-29-fed-hint-rate-hike",
+     "text": "美聯儲官員暗示未來可能再升息一碼（預期）"
+    },
+    {
+     "news": "2026-11-29-fed-tw-rate-views",
+     "text": "合庫首席經濟學家認為美國與台灣央行可能升息"
+    },
+    {
+     "news": "2026-11-29-global-rate-tightening",
+     "text": "央行若Q4不升息，全球利率緊縮將使國銀存放利差進一步擴大（預期）"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-inflation",
+   "action": "update",
+   "name": "us-inflation",
+   "reason": "核心CPI發布屬於美國通膨相關資訊",
+   "timeline": [
+    {
+     "news": "2026-11-29-core-cpi-release",
+     "text": "美國公布不含能源與商品的核心CPI指標"
+    }
+   ]
+  },
+  {
+   "page": "companies/tsmc",
+   "action": "update",
+   "name": "tsmc",
+   "reason": "外資大量買進台積電的事實",
+   "timeline": [
+    {
+     "news": "2026-11-29-foreign-buy-tsmc-83b",
+     "text": "外資在台積電加碼83億元，並大量買進00981A"
+    }
+   ]
+  },
+  {
+   "page": "topics/taiwan-stocks",
+   "action": "update",
+   "name": "taiwan-stocks",
+   "reason": "外資買超與賣超相關的台股資訊",
+   "timeline": [
+    {
+     "news": "2026-11-29-foreign-buy-342b",
+     "text": "外資單日買超342億元，ETF成交量佔一半"
+    },
+    {
+     "news": "2026-11-29-foreign-sell-record-ai",
+     "text": "外資11月賣超1.12兆，法人指出AI多頭是關鍵"
+    }
+   ]
+  },
+  {
+   "page": "topics/us-stocks",
+   "action": "update",
+   "name": "us-stocks",
+   "reason": "美股走勢與半導體相關指數表現",
+   "timeline": [
+    {
+     "news": "2026-11-29-us-stocks-fortune-semicon",
+     "text": "美股持續走強，費半指數早盤上漲2%"
+    }
+   ]
+  },
+  {
+   "page": "topics/oil-energy",
+   "action": "update",
+   "name": "oil-energy",
+   "reason": "油價創新高影響熱泵需求",
+   "timeline": [
+    {
+     "news": "2026-11-29-oil-price-heat-pumps",
+     "text": "油價創新高提升新英格蘭地區熱泵的銷售需求"
+    }
+   ]
+  },
+  {
+   "page": "topics/treasury-yields",
+   "action": "update",
+   "name": "treasury-yields",
+   "reason": "涉及國庫券與CD收益率比較及全球利率緊縮預期",
+   "timeline": [
+    {
+     "news": "2026-11-29-cd-vs-tb-yield",
+     "text": "分析師比較CD與國庫券在25,000美元投資下的收益率，認為哪個更高"
+    },
+    {
+     "news": "2026-11-29-global-rate-tightening",
+     "text": "央行若Q4不升息，全球利率緊縮將使國銀存放利差進一步擴大（預期）"
+    }
+   ]
+  }
+ ],
+ "skipped": []
+}

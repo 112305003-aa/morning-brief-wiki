@@ -1,0 +1,195 @@
+{
+ "top": [
+  {
+   "id": "n3fb254",
+   "title_zh": "小摩兩年來首降台積電 CoWoS 需求預測，輝達 Rubin 放量延後、Google TPU 受限",
+   "summary": "小摩下調台積電 CoWoS 需求預測，並指出輝達與 Google 相關產品供應受限",
+   "why": "可能影響台積電營收與半導體產業股價走勢",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    },
+    {
+     "slug": "nvidia",
+     "name": "輝達"
+    },
+    {
+     "slug": "google",
+     "name": "Google"
+    }
+   ],
+   "slug": "moodys-cuts-tsmc-demand",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n8a566f",
+   "title_zh": "AI 晶片股強勢反彈，納指大漲 4.14%，科技股帶動美股全面回彈",
+   "summary": "AI 晶片相關股票表現強勁，推升納斯達克指數",
+   "why": "可能提升 AI 相關產業股價，帶動美股科技板塊上揚",
+   "status": "fact",
+   "topics": [
+    "semiconductors-ai",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "ai-chip-stocks-rebound",
+   "econ": 2,
+   "equity": 4,
+   "score": 6
+  },
+  {
+   "id": "n749f72",
+   "title_zh": "華爾街股市持續上漲，市場熱度延燒",
+   "summary": "美股四大指數收紅，市場情緒持續樂觀",
+   "why": "可能帶動美股大盤及相關權值股走高",
+   "status": "fact",
+   "topics": [
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "us-stocks-rally",
+   "econ": 1,
+   "equity": 4,
+   "score": 5
+  },
+  {
+   "id": "ncfb434",
+   "title_zh": "美國國債殖利率小幅變動，10 年期持續低於 5%",
+   "summary": "美國 10 年期國債殖利率維持在 5% 以下，市場波動有限",
+   "why": "可能影響資金成本與股債配置策略",
+   "status": "fact",
+   "topics": [
+    "treasury-yields"
+   ],
+   "companies": [],
+   "slug": "treasury-yields-stable",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n982ef7",
+   "title_zh": "油價因中東油輪襲擊預計本週上漲",
+   "summary": "受中東油輪襲擊影響，油價預計本週上漲",
+   "why": "可能推升能源成本，進而影響通膨與相關產業股價",
+   "status": "expectation",
+   "topics": [
+    "oil-energy",
+    "geopolitics"
+   ],
+   "companies": [],
+   "slug": "oil-price-raises-on-attacks",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n5a8d97",
+   "title_zh": "美股一週回顧：道瓊、那指連續上漲，標普短暫回彈",
+   "summary": "美股三大指數本週表現強勁，標普指數短暫回彈",
+   "why": "可能提升投資者信心，帶動美股持續上揚",
+   "status": "fact",
+   "topics": [
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "us-stocks-weekly-review",
+   "econ": 2,
+   "equity": 3,
+   "score": 5
+  },
+  {
+   "id": "n55b5ac",
+   "title_zh": "道瓊指數上漲逾 600 點，台積電 ADR 逆跌",
+   "summary": "道瓊指數收盤上漲逾 600 點，台積電 ADR 走低",
+   "why": "可能顯示美股大盤走勢與台積電股價走向不一致，影響投資者配置",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "taiwan-stocks"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "dow-up-tsmc-adr-down",
+   "econ": 1,
+   "equity": 4,
+   "score": 5
+  },
+  {
+   "id": "n752229",
+   "title_zh": "CBO 發布 2026 年 GDP 與利率預測報告",
+   "summary": "CBO 公布 2026 年美國 GDP 成長與利率走向的預測",
+   "why": "可能影響市場對未來經濟成長與貨幣政策的預期",
+   "status": "expectation",
+   "topics": [
+    "us-inflation",
+    "fed-rates"
+   ],
+   "companies": [],
+   "slug": "cbo-gdp-interest-projections",
+   "econ": 4,
+   "equity": 1,
+   "score": 5
+  },
+  {
+   "id": "n041a3d",
+   "title_zh": "特朗普要求罷免聯儲官員 Lisa Cook，暗示聯儲政策可能受政治干預",
+   "summary": "特朗普公開表示希望罷免聯儲局長 Lisa Cook",
+   "why": "可能影響市場對美聯儲獨立性的預期，進而影響利率走向",
+   "status": "opinion",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "trump-wants-feds-cook-out",
+   "econ": 3,
+   "equity": 1,
+   "score": 4
+  }
+ ],
+ "merged": [
+  [
+   "n3fb254",
+   "n3df467",
+   "n6d735b"
+  ],
+  [
+   "n749f72",
+   "nd5b5dc",
+   "n366a76",
+   "n6e60d8",
+   "n6254e4"
+  ],
+  [
+   "ncfb434",
+   "n416a98",
+   "n823f5a",
+   "na138e5"
+  ],
+  [
+   "n982ef7",
+   "ncd40c9",
+   "ne8d745",
+   "n932038",
+   "nde772f"
+  ],
+  [
+   "n041a3d",
+   "na1f9f7",
+   "ndc7af5"
+  ]
+ ]
+}

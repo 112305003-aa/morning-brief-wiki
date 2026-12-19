@@ -1,0 +1,29 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/oil-energy",
+   "where": "state",
+   "news": "2026-12-03-oil-price-fall-us-job-inventory",
+   "sentence": "油價因美國失業率上升與庫存增加而回落至每桶83美元，與先前預期油價上漲形成明顯差異",
+   "problem": "新聞卡未提及「先前預期油價上漲」",
+   "fix": "刪除「與先前預期油價上漲形成明顯差異」或改為「油價因美國失業率上升與庫存增加而回落至每桶83美元」"
+  },
+  {
+   "page": "topics/tsmc",
+   "where": "state",
+   "news": "2026-11-29-foreign-buy-tsmc-83b",
+   "sentence": "⚠️ 預期轉變：先前外資加碼83億元的正面預期已被外資持股下降所取代",
+   "problem": "引用了不存在的新聞 slug 2026-11-29-foreign-buy-tsmc-83b，且內容未在任何新聞卡中支持",
+   "fix": "移除該句或改為引用已存在的新聞卡"
+  },
+  {
+   "page": "topics/tsmc",
+   "where": "state",
+   "news": "2026-12-03-us-nonfarm-nvidia-tsmc-drop",
+   "sentence": "同時，美國非農就業數據不及預期，導致輝達與台積電ADR同步大幅下跌，市場預期短期內股價波動加劇",
+   "problem": "「市場預期短期內股價波動加劇」屬於預期，未在新聞卡中作為事實說明",
+   "fix": "改為「市場預期短期內股價波動加劇」改為「市場預期短期內股價波動加劇」或刪除此預期部分"
+  }
+ ]
+}

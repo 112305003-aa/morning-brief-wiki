@@ -1,0 +1,152 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "美聯儲官員暗示將再升息一碼，市場預期通膨升溫將迫使央行維持緊縮[[2026-11-28-fed-hints-another-rate-hike]]。就業市場持續增長，聯儲可能因此維持高利率政策以抑制通膨[[2026-11-28-us-job-growth-feds-watch]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-fed-hints-another-rate-hike",
+    "text": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注"
+   },
+   {
+    "news": "2026-11-28-us-job-growth-feds-watch",
+    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-inflation",
+  "state": "美聯儲官員暗示將再升息一碼，顯示市場預期通膨壓力仍存[[2026-11-28-fed-hints-another-rate-hike]]。就業市場持續增長，聯儲關注通膨或維持緊縮政策[[2026-11-28-us-job-growth-feds-watch]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-fed-hints-another-rate-hike",
+    "text": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注"
+   },
+   {
+    "news": "2026-11-28-us-job-growth-feds-watch",
+    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-jobs",
+  "state": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策[[2026-11-28-us-job-growth-feds-watch]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-us-job-growth-feds-watch",
+    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-stocks",
+  "state": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-nvidia-ai-stock-rally",
+    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-nvidia-ai-stock-rally",
+    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動[[2026-11-28-taiwan-stock-surge-ai-funds]]。外資賣超 3.5 兆台股，集中在兩檔重點標的[[2026-11-28-foreign-selloff-taiwan-stocks]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-taiwan-stock-surge-ai-funds",
+    "text": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動"
+   },
+   {
+    "news": "2026-11-28-foreign-selloff-taiwan-stocks",
+    "text": "外資賣超 3.5 兆台股，集中在兩檔重點標的"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "台積電 A14 製程已就緒，預計 2028 年下半年量產 1.4 奈米晶片[[2026-11-28-tsmc-a14-ready-2028]]。Nvidia 股價再度上漲，顯示 AI 晶片股持續受到零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-tsmc-a14-ready-2028",
+    "text": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產"
+   },
+   {
+    "news": "2026-11-28-nvidia-ai-stock-rally",
+    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "台積電 A14 製程已就緒，預計 2028 年下半年量產 1.4 奈米晶片[[2026-11-28-tsmc-a14-ready-2028]]。市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-tsmc-a14-ready-2028",
+    "text": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產"
+   },
+   {
+    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
+    "text": "台積電除息倒數、聯準會 12 月決議升息、AI 供應鏈雙法說"
+   }
+  ]
+ },
+ {
+  "page": "companies/delta-electronics",
+  "state": "市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。台達電預計與廣達同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
+    "text": "台達電與廣達同步出招"
+   }
+  ]
+ },
+ {
+  "page": "companies/quanta-computing",
+  "state": "市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。廣達預計與台達電同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
+    "text": "台達電與廣達同步出招"
+   }
+  ]
+ },
+ {
+  "page": "topics/oil-energy",
+  "state": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅[[2026-11-28-oil-prices-wait-opec-decision]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-oil-prices-wait-opec-decision",
+    "text": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅"
+   }
+  ]
+ },
+ {
+  "page": "topics/treasury-yields",
+  "state": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-central-bank-reduces-cd-2080b",
+    "text": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑"
+   }
+  ]
+ },
+ {
+  "page": "topics/tw-central-bank",
+  "state": "央行透過減發 2,080 億元存單來穩定匯率，帶動台幣周線止跌並結束連三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-central-bank-reduces-cd-2080b",
+    "text": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑"
+   }
+  ]
+ }
+]

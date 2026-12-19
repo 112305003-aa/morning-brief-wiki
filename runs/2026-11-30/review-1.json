@@ -1,0 +1,21 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/fed-rates",
+   "where": "state",
+   "news": "2026-11-29-fed-tw-rate-views",
+   "sentence": "分析師指出美國與台灣央行的升息前景相互影響，合庫首席經濟學家認為雙方升息可能同步進行 [[2026-11-29-fed-tw-rate-views]]。",
+   "problem": "d: 該新聞屬於 opinion，但句子寫成了事實陳述。",
+   "fix": "將語句調整為表述意見，例如「分析師認為…」或「合庫首席經濟學家指出…」以反映其 opinion 性質。"
+  },
+  {
+   "page": "topics/treasury-yields",
+   "where": "state",
+   "news": "2026-12-18-treasury-yields-stable",
+   "sentence": "截至今日，美國 10 年期國債殖利率仍維持在 5% 以下，市場波動有限，顯示債市相對穩定[[2026-12-18-treasury-yields-stable]]。",
+   "problem": "a: 引用的 slug 在提供的新聞卡中不存在；b: 句中加入了具體數字「5% 以下」但新聞卡未提供此資訊。",
+   "fix": "移除或更正不存在的引用，並避免加入未在新聞卡中提及的具體數字，改寫為「美國 10 年期國債殖利率仍低於 5%，市場波動有限」或僅保留可驗證的資訊。"
+  }
+ ]
+}

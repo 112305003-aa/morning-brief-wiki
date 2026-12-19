@@ -1,5 +1,1057 @@
 [
  {
+  "slug": "2026-11-29-cd-vs-tb-yield",
+  "path": "raw/news/2026-11-29-cd-vs-tb-yield.md",
+  "type": "news",
+  "title": "CD與國庫券收益率比較，哪個更高？",
+  "summary": "比較CD與國庫券在25,000美元投資下的收益率",
+  "date": "2026-11-29",
+  "source": "money.com",
+  "score": "2",
+  "status": "opinion",
+  "rank": "10",
+  "topics": [
+   "treasury-yields"
+  ]
+ },
+ {
+  "slug": "2026-11-29-core-cpi-release",
+  "path": "raw/news/2026-11-29-core-cpi-release.md",
+  "type": "news",
+  "title": "核心CPI不含能源與商品指標發布",
+  "summary": "美國公布不含能源與商品的核心CPI指標",
+  "date": "2026-11-29",
+  "source": "Federal Reserve Bank of St. Louis",
+  "score": "7",
+  "status": "fact",
+  "rank": "4",
+  "topics": [
+   "us-inflation",
+   "fed-rates"
+  ]
+ },
+ {
+  "slug": "2026-11-29-fed-hint-rate-hike",
+  "path": "raw/news/2026-11-29-fed-hint-rate-hike.md",
+  "type": "news",
+  "title": "美聯儲官員暗示可能再升息一碼",
+  "summary": "通膨升溫，美聯儲官員暗示未來可能再升息一碼",
+  "date": "2026-11-29",
+  "source": "商傳媒",
+  "score": "8",
+  "status": "expectation",
+  "rank": "1",
+  "topics": [
+   "fed-rates",
+   "us-inflation"
+  ]
+ },
+ {
+  "slug": "2026-11-29-fed-tw-rate-views",
+  "path": "raw/news/2026-11-29-fed-tw-rate-views.md",
+  "type": "news",
+  "title": "聯準會與台灣央行升息前景分析",
+  "summary": "合庫首席經濟學家探討美國與台灣央行的升息可能性",
+  "date": "2026-11-29",
+  "source": "經濟日報",
+  "score": "7",
+  "status": "opinion",
+  "rank": "2",
+  "topics": [
+   "fed-rates",
+   "tw-central-bank"
+  ]
+ },
+ {
+  "slug": "2026-11-29-foreign-buy-342b",
+  "path": "raw/news/2026-11-29-foreign-buy-342b.md",
+  "type": "news",
+  "title": "外資單日買超342億，ETF佔半",
+  "summary": "外資單日買超342億元，最受青睞的十檔ETF佔成交量一半",
+  "date": "2026-11-29",
+  "source": "經濟日報",
+  "score": "6",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-11-29-foreign-buy-tsmc-83b",
+  "path": "raw/news/2026-11-29-foreign-buy-tsmc-83b.md",
+  "type": "news",
+  "title": "外資大量買進台積電，金額達83億",
+  "summary": "外資在台積電加碼83億元，並大量買進00981A",
+  "date": "2026-11-29",
+  "source": "Yahoo股市",
+  "score": "7",
+  "status": "fact",
+  "rank": "3",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-11-29-foreign-sell-record-ai",
+  "path": "raw/news/2026-11-29-foreign-sell-record-ai.md",
+  "type": "news",
+  "title": "外資11月賣超創紀錄，AI多頭關鍵揭示",
+  "summary": "外資11月賣超1.12兆創新高，法人指出AI多頭是關鍵",
+  "date": "2026-11-29",
+  "source": "工商時報",
+  "score": "5",
+  "status": "fact",
+  "rank": "9",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ]
+ },
+ {
+  "slug": "2026-11-29-global-rate-tightening",
+  "path": "raw/news/2026-11-29-global-rate-tightening.md",
+  "type": "news",
+  "title": "全球利率緊縮與國銀存放利差擴大預期",
+  "summary": "央行Q4不升息下，全球利率緊縮將使國銀存放利差進一步擴大",
+  "date": "2026-11-29",
+  "source": "工商時報",
+  "score": "6",
+  "status": "expectation",
+  "rank": "5",
+  "topics": [
+   "fed-rates",
+   "treasury-yields"
+  ]
+ },
+ {
+  "slug": "2026-11-29-oil-price-heat-pumps",
+  "path": "raw/news/2026-11-29-oil-price-heat-pumps.md",
+  "type": "news",
+  "title": "油價創新高推動新英格蘭熱泵需求",
+  "summary": "油價創新高提升新英格蘭地區熱泵的銷售需求",
+  "date": "2026-11-29",
+  "source": "Canary Media",
+  "score": "5",
+  "status": "fact",
+  "rank": "8",
+  "topics": [
+   "oil-energy"
+  ]
+ },
+ {
+  "slug": "2026-11-29-us-stocks-fortune-semicon",
+  "path": "raw/news/2026-11-29-us-stocks-fortune-semicon.md",
+  "type": "news",
+  "title": "美股持續走強，費半指數早盤上漲2%",
+  "summary": "美股延續上漲勢頭，費半指數早盤上漲2%",
+  "date": "2026-11-29",
+  "source": "自由財經",
+  "score": "6",
+  "status": "fact",
+  "rank": "7",
+  "topics": [
+   "us-stocks",
+   "semiconductors-ai"
+  ]
+ },
+ {
+  "slug": "2026-11-30-10yr-treasury-yield-above-5",
+  "path": "raw/news/2026-11-30-10yr-treasury-yield-above-5.md",
+  "type": "news",
+  "title": "10年期美國國債殖利率回升至5%以上",
+  "summary": "10年期美國國債殖利率重新突破5%大關",
+  "date": "2026-11-30",
+  "source": "CNBC",
+  "score": "7",
+  "status": "fact",
+  "rank": "3",
+  "topics": [
+   "treasury-yields",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-11-30-bank-spread-widen-no-q4-hike",
+  "path": "raw/news/2026-11-30-bank-spread-widen-no-q4-hike.md",
+  "type": "news",
+  "title": "全球利率緊縮下央行若Q4不升息，銀行存放利差或擴大",
+  "summary": "在全球利率緊縮環境中，若央行在第四季不再升息，銀行的存放利差可能進一步擴大",
+  "date": "2026-11-30",
+  "source": "工商時報",
+  "score": "6",
+  "status": "opinion",
+  "rank": "7",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-11-30-christmas-market-fed-rate-forecast",
+  "path": "raw/news/2026-11-30-christmas-market-fed-rate-forecast.md",
+  "type": "news",
+  "title": "聖誕行情對決美聯儲升息：美股本月走勢預測",
+  "summary": "探討美股在聖誕節期間受美聯儲升息預期的影響",
+  "date": "2026-11-30",
+  "source": "Yahoo股市",
+  "score": "8",
+  "status": "expectation",
+  "rank": "1",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-11-30-damodaran-semiconductor-bull",
+  "path": "raw/news/2026-11-30-damodaran-semiconductor-bull.md",
+  "type": "news",
+  "title": "大摩點名台積電等10檔：半導體修正結束或迎新牛市",
+  "summary": "大摩列出10檔半導體股，認為修正已結束，市場有望進入牛市",
+  "date": "2026-11-30",
+  "source": "Yahoo股市",
+  "score": "7",
+  "status": "opinion",
+  "rank": "5",
+  "topics": [
+   "semiconductors-ai",
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-11-30-fed-rate-expectation-usd-twd",
+  "path": "raw/news/2026-11-30-fed-rate-expectation-usd-twd.md",
+  "type": "news",
+  "title": "聯準會升息預期支撐美元 新台幣小幅上漲",
+  "summary": "因聯準會升息預期美元走強，新台幣收盤小幅上漲",
+  "date": "2026-11-30",
+  "source": "自由財經",
+  "score": "5",
+  "status": "fact",
+  "rank": "8",
+  "topics": [
+   "fed-rates",
+   "tw-central-bank"
+  ]
+ },
+ {
+  "slug": "2026-11-30-msci-raises-taiwan-weight",
+  "path": "raw/news/2026-11-30-msci-raises-taiwan-weight.md",
+  "type": "news",
+  "title": "MSCI調高台股比重 加權指數盤中升至42194點",
+  "summary": "MSCI提升台股在全球指數的權重，台指盤中突破42194點",
+  "date": "2026-11-30",
+  "source": "信傳媒",
+  "score": "6",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-11-30-nvidia-gtc-boosts-us-stocks",
+  "path": "raw/news/2026-11-30-nvidia-gtc-boosts-us-stocks.md",
+  "type": "news",
+  "title": "美股早盤：NVIDIA GTC盛會好消息連發 股價上漲逾2%",
+  "summary": "NVIDIA在GTC大會公布多項新技術，帶動美股半導體指數上漲超過2%",
+  "date": "2026-11-30",
+  "source": "UDN",
+  "score": "8",
+  "status": "fact",
+  "rank": "2",
+  "topics": [
+   "semiconductors-ai",
+   "us-stocks"
+  ],
+  "companies": [
+   "nvidia"
+  ]
+ },
+ {
+  "slug": "2026-11-30-rate-hike-weak-groups-impact",
+  "path": "raw/news/2026-11-30-rate-hike-weak-groups-impact.md",
+  "type": "news",
+  "title": "銀行明年利率上升 學者警告弱勢族群受衝擊",
+  "summary": "學者指出若央行明年升息，弱勢族群將面臨更大財務壓力",
+  "date": "2026-11-30",
+  "source": "Rti 中央廣播電臺",
+  "score": "5",
+  "status": "opinion",
+  "rank": "10",
+  "topics": [
+   "tw-central-bank",
+   "us-inflation"
+  ]
+ },
+ {
+  "slug": "2026-11-30-tsmc-memory-wall-ai",
+  "path": "raw/news/2026-11-30-tsmc-memory-wall-ai.md",
+  "type": "news",
+  "title": "台積電面臨「記憶體牆」挑戰 AI或改寫代工模式",
+  "summary": "專家解析AI如何改變晶圓代工，台積電需突破記憶體產能瓶頸",
+  "date": "2026-11-30",
+  "source": "數位時代",
+  "score": "7",
+  "status": "opinion",
+  "rank": "4",
+  "topics": [
+   "semiconductors-ai",
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-11-30-us-stocks-bleed-then-buy",
+  "path": "raw/news/2026-11-30-us-stocks-bleed-then-buy.md",
+  "type": "news",
+  "title": "美股11月大幅下跌 企業高層逆勢抄底",
+  "summary": "11月美股重挫，多位企業高層逆勢買進公司股票，創18個月新高比例",
+  "date": "2026-11-30",
+  "source": "鉅亨網",
+  "score": "5",
+  "status": "fact",
+  "rank": "9",
+  "topics": [
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-05-india-rate-hike",
+  "path": "raw/news/2026-12-05-india-rate-hike.md",
+  "type": "news",
+  "title": "印度央行升息2碼至6%",
+  "summary": "印度央行升息2碼至6%",
+  "date": "2026-12-05",
+  "source": "經濟日報",
+  "score": "6",
+  "status": "fact",
+  "rank": "9",
+  "topics": [
+   "china-economy",
+   "us-inflation"
+  ]
+ },
+ {
+  "slug": "2026-12-05-nvidia-ceo",
+  "path": "raw/news/2026-12-05-nvidia-ceo.md",
+  "type": "news",
+  "title": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
+  "summary": "黃仁勳去留由輝達董事會決定，降息或能抑制通膨",
+  "date": "2026-12-05",
+  "source": "鉅亨網",
+  "score": "6",
+  "status": "opinion",
+  "rank": "8",
+  "topics": [
+   "us-stocks",
+   "fed-rates",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "nvidia"
+  ]
+ },
+ {
+  "slug": "2026-12-05-openai-revenue",
+  "path": "raw/news/2026-12-05-openai-revenue.md",
+  "type": "news",
+  "title": "美股盤後｜OpenAI營收不及預期，AI投資疑慮再起，費半重挫逾6% 1207｜豐雲學堂2026 年 12 月",
+  "summary": "OpenAI營收不及預期，費半重挫逾6%",
+  "date": "2026-12-05",
+  "source": "鉅亨網",
+  "score": "7",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "us-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "nvidia",
+   "amd"
+  ]
+ },
+ {
+  "slug": "2026-12-05-taiwan-stock-crash",
+  "path": "raw/news/2026-12-05-taiwan-stock-crash.md",
+  "type": "news",
+  "title": "台股血崩2077點！達人甩出2大應對策略：先求存活再談賺",
+  "summary": "台股跌幅達2077點",
+  "date": "2026-12-05",
+  "source": "Yahoo股市",
+  "score": "8",
+  "status": "fact",
+  "rank": "1",
+  "topics": [
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-05-taiwan-stock-divergence",
+  "path": "raw/news/2026-12-05-taiwan-stock-divergence.md",
+  "type": "news",
+  "title": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
+  "summary": "台股進入類股分化期，法人聚焦FOMC與美CPI",
+  "date": "2026-12-05",
+  "source": "鉅亨網",
+  "score": "7",
+  "status": "expectation",
+  "rank": "4",
+  "topics": [
+   "taiwan-stocks",
+   "fed-rates",
+   "us-inflation"
+  ]
+ },
+ {
+  "slug": "2026-12-05-trump-fed-critique",
+  "path": "raw/news/2026-12-05-trump-fed-critique.md",
+  "type": "news",
+  "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+  "summary": "Trump批評聯準會預期升息",
+  "date": "2026-12-05",
+  "source": "The Washington Post",
+  "score": "6",
+  "status": "opinion",
+  "rank": "10",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-05-tsmc-drop",
+  "path": "raw/news/2026-12-05-tsmc-drop.md",
+  "type": "news",
+  "title": "台股收盤／台股狂殺2077點、台積電重摔120元！年線失守 下一道防線曝光",
+  "summary": "台股跌2077點，台積電跌120元",
+  "date": "2026-12-05",
+  "source": "鏡週刊Mirror Media",
+  "score": "8",
+  "status": "fact",
+  "rank": "2",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-05-tsmc-us-factory",
+  "path": "raw/news/2026-12-05-tsmc-us-factory.md",
+  "type": "news",
+  "title": "台積電美國第5廠正式動土！A14製程確定赴美亞利桑那布局橫跨4代製程- 產業",
+  "summary": "台積電在美國亞利桑那正式動土第5廠",
+  "date": "2026-12-05",
+  "source": "工商時報",
+  "score": "7",
+  "status": "fact",
+  "rank": "5",
+  "topics": [
+   "semiconductors-ai",
+   "us-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-05-us-extended-trading",
+  "path": "raw/news/2026-12-05-us-extended-trading.md",
+  "type": "news",
+  "title": "美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券",
+  "summary": "美股延長交易7日上路",
+  "date": "2026-12-05",
+  "source": "永豐金證券",
+  "score": "7",
+  "status": "fact",
+  "rank": "7",
+  "topics": [
+   "us-stocks",
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-05-us-rate-cut",
+  "path": "raw/news/2026-12-05-us-rate-cut.md",
+  "type": "news",
+  "title": "美國降息提前到明年下半年- 日報",
+  "summary": "美國降息提前到明年下半年",
+  "date": "2026-12-05",
+  "source": "工商時報",
+  "score": "8",
+  "status": "expectation",
+  "rank": "3",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-10-fed-hike-1-code",
+  "path": "raw/news/2026-12-10-fed-hike-1-code.md",
+  "type": "news",
+  "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
+  "summary": "美聯準會宣布升息一碼",
+  "date": "2026-12-10",
+  "source": "公視新聞",
+  "score": "9",
+  "status": "fact",
+  "rank": "1",
+  "topics": [
+   "fed-rates",
+   "us-inflation",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-10-fed-hike-market-drop",
+  "path": "raw/news/2026-12-10-fed-hike-market-drop.md",
+  "type": "news",
+  "title": "華爾街擔憂美聯儲加息過猛：美股全線大跌，黃金白銀同步跳水！",
+  "summary": "美股全線大跌",
+  "date": "2026-12-10",
+  "source": "群益期貨",
+  "score": "9",
+  "status": "fact",
+  "rank": "2",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-10-fed-hike-taiwan-pressure",
+  "path": "raw/news/2026-12-10-fed-hike-taiwan-pressure.md",
+  "type": "news",
+  "title": "美國聯準會鷹式升息中經院：台灣央行壓力增加",
+  "summary": "美國聯準會鷹式升息中",
+  "date": "2026-12-10",
+  "source": "中央社 CNA",
+  "score": "8",
+  "status": "fact",
+  "rank": "3",
+  "topics": [
+   "fed-rates",
+   "us-inflation",
+   "tw-central-bank"
+  ]
+ },
+ {
+  "slug": "2026-12-10-fed-hike-tsm-ad",
+  "path": "raw/news/2026-12-10-fed-hike-tsm-ad.md",
+  "type": "news",
+  "title": "美股收盤》Fed升息1碼！美光飆11％、費半漲逾3％ 台積電ADR漲1.12％",
+  "summary": "Fed升息1碼，美光飆11％",
+  "date": "2026-12-10",
+  "source": "自由財經",
+  "score": "8",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "fed-rates",
+   "us-stocks",
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "msft",
+   "tsm"
+  ]
+ },
+ {
+  "slug": "2026-12-10-fed-hike-us-recovery",
+  "path": "raw/news/2026-12-10-fed-hike-us-recovery.md",
+  "type": "news",
+  "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
+  "summary": "Fed鷹派升息，美股尾盤收復跌幅",
+  "date": "2026-12-10",
+  "source": "鉅亨網",
+  "score": "8",
+  "status": "fact",
+  "rank": "5",
+  "topics": [
+   "fed-rates",
+   "us-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "msft"
+  ]
+ },
+ {
+  "slug": "2026-12-10-taiwan-stock-3w9",
+  "path": "raw/news/2026-12-10-taiwan-stock-3w9.md",
+  "type": "news",
+  "title": "台股失守3萬9關 外資再砍82億、三大法人賣超74.92億元",
+  "summary": "台股失守3萬9關",
+  "date": "2026-12-10",
+  "source": "鉅亨網",
+  "score": "8",
+  "status": "fact",
+  "rank": "8",
+  "topics": [
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-10-taiwan-stock-crash",
+  "path": "raw/news/2026-12-10-taiwan-stock-crash.md",
+  "type": "news",
+  "title": "台股大盤暴跌失守37,000點，晉泰、資拓宏宇、北極星藥業逆勢亮燈",
+  "summary": "台股大盤暴跌失守37,000點",
+  "date": "2026-12-10",
+  "source": "永豐金證券",
+  "score": "8",
+  "status": "fact",
+  "rank": "7",
+  "topics": [
+   "taiwan-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-10-tsm-0050-outflow",
+  "path": "raw/news/2026-12-10-tsm-0050-outflow.md",
+  "type": "news",
+  "title": "占今年賣超近9成！台積電、0050遭外資提款逾3兆 網曝原因：清楚台灣人信仰",
+  "summary": "台積電、0050遭外資提款逾3兆",
+  "date": "2026-12-10",
+  "source": "Yahoo股市",
+  "score": "8",
+  "status": "fact",
+  "rank": "9",
+  "topics": [
+   "taiwan-stocks",
+   "us-stocks"
+  ],
+  "companies": [
+   "tsm",
+   "0050"
+  ]
+ },
+ {
+  "slug": "2026-12-10-tsm-100-drop",
+  "path": "raw/news/2026-12-10-tsm-100-drop.md",
+  "type": "news",
+  "title": "台積電盤中跌100元「史上第7大」！陷2000元保衛戰 分析師：先別接刀",
+  "summary": "台積電盤中跌100元",
+  "date": "2026-12-10",
+  "source": "Yahoo股市",
+  "score": "8",
+  "status": "fact",
+  "rank": "10",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsm"
+  ]
+ },
+ {
+  "slug": "2026-12-10-us-stocks-black-1211",
+  "path": "raw/news/2026-12-10-us-stocks-black-1211.md",
+  "type": "news",
+  "title": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211",
+  "summary": "美股四大指數收黑",
+  "date": "2026-12-10",
+  "source": "永豐金證券",
+  "score": "8",
+  "status": "fact",
+  "rank": "4",
+  "topics": [
+   "us-stocks",
+   "us-inflation",
+   "semiconductors-ai"
+  ]
+ },
+ {
+  "slug": "2026-12-12-anthropic-tsmc",
+  "path": "raw/news/2026-12-12-anthropic-tsmc.md",
+  "type": "news",
+  "title": "Anthropic上市全解析！Claude母公司賺多少？台積電入股原因| 雜誌",
+  "summary": "Anthropic上市全解析！Claude母公司賺多少？台積電入股原因| 雜誌",
+  "date": "2026-12-12",
+  "source": "UDN",
+  "score": "7",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "semiconductors-ai",
+   "us-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-12-canada-india-trade",
+  "path": "raw/news/2026-12-12-canada-india-trade.md",
+  "type": "news",
+  "title": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+  "summary": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+  "date": "2026-12-12",
+  "source": "CBS News",
+  "score": "6",
+  "status": "fact",
+  "rank": "10",
+  "topics": [
+   "tariffs-trade",
+   "china-economy"
+  ]
+ },
+ {
+  "slug": "2026-12-12-fed-hike-prediction",
+  "path": "raw/news/2026-12-12-fed-hike-prediction.md",
+  "type": "news",
+  "title": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+  "summary": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+  "date": "2026-12-12",
+  "source": "經濟日報",
+  "score": "8",
+  "status": "expectation",
+  "rank": "4",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-12-fed-raises-rates",
+  "path": "raw/news/2026-12-12-fed-raises-rates.md",
+  "type": "news",
+  "title": "美聯儲再次加息並計畫進一步加息",
+  "summary": "美聯儲再次加息並計畫進一步加息",
+  "date": "2026-12-12",
+  "source": "The New York Times",
+  "score": "9",
+  "status": "fact",
+  "rank": "1",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-12-nvidia-micron-night-trade",
+  "path": "raw/news/2026-12-12-nvidia-micron-night-trade.md",
+  "type": "news",
+  "title": "美股每週5天、每天23小時交易首週成績出爐！輝達、美光領軍夜盤 60%機構投資人沒興趣",
+  "summary": "美股每週5天、每天23小時交易首週成績出爐！輝達、美光領軍夜盤 60%機構投資人沒興趣",
+  "date": "2026-12-12",
+  "source": "鉅亨網",
+  "score": "8",
+  "status": "fact",
+  "rank": "3",
+  "topics": [
+   "us-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "nvidia"
+  ]
+ },
+ {
+  "slug": "2026-12-12-tsmc-ai-order",
+  "path": "raw/news/2026-12-12-tsmc-ai-order.md",
+  "type": "news",
+  "title": "台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元",
+  "summary": "台積電AI訂單沒煞車！3奈米、CoWoS產能供不應求 投顧喊目標價3300元",
+  "date": "2026-12-12",
+  "source": "Yahoo股市",
+  "score": "7",
+  "status": "fact",
+  "rank": "5",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-12-tsmc-buy-low",
+  "path": "raw/news/2026-12-12-tsmc-buy-low.md",
+  "type": "news",
+  "title": "不是輝達和美光！外媒點名台積電「最該逢低買進」 揭背後必勝關鍵",
+  "summary": "不是輝達和美光！外媒點名台積電「最該逢低買進」 揭背後必勝關鍵",
+  "date": "2026-12-12",
+  "source": "自由財經",
+  "score": "6",
+  "status": "fact",
+  "rank": "7",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-12-tsmc-support",
+  "path": "raw/news/2026-12-12-tsmc-support.md",
+  "type": "news",
+  "title": "外資終止連6賣、三大法人轉買超219億元！台積電撐盤守住3.7萬關",
+  "summary": "外資終止連6賣、三大法人轉買超219億元！台積電撐盤守住3.7萬關",
+  "date": "2026-12-12",
+  "source": "經濟日報",
+  "score": "6",
+  "status": "fact",
+  "rank": "8",
+  "topics": [
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-12-tsmc-us-invest",
+  "path": "raw/news/2026-12-12-tsmc-us-invest.md",
+  "type": "news",
+  "title": "台積電赴美投資加碼　根留台灣更要有可檢驗的指標",
+  "summary": "台積電赴美投資加碼　根留台灣更要有可檢驗的指標",
+  "date": "2026-12-12",
+  "source": "ETtoday新聞雲",
+  "score": "6",
+  "status": "fact",
+  "rank": "9",
+  "topics": [
+   "taiwan-stocks",
+   "semiconductors-ai"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-12-us-stocks-valuation",
+  "path": "raw/news/2026-12-12-us-stocks-valuation.md",
+  "type": "news",
+  "title": "美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮",
+  "summary": "美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮",
+  "date": "2026-12-12",
+  "source": "商傳媒",
+  "score": "9",
+  "status": "fact",
+  "rank": "2",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-18-ai-chip-stocks-rebound",
+  "path": "raw/news/2026-12-18-ai-chip-stocks-rebound.md",
+  "type": "news",
+  "title": "AI 晶片股強勢反彈，納指大漲 4.14%，科技股帶動美股全面回彈",
+  "summary": "AI 晶片相關股票表現強勁，推升納斯達克指數",
+  "date": "2026-12-18",
+  "source": "永豐金證券",
+  "score": "6",
+  "status": "fact",
+  "rank": "2",
+  "topics": [
+   "semiconductors-ai",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-18-cbo-gdp-interest-projections",
+  "path": "raw/news/2026-12-18-cbo-gdp-interest-projections.md",
+  "type": "news",
+  "title": "CBO 發布 2026 年 GDP 與利率預測報告",
+  "summary": "CBO 公布 2026 年美國 GDP 成長與利率走向的預測",
+  "date": "2026-12-18",
+  "source": "Econbrowser",
+  "score": "5",
+  "status": "expectation",
+  "rank": "8",
+  "topics": [
+   "us-inflation",
+   "fed-rates"
+  ]
+ },
+ {
+  "slug": "2026-12-18-dow-up-tsmc-adr-down",
+  "path": "raw/news/2026-12-18-dow-up-tsmc-adr-down.md",
+  "type": "news",
+  "title": "道瓊指數上漲逾 600 點，台積電 ADR 逆跌",
+  "summary": "道瓊指數收盤上漲逾 600 點，台積電 ADR 走低",
+  "date": "2026-12-18",
+  "source": "自由財經",
+  "score": "5",
+  "status": "fact",
+  "rank": "7",
+  "topics": [
+   "us-stocks",
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "tsmc"
+  ]
+ },
+ {
+  "slug": "2026-12-18-moodys-cuts-tsmc-demand",
+  "path": "raw/news/2026-12-18-moodys-cuts-tsmc-demand.md",
+  "type": "news",
+  "title": "小摩兩年來首降台積電 CoWoS 需求預測，輝達 Rubin 放量延後、Google TPU 受限",
+  "summary": "小摩下調台積電 CoWoS 需求預測，並指出輝達與 Google 相關產品供應受限",
+  "date": "2026-12-18",
+  "source": "鉅亨網",
+  "score": "7",
+  "status": "fact",
+  "rank": "1",
+  "topics": [
+   "semiconductors-ai",
+   "taiwan-stocks"
+  ],
+  "companies": [
+   "tsmc",
+   "nvidia",
+   "google"
+  ]
+ },
+ {
+  "slug": "2026-12-18-oil-price-raises-on-attacks",
+  "path": "raw/news/2026-12-18-oil-price-raises-on-attacks.md",
+  "type": "news",
+  "title": "油價因中東油輪襲擊預計本週上漲",
+  "summary": "受中東油輪襲擊影響，油價預計本週上漲",
+  "date": "2026-12-18",
+  "source": "Reuters",
+  "score": "5",
+  "status": "expectation",
+  "rank": "5",
+  "topics": [
+   "oil-energy",
+   "geopolitics"
+  ]
+ },
+ {
+  "slug": "2026-12-18-treasury-yields-stable",
+  "path": "raw/news/2026-12-18-treasury-yields-stable.md",
+  "type": "news",
+  "title": "美國國債殖利率小幅變動，10 年期持續低於 5%",
+  "summary": "美國 10 年期國債殖利率維持在 5% 以下，市場波動有限",
+  "date": "2026-12-18",
+  "source": "CNBC",
+  "score": "5",
+  "status": "fact",
+  "rank": "4",
+  "topics": [
+   "treasury-yields"
+  ]
+ },
+ {
+  "slug": "2026-12-18-trump-wants-feds-cook-out",
+  "path": "raw/news/2026-12-18-trump-wants-feds-cook-out.md",
+  "type": "news",
+  "title": "特朗普要求罷免聯儲官員 Lisa Cook，暗示聯儲政策可能受政治干預",
+  "summary": "特朗普公開表示希望罷免聯儲局長 Lisa Cook",
+  "date": "2026-12-18",
+  "source": "Reuters",
+  "score": "4",
+  "status": "opinion",
+  "rank": "9",
+  "topics": [
+   "fed-rates",
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-18-us-stocks-rally",
+  "path": "raw/news/2026-12-18-us-stocks-rally.md",
+  "type": "news",
+  "title": "華爾街股市持續上漲，市場熱度延燒",
+  "summary": "美股四大指數收紅，市場情緒持續樂觀",
+  "date": "2026-12-18",
+  "source": "Yahoo Finance",
+  "score": "5",
+  "status": "fact",
+  "rank": "3",
+  "topics": [
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "2026-12-18-us-stocks-weekly-review",
+  "path": "raw/news/2026-12-18-us-stocks-weekly-review.md",
+  "type": "news",
+  "title": "美股一週回顧：道瓊、那指連續上漲，標普短暫回彈",
+  "summary": "美股三大指數本週表現強勁，標普指數短暫回彈",
+  "date": "2026-12-18",
+  "source": "優分析 UAnalyze",
+  "score": "5",
+  "status": "fact",
+  "rank": "6",
+  "topics": [
+   "us-stocks"
+  ]
+ },
+ {
+  "slug": "brief-2026-11-30",
+  "path": "briefs/2026-11-30.md",
+  "type": "brief",
+  "title": "2026-11-30 台美財經早報",
+  "summary": "整理 2026-11-29 的新聞，依經濟與股市影響排序 10 則",
+  "date": "2026-11-30"
+ },
+ {
+  "slug": "brief-2026-12-01",
+  "path": "briefs/2026-12-01.md",
+  "type": "brief",
+  "title": "2026-12-01 台美財經早報",
+  "summary": "整理 2026-11-30 的新聞，依經濟與股市影響排序 10 則",
+  "date": "2026-12-01"
+ },
+ {
+  "slug": "brief-2026-12-06",
+  "path": "briefs/2026-12-06.md",
+  "type": "brief",
+  "title": "2026-12-06 台美財經早報",
+  "summary": "整理 2026-12-05 的新聞，依經濟與股市影響排序 10 則",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "brief-2026-12-11",
+  "path": "briefs/2026-12-11.md",
+  "type": "brief",
+  "title": "2026-12-11 台美財經早報",
+  "summary": "整理 2026-12-10 的新聞，依經濟與股市影響排序 10 則",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "brief-2026-12-13",
+  "path": "briefs/2026-12-13.md",
+  "type": "brief",
+  "title": "2026-12-13 台美財經早報",
+  "summary": "整理 2026-12-12 的新聞，依經濟與股市影響排序 10 則",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "brief-2026-12-19",
+  "path": "briefs/2026-12-19.md",
+  "type": "brief",
+  "title": "2026-12-19 台美財經早報",
+  "summary": "整理 2026-12-18 的新聞，依經濟與股市影響排序 9 則",
+  "date": "2026-12-19"
+ },
+ {
   "slug": "china-economy",
   "path": "wiki/topics/china-economy.md",
   "type": "topic",
@@ -15,9 +1067,9 @@
   "type": "topic",
   "title": "聯準會與美國利率",
   "summary": "FOMC 決策、官員談話、降息／升息預期",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-12",
+  "news_count": "17",
+  "state": "美聯儲於12月12日再次加息，並暗示未來可能持續加息，市場預期將進一步收緊貨幣政策。彭博報導預測本週將升息半碼，業界仍保留按兵不動可能性。"
  },
  {
   "slug": "geopolitics",
@@ -35,9 +1087,9 @@
   "type": "topic",
   "title": "油價與能源",
   "summary": "原油、OPEC+、天然氣",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-11-29",
+  "news_count": "2",
+  "state": "油價創新高推動新英格蘭熱泵需求 。"
  },
  {
   "slug": "semiconductors-ai",
@@ -45,9 +1097,9 @@
   "type": "topic",
   "title": "半導體與 AI",
   "summary": "晶片供應鏈、AI 需求、出口管制",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-12",
+  "news_count": "11",
+  "state": "台積電AI訂單持續強勁，3奈米與CoWoS產能供不應求，投顧目標價上調至3300元。"
  },
  {
   "slug": "taiwan-stocks",
@@ -55,9 +1107,9 @@
   "type": "topic",
   "title": "台股大盤",
   "summary": "加權指數、外資買賣超、成交量",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-10",
+  "news_count": "9",
+  "state": "台股於12月10日大幅下跌，外資再砍82億，三大法人賣超74.92億元。台積電與0050遭外資提款逾3兆，顯示外資對台積電的信心受挫。"
  },
  {
   "slug": "tariffs-trade",
@@ -65,9 +1117,9 @@
   "type": "topic",
   "title": "關稅與貿易",
   "summary": "美國關稅政策、貿易協議、出口數據",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-12",
+  "news_count": "1",
+  "state": "加拿大與印度宣布減免或消除近乎所有關稅的貿易協議，將對雙方貿易結構產生重大影響。"
  },
  {
   "slug": "treasury-yields",
@@ -75,9 +1127,9 @@
   "type": "topic",
   "title": "美債殖利率",
   "summary": "10 年期與 2 年期殖利率、債市動向",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-11-30",
+  "news_count": "4",
+  "state": "分析師認為 CD 與國庫券的收益率比較仍具吸引力，投資者可依需求選擇較佳工具。市場預期全球利率緊縮將持續，使國銀存放利差進一步擴大。"
  },
  {
   "slug": "tw-central-bank",
@@ -85,9 +1137,9 @@
   "type": "topic",
   "title": "台灣央行與新台幣",
   "summary": "央行利率、匯率、選擇性信用管制",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-11-30",
+  "news_count": "1",
+  "state": "學者認為若央行明年升息，弱勢族群將面臨更大財務壓力。"
  },
  {
   "slug": "us-inflation",
@@ -95,9 +1147,9 @@
   "type": "topic",
   "title": "美國通膨",
   "summary": "CPI、PCE、PPI 與物價預期",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-10",
+  "news_count": "4",
+  "state": "市場持續關注美國通膨走勢，核心CPI不含能源與商品指標顯示通膨壓力仍在。美聯儲升息一碼後，投資者對AI融資疑慮再起。"
  },
  {
   "slug": "us-jobs",
@@ -115,8 +1167,48 @@
   "type": "topic",
   "title": "美股大盤",
   "summary": "道瓊、標普 500、那斯達克、費半",
-  "updated": "-",
-  "news_count": "0",
+  "updated": "2026-12-12",
+  "news_count": "13",
+  "state": "美股估值已飆升至155年罕見高點，聯準會升息引發市場修正疑慮。同日夜盤交易中，輝達與美光領軍，60%機構投資人未顯興趣。"
+ },
+ {
+  "slug": "0050",
+  "path": "wiki/companies/0050.md",
+  "type": "company",
+  "title": "0050 ETF",
+  "summary": "0050 ETF 的重大新聞、財報與事件",
+  "updated": "2026-12-10",
+  "news_count": "1",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "amd",
+  "path": "wiki/companies/amd.md",
+  "type": "company",
+  "title": "AMD",
+  "summary": "AMD 的重大新聞、財報與事件",
+  "updated": "2026-12-05",
+  "news_count": "1",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "google",
+  "path": "wiki/companies/google.md",
+  "type": "company",
+  "title": "Google",
+  "summary": "Google 的重大新聞、財報與事件",
+  "updated": "2026-12-18",
+  "news_count": "1",
+  "state": "（尚無資料）"
+ },
+ {
+  "slug": "msft",
+  "path": "wiki/companies/msft.md",
+  "type": "company",
+  "title": "Microsoft",
+  "summary": "Microsoft 的重大新聞、財報與事件",
+  "updated": "2026-12-10",
+  "news_count": "1",
   "state": "（尚無資料）"
  },
  {
@@ -125,9 +1217,19 @@
   "type": "company",
   "title": "NVIDIA",
   "summary": "NVIDIA 的重大新聞、財報與事件",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-12",
+  "news_count": "4",
+  "state": "黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，並可能影響 NVIDIA 的股價走勢。"
+ },
+ {
+  "slug": "tsm",
+  "path": "wiki/companies/tsm.md",
+  "type": "company",
+  "title": "tsm",
+  "summary": "tsm 的重大新聞、財報與事件",
+  "updated": "2026-12-10",
+  "news_count": "1",
+  "state": "台積電今日遭外資大規模提款，外資總額逾3兆，成為今年賣超近九成的主要原因。此舉顯示外資對台積電短期現金流的擔憂。"
  },
  {
   "slug": "tsmc",
@@ -135,9 +1237,137 @@
   "type": "company",
   "title": "台積電",
   "summary": "台積電 的重大新聞、財報與事件",
-  "updated": "-",
-  "news_count": "0",
-  "state": "（尚無資料）"
+  "updated": "2026-12-12",
+  "news_count": "10",
+  "state": "外資持續加碼買進台積電，並在AI訂單強勁的背景下加碼投資。同時，外媒指出台積電是最該逢低買進的標的。"
+ },
+ {
+  "slug": "run-2026-11-29",
+  "path": "runs/2026-11-29/report.md",
+  "type": "run",
+  "title": "2026-11-29 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-11-29"
+ },
+ {
+  "slug": "run-2026-11-30",
+  "path": "runs/2026-11-30/report.md",
+  "type": "run",
+  "title": "2026-11-30 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 83 則 → 早報 10 則",
+  "date": "2026-11-30"
+ },
+ {
+  "slug": "run-2026-12-01",
+  "path": "runs/2026-12-01/report.md",
+  "type": "run",
+  "title": "2026-12-01 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-01"
+ },
+ {
+  "slug": "run-2026-12-02",
+  "path": "runs/2026-12-02/report.md",
+  "type": "run",
+  "title": "2026-12-02 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 84 則 → 早報 9 則",
+  "date": "2026-12-02"
+ },
+ {
+  "slug": "run-2026-12-03",
+  "path": "runs/2026-12-03/report.md",
+  "type": "run",
+  "title": "2026-12-03 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 84 則 → 早報 9 則",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "run-2026-12-04",
+  "path": "runs/2026-12-04/report.md",
+  "type": "run",
+  "title": "2026-12-04 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 66 則 → 早報 10 則",
+  "date": "2026-12-04"
+ },
+ {
+  "slug": "run-2026-12-05",
+  "path": "runs/2026-12-05/report.md",
+  "type": "run",
+  "title": "2026-12-05 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-05"
+ },
+ {
+  "slug": "run-2026-12-06",
+  "path": "runs/2026-12-06/report.md",
+  "type": "run",
+  "title": "2026-12-06 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-06"
+ },
+ {
+  "slug": "run-2026-12-07",
+  "path": "runs/2026-12-07/report.md",
+  "type": "run",
+  "title": "2026-12-07 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 83 則 → 早報 8 則",
+  "date": "2026-12-07"
+ },
+ {
+  "slug": "run-2026-12-08",
+  "path": "runs/2026-12-08/report.md",
+  "type": "run",
+  "title": "2026-12-08 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-08"
+ },
+ {
+  "slug": "run-2026-12-09",
+  "path": "runs/2026-12-09/report.md",
+  "type": "run",
+  "title": "2026-12-09 Agent 執行紀錄",
+  "summary": "⏭️ 跳過（新聞太少或排序失敗）｜候選 83 則 → 早報 0 則",
+  "date": "2026-12-09"
+ },
+ {
+  "slug": "run-2026-12-10",
+  "path": "runs/2026-12-10/report.md",
+  "type": "run",
+  "title": "2026-12-10 Agent 執行紀錄",
+  "summary": "⛔ lint 未通過，未發布｜候選 83 則 → 早報 10 則",
+  "date": "2026-12-10"
+ },
+ {
+  "slug": "run-2026-12-11",
+  "path": "runs/2026-12-11/report.md",
+  "type": "run",
+  "title": "2026-12-11 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-11"
+ },
+ {
+  "slug": "run-2026-12-12",
+  "path": "runs/2026-12-12/report.md",
+  "type": "run",
+  "title": "2026-12-12 Agent 執行紀錄",
+  "summary": "⏭️ 跳過（新聞太少或排序失敗）｜候選 84 則 → 早報 0 則",
+  "date": "2026-12-12"
+ },
+ {
+  "slug": "run-2026-12-13",
+  "path": "runs/2026-12-13/report.md",
+  "type": "run",
+  "title": "2026-12-13 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 84 則 → 早報 10 則",
+  "date": "2026-12-13"
+ },
+ {
+  "slug": "run-2026-12-19",
+  "path": "runs/2026-12-19/report.md",
+  "type": "run",
+  "title": "2026-12-19 Agent 執行紀錄",
+  "summary": "✅ 已發布｜候選 60 則 → 早報 9 則",
+  "date": "2026-12-19"
  },
  {
   "slug": "log",

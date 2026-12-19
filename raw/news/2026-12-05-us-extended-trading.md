@@ -1,0 +1,34 @@
+---
+title: 美股延長交易7日上路對台股、台灣投資人影響為何？重點一次看| 證券
+type: news
+date: 2026-12-05
+source: 永豐金證券
+url: https://news.google.com/rss/articles/CBMimANBVV95cUxQT2ZNZWNvMl81c0RTWENvbzJveHpEdlZjb0tVdGc4YVZFNzUyM1dEZ3FTdXBtVWp1S2ZlUk4wSnVHbWxnNlc5YnRfZFpUQ09GclhaZjBLM2txQldJZF9QcUpiazRqODczZGp1OG42XzZmUVF0d3FpOVdGbl9IMnY4VGlNQzdIVDNRY1RMMF9SRVo1dmlGbnJMblBfZWw0akRBZWhvd0ZaUTFybHFLVnlJYXFvTkI5U014MEF5aThpaWdLMzRhWXFMQ0RPelNLV0w1UFcyU2laNGo3ZTZpdjJiS2dSZUtOZEpqb2c1VkZxdzhRTzUzd2luUmRmTXQ4VTZBTUNveU55TGplWExRNlFTVTl0a0xPYXZaX3VMc0hGNFBFcExGTHdlTXpoRkpBc3pCLWRndVU5WjFENUxIdk9MM2s2dXpxMjNrR0pxNTBRRWRGUVY1dE85aDVWazRmUUc0bWVwWGFKTHBaaUlJSEg3T0wzRjNrMFVtWFdZZjFJeTRha0F3RURKR00tRVU0TExmdk95emZhNUM?oc=5
+status: fact
+econ: 3
+equity: 4
+score: 7
+rank: 7
+topics: [us-stocks, taiwan-stocks]
+companies: []
+summary: 美股延長交易7日上路
+---
+
+## 一句話重點
+
+美股延長交易7日上路
+
+## 為什麼重要
+
+可能影響台股投資人交易時間與流動性
+
+## 原始報導
+
+- 原標題：美股盤後｜OpenAI營收不及預期，AI投資疑慮再起，費半重挫逾6% 1207｜豐雲學堂2026 年 12 月
+- 媒體：永豐金證券（2026-12-05）
+- 連結：<https://news.google.com/rss/articles/CBMimANBVV95cUxQT2ZNZWNvMl81c0RTWENvbzJveHpEdlZjb0tVdGc4YVZFNzUyM1dEZ3FTdXBtVWp1S2ZlUk4wSnVHbWxnNlc5YnRfZFpUQ09GclhaZjBLM2txQldJZF9QcUpiazRqODczZGp1OG42XzZmUVF0d3FpOVdGbl9IMnY4VGlNQzdIVDNRY1RMMF9SRVo1dmlGbnJMblBfZWw0akRBZWhvd0ZaUTFybHFLVnlJYXFvTkI5U014MEF5aThpaWdLMzRhWXFMQ0RPelNLV0w1UFcyU2laNGo3ZTZpdjJiS2dSZUtOZEpqb2c1VkZxdzhRTzUzd2luUmRmTXQ4VTZBTUNveU55TGplWExRNlFTVTl0a0xPYXZaX3VMc0hGNFBFcExGTHdlTXpoRkpBc3pCLWRndVU5WjFENUxIdk9MM2s2dXpxMjNrR0pxNTBRRWRGUVY1dE85aDVWazRmUUc0bWVwWGFKTHBaaUlJSEg3T0wzRjNrMFVtWFdZZjFJeTRha0F3RURKR00tRVU0TExmdk95emZhNUM?oc=5>
+- 性質：已發生
+
+## 寫進了哪些頁面
+
+[[us-stocks]]、[[taiwan-stocks]]

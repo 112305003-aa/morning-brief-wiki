@@ -1,0 +1,176 @@
+{
+ "top": [
+  {
+   "id": "n9b74a7",
+   "title_zh": "比特幣大跌，納斯達克受 Nvidia 走勢牽動",
+   "summary": "比特幣急跌且美股因 Nvidia 表現波動",
+   "why": "可能影響科技股與加密貨幣市場的投資情緒",
+   "status": "fact",
+   "topics": [
+    "us-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "nvidia",
+     "name": "NVIDIA"
+    },
+    {
+     "slug": "bitcoin",
+     "name": "比特幣"
+    }
+   ],
+   "slug": "nvidia-bitcoin-market-swing",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n6cf669",
+   "title_zh": "台積電 11 月營收預估破 5,890 億元，年增逾 60%",
+   "summary": "台積電 11 月營收預估將超過 5,890 億元，年增逾 60%",
+   "why": "可能推升台積電股價，帶動台股權值股表現",
+   "status": "expectation",
+   "topics": [
+    "taiwan-stocks",
+    "semiconductors-ai"
+   ],
+   "companies": [
+    {
+     "slug": "tsmc",
+     "name": "台積電"
+    }
+   ],
+   "slug": "tsmc-nov-revenue-forecast",
+   "econ": 2,
+   "equity": 5,
+   "score": 7
+  },
+  {
+   "id": "n4db579",
+   "title_zh": "美聯儲本月將加息，並於明年初再度加息",
+   "summary": "美聯儲計畫本月升息並於明年初再次升息",
+   "why": "可能改變全球利率走向，影響總體經濟與資金成本",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "fed-raises-rates-dec",
+   "econ": 5,
+   "equity": 0,
+   "score": 5
+  },
+  {
+   "id": "n9874a9",
+   "title_zh": "台股指數突破 42,000 點，成交量低於 8 兆元",
+   "summary": "台股指數站上 42,000 點，成交量縮減至不到 8 兆元",
+   "why": "可能顯示市場熱度升溫，影響台股大盤走勢",
+   "status": "fact",
+   "topics": [
+    "taiwan-stocks"
+   ],
+   "companies": [],
+   "slug": "taiwan-stock-42k",
+   "econ": 1,
+   "equity": 4,
+   "score": 5
+  },
+  {
+   "id": "n53c5d3",
+   "title_zh": "美國就業數據強勁，金價上漲",
+   "summary": "美國就業數據強勁，金價因此上漲",
+   "why": "可能提升市場對利率持續偏高的預期，影響資產配置",
+   "status": "fact",
+   "topics": [
+    "us-jobs",
+    "oil-energy"
+   ],
+   "companies": [],
+   "slug": "us-jobs-gold-rise",
+   "econ": 4,
+   "equity": 1,
+   "score": 5
+  },
+  {
+   "id": "na381c9",
+   "title_zh": "油價因美國庫存上升與中東供應風險緩解而下跌",
+   "summary": "油價因美國庫存上升與中東供應風險緩解而下跌",
+   "why": "可能降低能源成本，影響通膨與相關產業股價",
+   "status": "fact",
+   "topics": [
+    "oil-energy",
+    "us-inflation"
+   ],
+   "companies": [],
+   "slug": "oil-prices-fall-us-inventories",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n9746e7",
+   "title_zh": "美國私營部門就業增幅低於預期，10 月資料亦被下修",
+   "summary": "美國私營部門就業增幅低於預期，10 月資料亦被下修",
+   "why": "可能削弱對美國經濟增長的預期，影響股市與利率走向",
+   "status": "fact",
+   "topics": [
+    "us-jobs",
+    "fed-rates"
+   ],
+   "companies": [],
+   "slug": "us-private-payroll-below-forecast",
+   "econ": 3,
+   "equity": 2,
+   "score": 5
+  },
+  {
+   "id": "n1c9a0b",
+   "title_zh": "華爾街券商普遍押注 2027 年再加息，1 月先行動",
+   "summary": "華爾街券商普遍押注聯準會 2027 年再加息，多數看 1 月先開刀",
+   "why": "可能影響市場對未來利率路徑的預期，進而影響資產價格",
+   "status": "expectation",
+   "topics": [
+    "fed-rates",
+    "us-stocks"
+   ],
+   "companies": [],
+   "slug": "wall-street-2027-rate-hike-bets",
+   "econ": 4,
+   "equity": 1,
+   "score": 5
+  },
+  {
+   "id": "n36cad8",
+   "title_zh": "新台幣盤中跌破 33 元，央行尾盤介入守住 32 元關口",
+   "summary": "新台幣盤中跌破 33 元，央行於尾盤出手守住 32 元關口",
+   "why": "可能影響匯率走勢與外資投資意願",
+   "status": "fact",
+   "topics": [
+    "tw-central-bank",
+    "geopolitics"
+   ],
+   "companies": [],
+   "slug": "twd-depreciates-cbank-intervention",
+   "econ": 3,
+   "equity": 1,
+   "score": 4
+  }
+ ],
+ "merged": [
+  [
+   "n9874a9",
+   "n03a4e0",
+   "na40ceb",
+   "n1bd8c2"
+  ],
+  [
+   "n4db579",
+   "n5485af",
+   "n071dcf",
+   "n4cabc1",
+   "n7d20b8"
+  ]
+ ]
+}

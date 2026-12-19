@@ -1,0 +1,21 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "page": "topics/semiconductors-ai",
+   "where": "state",
+   "news": "",
+   "sentence": "截至今日，市場仍預期台積電 CoWoS 需求因輝達與 Google 相關產品供應受限而下降。AI 晶片相關股票持續表現強勁，推升納斯達克指數走高。",
+   "problem": "(a) 句子未提供 [[slug]] 引用，且內容未在任何新聞卡中得到支持。",
+   "fix": "加入適當的新聞卡引用，例如 [[2026-12-02-nvidia-bitcoin-market-swing]] 或其他相關卡，或刪除未被證實的說法。"
+  },
+  {
+   "page": "topics/tw-central-bank",
+   "where": "state",
+   "news": "2026-12-02-twd-depreciates-cbank-intervention",
+   "sentence": "今日新台幣跌破33元，央行於尾盤介入守住32元關口，市場預期央行將持續干預匯率以防止進一步貶值 [[2026-12-02-twd-depreciates-cbank-intervention]]。",
+   "problem": "(b) 句子在事實新聞卡基礎上加入了 \"市場預期央行將持續干預匯率\" 的預測，超出新聞卡內容。",
+   "fix": "移除或重新表述為事實，例如僅保留 \"新台幣跌破33元，央行於尾盤介入守住32元關口\"，或另尋支持該預測的新聞卡。"
+  }
+ ]
+}

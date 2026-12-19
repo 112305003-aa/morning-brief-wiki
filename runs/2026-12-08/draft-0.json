@@ -1,0 +1,82 @@
+[
+ {
+  "page": "topics/fed-rates",
+  "state": "市場預期美聯儲12/10將升息1碼，暗示未來仍有加息可能 [[2026-12-07-fed-rate-hike]]。分析師指出升息將進一步推高美元，帶動台股波動 [[2026-12-07-fed-decision-impacts]]。此前市場預期聖誕節前後再度升息 [[2026-11-30-christmas-market-fed-rate-forecast]]。",
+  "timeline": [
+   {
+    "news": "2026-12-07-fed-decision-impacts",
+    "text": "聯準會12/10公布利率決策，FOMC升息1碼機率被市場關注"
+   },
+   {
+    "news": "2026-12-07-fed-rate-hike",
+    "text": "聯準會升息關鍵利率，暗示將再加息"
+   },
+   {
+    "news": "2026-12-07-super-central-banks-rate-hike",
+    "text": "美國、加拿大、紐西蘭等央行接力升息，緊縮潮再起"
+   },
+   {
+    "news": "2026-12-07-australia-rate-hold",
+    "text": "澳洲央行利率連續凍結於4.85%，市場預期提前降息"
+   }
+  ]
+ },
+ {
+  "page": "topics/taiwan-stocks",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-07-tsmc-third-largest-drop",
+    "text": "台積電股價跌至史上第三大跌點，台股跌至2077點"
+   },
+   {
+    "news": "2026-12-07-taiwan-stock-rebound",
+    "text": "台股在跌至2077點後反彈，陳重銘以295萬買進100張某檔金融股"
+   }
+  ]
+ },
+ {
+  "page": "topics/semiconductors-ai",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-07-tsmc-2100-attack",
+    "text": "台積電股價跌至2100元，遭黃仁勳與馬斯克夾擊"
+   }
+  ]
+ },
+ {
+  "page": "topics/tw-central-bank",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-07-taiwan-central-bank-decision",
+    "text": "台灣央行決議倒數9天，利率凍漲、房貸鬆綁成焦點"
+   }
+  ]
+ },
+ {
+  "page": "topics/us-jobs",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-07-jobs-data-dollar-trade",
+    "text": "資產經理大量押注美元，意外失業數據可能顛覆貿易"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "",
+  "timeline": [
+   {
+    "news": "2026-12-07-tsmc-third-largest-drop",
+    "text": "外資在台積電加碼83億元，外資買超持續推升股價"
+   },
+   {
+    "news": "2026-12-07-tsmc-2100-attack",
+    "text": "台積電股價跌至2100元，遭黃仁勳與馬斯克夾擊"
+   }
+  ]
+ }
+]
