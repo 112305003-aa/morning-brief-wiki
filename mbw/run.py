@@ -42,8 +42,8 @@ def backfill(days=21, until=None, llm=None, fake=False, log=print, fetch=None):
             continue
         try:
             results.append(run_day(d, llm, log=log, fetch=fetch))
-        except RuntimeError as e:
-            log(f"⛔ {e}")
+        except (RuntimeError, ValueError) as e:
+            log(f"⛔ {e}（已完成的日子都已保存，之後重跑會從這天接著做）")
             break
     wiki.build()
     return results

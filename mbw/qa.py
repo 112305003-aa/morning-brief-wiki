@@ -61,7 +61,7 @@ class KB:
             secs = sections(body)
             tl = secs.get("時間軸", "").splitlines()[:25]
             body = f"## 最新狀態\n{secs.get('最新狀態', '')}\n\n## 時間軸（最新 25 則）\n" + "\n".join(tl)
-        return {"slug": p["slug"], "title": p["meta"].get("title"), "type": p["type"], "content": body[:3500]}
+        return {"slug": p["slug"], "title": p["meta"].get("title"), "type": p["type"], "content": body[:1700]}
 
     def search_news(self, query, k=8):
         if not self.news:
@@ -89,12 +89,21 @@ def ask(llm, kb, question, history=None, max_steps=6):
     convo = ""
     for q, a in (history or [])[-3:]:
         convo += f"使用者之前問：{q}\n你之前答：{a[:300]}\n"
-    msgs = convo + f"使用者的問題：{question}"
+    head = convo + f"使用者的問題：{question}"
+    steps_txt = []          # 每一步的（摘要, 完整結果）
+
+    def prompt():
+        # 輸入保持精簡：較早的步驟只留摘要，最近 3 步才放完整結果（各最多 1,800 字）
+        parts = [head]
+        for i, (summ, full) in enumerate(steps_txt):
+            parts.append(full if i >= len(steps_txt) - 3 else summ)
+        return "\n\n".join(parts)
+
     trace = []
     tools = {"list_pages": kb.list_pages, "read_page": kb.read_page,
              "search_news": kb.search_news, "get_brief": kb.get_brief}
     for step in range(max_steps):
-        out = llm.chat(sys, msgs, task="qa")
+        out = llm.chat(sys, prompt(), task="qa")
         if isinstance(out, list):      # 模型偶爾把 JSON 包成 list
             out = next((x for x in out if isinstance(x, dict)), {})
         if "answer" in out:
@@ -113,10 +122,12 @@ def ask(llm, kb, question, history=None, max_steps=6):
         trace.append({"step": step + 1, "thought": out.get("thought", ""), "action": name, "args": args,
                       "result": (f"{len(result)} 筆" if isinstance(result, list) else
                                  result.get("title") or result.get("error", "") if isinstance(result, dict) else "")})
-        msgs += f"\n\n[第 {step + 1} 步] 你呼叫了 {name}({json.dumps(args, ensure_ascii=False)})，結果：\n" \
-                + json.dumps(result, ensure_ascii=False)[:6000]
-    msgs += "\n\n已經查了很多步，請根據目前查到的內容直接回答（JSON 格式，含 answer 與 citations）。"
-    out = llm.chat(sys, msgs, task="qa")
+        call = f"[第 {step + 1} 步] 你呼叫了 {name}({json.dumps(args, ensure_ascii=False)})"
+        full = call + "，結果：\n" + json.dumps(result, ensure_ascii=False)[:1800]
+        summ = call + f"（結果已讀過：{trace[-1]['result']}）"
+        steps_txt.append((summ, full))
+    head += ""
+    out = llm.chat(sys, prompt() + "\n\n已經查了很多步，請根據目前查到的內容直接回答（JSON 格式，含 answer 與 citations）。", task="qa")
     if isinstance(out, list):
         out = next((x for x in out if isinstance(x, dict)), {})
     return out.get("answer", "抱歉，這題我沒能整理出答案。"), out.get("citations", []), trace

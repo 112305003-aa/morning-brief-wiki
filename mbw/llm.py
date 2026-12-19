@@ -93,6 +93,13 @@ class LLM:
                         self.i += 1
                         continue
                     raise RuntimeError("清單中沒有可用的模型了") from e
+                if "too large" in msg.lower() or "413" in msg or "reduce your message" in msg.lower():
+                    # 單次請求超過這個模型的每分鐘上限，等多久都不會過 → 換下一個模型
+                    if self.i + 1 < len(self.models):
+                        self.log(f"   ⚠️ 輸入太長，超過 {self.model} 的上限，改用 {self.models[self.i + 1]}")
+                        self.i += 1
+                        continue
+                    raise ValueError("輸入太長，所有模型都無法處理") from e
                 if "per day" in msg or "TPD" in msg or "RPD" in msg:
                     if self.i + 1 < len(self.models):
                         self.log(f"   ⚠️ {self.model} 今日額度用完，改用 {self.models[self.i + 1]}")
@@ -100,9 +107,21 @@ class LLM:
                         continue
                     raise RuntimeError("所有模型的今日額度都用完了，請明天再繼續（進度已保存）") from e
                 if "429" in msg or "rate limit" in msg.lower() or "Rate limit" in msg:
-                    m = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", msg)
-                    wait = (int(m.group(1) or 0) * 60 + float(m.group(2)) + 1) if m else 15
-                    self.log(f"   ⏳ 觸發限速，等待 {wait:.0f} 秒後重試")
+                    m = re.search(r"try again in (?:(\d+)m)?([\d.]+)(ms|s)", msg)
+                    if m:
+                        sec = float(m.group(2)) / (1000 if m.group(3) == "ms" else 1)
+                        wait = int(m.group(1) or 0) * 60 + sec + 1
+                    else:
+                        wait = 20
+                    rate_hits = getattr(self, "_rate_hits", 0) + 1
+                    self._rate_hits = rate_hits
+                    if rate_hits >= 4 and self.i + 1 < len(self.models):   # 同一個模型連續卡住，換下一個
+                        self.log(f"   ⚠️ {self.model} 連續限速，改用 {self.models[self.i + 1]}")
+                        self.i += 1
+                        self._rate_hits = 0
+                        continue
+                    reason = re.search(r"Limit \d+, Used \d+, Requested \d+|tokens per minute|requests per minute", msg)
+                    self.log(f"   ⏳ 觸發限速（{reason.group(0) if reason else msg[:80]}），等待 {wait:.0f} 秒後重試")
                     time.sleep(min(wait, 120))
                     continue
                 if "reasoning_effort" in msg and self.reasoning_effort:
@@ -115,6 +134,7 @@ class LLM:
                     time.sleep(5)
                     continue
                 raise
+            self._rate_hits = 0
             text = resp.choices[0].message.content
             usage = getattr(resp, "usage", None)
             self.calls.append({
