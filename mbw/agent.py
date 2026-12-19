@@ -140,8 +140,11 @@ def items(out, key):
         val = out
     elif isinstance(out, dict):
         val = out.get(key)
-        if val is None:      # 例如回成 {"result": [...]}：取第一個 list 欄位
-            val = next((v for v in out.values() if isinstance(v, list)), [])
+        if val is None:      # 例如回成 {"result": [...]}：取裝最多 dict 的那個 list 欄位
+            lists = [v for v in out.values() if isinstance(v, list)]
+            val = max(lists, key=lambda v: sum(isinstance(x, dict) for x in v)) if lists else []
+            if not val and all(k in out for k in ("page",)):
+                val = [out]
         if isinstance(val, dict):
             val = [val]
     else:
@@ -154,13 +157,39 @@ def stage_rank(llm, cands):
     topics = ", ".join(TOPICS)
     sys = RANK_SYS.format(n=TOP_N, topics=topics, rubric=rules("影響評分標準"))
     slim = [{"id": c["id"], "媒體": c["source"], "標題": c["title"]} for c in cands]
-    out = llm.chat(sys, _j(slim), task="rank")
     ids = {c["id"]: c for c in cands}
+    by_low = {c["id"].lower(): c["id"] for c in cands}
+    by_title = {c["title"].strip(): c["id"] for c in cands}
+
+    def match(it):
+        for k in ("id", "ID", "候選id", "news_id"):
+            v = str(it.get(k, "")).strip()
+            if v in ids:
+                return v
+            if v.lower() in by_low:
+                return by_low[v.lower()]
+        for k in ("標題", "title", "original_title"):
+            v = str(it.get(k, "")).strip()
+            if v in by_title:
+                return by_title[v]
+        return None
+
     top, used = [], set()
-    for it in items(out, "top"):
-        if it.get("id") not in ids or it["id"] in used:
-            continue
-        used.add(it["id"])
+    for attempt in range(2):
+        out = llm.chat(sys, _j(slim) if attempt == 0 else
+                       _j(slim) + "\n\n注意：上一次輸出的 id 都對不上，每一則都必須使用上面列表中的 id（例如 "
+                       + cands[0]["id"] + "），並放在 top 陣列裡。", task="rank")
+        cand_items = items(out, "top")
+        for it in cand_items:
+            mid = match(it)
+            if mid and mid not in used:
+                it["id"] = mid
+                used.add(mid)
+                top.append(it)
+        if top:
+            break
+    checked = []
+    for it in top:
         it["econ"] = max(0, min(5, int(it.get("econ", 0) or 0)))
         it["equity"] = max(0, min(5, int(it.get("equity", 0) or 0)))
         it["score"] = it["econ"] + it["equity"]
@@ -168,7 +197,11 @@ def stage_rank(llm, cands):
         it["companies"] = [c for c in it.get("companies", []) if isinstance(c, dict) and is_slug(c.get("slug", ""))][:3]
         if it.get("status") not in ("fact", "expectation", "opinion"):
             it["status"] = "fact"
-        top.append(it)
+        for k, default in (("title_zh", ids[it["id"]]["title"]), ("summary", ids[it["id"]]["title"]), ("why", "")):
+            if not isinstance(it.get(k), str) or not it[k].strip():
+                it[k] = default
+        checked.append(it)
+    top = checked
     top.sort(key=lambda x: -x["score"])
     merged = out.get("merged", []) if isinstance(out, dict) else []
     return {"top": top[:TOP_N], "merged": [m for m in merged if isinstance(m, list)]}
@@ -282,19 +315,39 @@ def stage_revise(llm, entries, review, cards):
 
 
 def precheck(entries, cards):
-    """寫入前的程式檢查：最新狀態每句都要有引用、引用要存在。沒過的頁面只更新時間軸、保留舊狀態。"""
+    """寫入前的程式檢查與清理：
+    - 時間軸文字移除 [[連結]]、換行、全形直線（格式由系統統一加）
+    - 最新狀態移除指到不存在頁面的連結、把條列合併成一段
+    - 每句都要有存在的新聞卡引用，沒過的頁面只更新時間軸、保留舊狀態"""
     known = {c["slug"] for c in cards} | {p.stem for p in (ROOT / "raw/news").glob("*.md")}
+    pages_known = {p.stem for p in (ROOT / "wiki/topics").glob("*.md")} | {p.stem for p in (ROOT / "wiki/companies").glob("*.md")}
     notes = []
     for e in entries:
+        for t in e["timeline"]:
+            t["text"] = re.sub(r"\s+", " ", re.sub(r"\[\[[^\]]*\]\]|[｜|（）()]", " ", t["text"])).strip(" 。") or by_title(cards, t["news"])
+        st = re.sub(r"^\s*[-*•]\s*", "", e["state"] or "", flags=re.M)
+        st = re.sub(r"\s*\n+\s*", "", st)
+        dropped = [l for l in links(st) if l not in known and l not in pages_known]
+        for l in dropped:
+            st = re.sub(r"\[\[" + re.escape(l) + r"(\|[^\]]*)?\]\]", "", st)
+        if dropped:
+            notes.append(f"{e['page']}：移除 {len(dropped)} 個不存在的連結")
+        e["state"] = st.strip()
         sents = [s for s in re.split(r"(?<=[。！？])", e["state"]) if s.strip()]
-        bad = [s for s in sents if not [l for l in links(s) if l in known]]
-        if not e["state"] or bad:
-            notes.append(f"{e['page']}：最新狀態有 {len(bad)} 句缺來源，保留舊狀態")
-            e["state"] = ""
+        good = [s for s in sents if [l for l in links(s) if l in known]]
+        if len(good) < len(sents):
+            notes.append(f"{e['page']}：刪掉 {len(sents) - len(good)} 句沒有來源的句子")
+        e["state"] = "".join(good).strip()
+        if not e["state"]:
+            notes.append(f"{e['page']}：沒有可用的句子，保留舊狀態")
     return notes
 
 
 # ---------------------------------------------------------------- 寫入
+def by_title(cards, slug):
+    return next((c["title_zh"] for c in cards if c["slug"] == slug), slug)
+
+
 def render_card(c):
     meta = {"title": c["title_zh"], "type": "news", "date": c["date"], "source": c["source"], "url": c["url"],
             "status": c["status"], "econ": c["econ"], "equity": c["equity"], "score": c["score"], "rank": c["rank"],
@@ -407,6 +460,11 @@ def run_day(brief_date, llm, log=print, fetch=None, max_review_rounds=2):
     save("rank.json", rank)
     cards = build_cards(rank["top"], cands, news_day)
     res["cards"] = cards
+    if not cards:
+        res["status"] = "skipped"
+        _report(rundir, res, [], {"steps": [], "skipped": []}, [], {"errors": [], "warnings": []}, llm, calls_before, t_start, tools)
+        log("  ⚠️ 模型的排序結果對不上候選新聞，這天先跳過（之後重跑 backfill 會再試一次）")
+        return res
     log(f"  2. 排序：合併 {sum(len(m) - 1 for m in rank['merged'] if isinstance(m, list))} 則重複，選出 {len(cards)} 則")
 
     existing = tools.call("list_pages")
@@ -454,6 +512,8 @@ def run_day(brief_date, llm, log=print, fetch=None, max_review_rounds=2):
                 (ROOT / p).write_text(old, encoding="utf-8")
         res["status"] = "blocked"
         log(f"  5. lint：{len(lint['errors'])} 個錯誤 → 今天不發布，已還原，等人工檢查")
+        for err in lint["errors"][:3]:
+            log(f"     · {err}")
     else:
         log(f"  5. lint：通過（有來源的敘述 {lint['stats']['sourced']}/{lint['stats']['statements']}）")
     _report(rundir, res, cards, plan, reviews, lint, llm, calls_before, t_start, tools)
@@ -466,7 +526,7 @@ def _report(rundir, res, cards, plan, reviews, lint, llm, calls_before, t_start,
     calls = llm.calls[calls_before:] if hasattr(llm, "calls") else []
     tok = sum((c.get("prompt_tokens") or 0) + (c.get("completion_tokens") or 0) for c in calls)
     models = sorted({c["model"] for c in calls})
-    status_zh = {"published": "✅ 已發布", "blocked": "⛔ lint 未通過，未發布", "skipped": "⏭️ 跳過（新聞太少）"}[res["status"]]
+    status_zh = {"published": "✅ 已發布", "blocked": "⛔ lint 未通過，未發布", "skipped": "⏭️ 跳過（新聞太少或排序失敗）"}[res["status"]]
     meta = {"title": f"{res['brief_date']} Agent 執行紀錄", "type": "run", "date": res["brief_date"],
             "summary": f"{status_zh}｜候選 {len(res.get('candidates', []))} 則 → 早報 {len(cards)} 則"}
     lines = [f"## 結果\n\n- 狀態：{status_zh}\n- 候選新聞：{len(res.get('candidates', []))} 則\n- 早報：{len(cards)} 則"
