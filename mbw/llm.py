@@ -62,6 +62,7 @@ class LLM:
         self.models = pick_models(models)
         self.i = 0
         self.reasoning_effort = reasoning_effort
+        self.max_tokens = {}      # 模型 → 輸出上限（遇到 OTPM 限制時自動調低）
         self.calls = []          # 每次呼叫的紀錄：任務、模型、tokens、秒數
         self.log = log
 
@@ -75,6 +76,10 @@ class LLM:
             kw["response_format"] = {"type": "json_object"}
         if self.reasoning_effort and "gpt-oss" in self.model:
             kw["reasoning_effort"] = self.reasoning_effort
+        elif self.reasoning_effort and "qwen3" in self.model:
+            kw["reasoning_effort"] = "none"          # qwen3 的思考過程也算輸出 tokens，關掉
+        if self.model in self.max_tokens:
+            kw["max_tokens"] = self.max_tokens[self.model]
         return kw
 
     def chat(self, system, user, task="chat", json_mode=True, temperature=0.2, max_retries=8):
@@ -93,6 +98,14 @@ class LLM:
                         self.i += 1
                         continue
                     raise RuntimeError("清單中沒有可用的模型了") from e
+                if "output tokens per minute" in msg or "OTPM" in msg:
+                    # 這個模型每分鐘能輸出的量很小：把輸出上限調到限制以內再試
+                    m = re.search(r"Limit (\d+), Requested", msg)
+                    cap = max(256, int(int(m.group(1)) * 0.9)) if m else 900
+                    if self.max_tokens.get(self.model) != cap:
+                        self.log(f"   ⚙️ {self.model} 每分鐘輸出上限較小，把輸出上限調為 {cap} tokens")
+                        self.max_tokens[self.model] = cap
+                        continue
                 if "too large" in msg.lower() or "413" in msg or "reduce your message" in msg.lower():
                     # 單次請求超過這個模型的每分鐘上限，等多久都不會過 → 換下一個模型
                     if self.i + 1 < len(self.models):
