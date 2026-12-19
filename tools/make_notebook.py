@@ -47,9 +47,9 @@ if not os.path.exists(DIR):
 """)
 code("""
 from google.colab import userdata
-os.environ["GROQ_API_KEY"] = userdata.get("Groq")      # ← Colab 密鑰名稱
+os.environ["GROQ_API_KEY"] = (userdata.get("Groq") or "").strip()      # ← Colab 密鑰名稱
 try:
-    GH_TOKEN = userdata.get("GitHub")                   # ← Colab 密鑰名稱
+    GH_TOKEN = (userdata.get("GitHub") or "").strip()   # ← Colab 密鑰名稱（去掉前後空白與換行）
 except Exception:
     GH_TOKEN = None
 print("Groq key：", "已設定" if os.environ["GROQ_API_KEY"] else "❌ 沒有設定")
