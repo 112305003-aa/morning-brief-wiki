@@ -100,3 +100,5 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px
   main { padding: 14px; }
   .paper { padding: 20px; }
 }
+.paper th, .paper td:not(:nth-child(2)) { white-space: nowrap; }
+.paper td:nth-child(2) { width: 100%; }
