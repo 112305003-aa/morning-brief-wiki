@@ -10,7 +10,7 @@ import time
 
 from . import wiki
 from .collect import collect
-from .config import ROOT, TOP_N, TOPICS
+from .config import COMPANY_ALIASES, ROOT, TOP_N, TOPICS
 from .pages import dump, is_slug, links, parse, sections, join_sections
 
 
@@ -130,6 +130,17 @@ REVISE_SYS = """你依審查意見修改句子。只改有問題的地方，其�
  "timeline": [{"news": "slug", "text": "修改後的時間軸內容（沒改就原樣）"}]}]}"""
 
 
+def company_slug(x):
+    x = str(x or "").strip().lower()
+    return COMPANY_ALIASES.get(x, x)
+
+
+def safe_text(t):
+    """給執行紀錄用：把模型文字裡的 [[...]]（包含被截斷的）改成「...」，避免變成壞連結。"""
+    t = re.sub(r"\[\[([^\]]*)\]\]", r"「\1」", str(t or ""))
+    return t.replace("[[", "「").replace("]]", "」").replace("|", "／").replace("\n", " ")
+
+
 def _j(obj):
     return json.dumps(obj, ensure_ascii=False)
 
@@ -156,14 +167,18 @@ def items(out, key):
 def stage_rank(llm, cands):
     topics = ", ".join(TOPICS)
     sys = RANK_SYS.format(n=TOP_N, topics=topics, rubric=rules("影響評分標準"))
-    slim = [{"id": c["id"], "媒體": c["source"], "標題": c["title"]} for c in cands]
+    # 用 1、2、3… 的短編號給模型，比 n3f2a1b 這種亂碼不容易抄錯
+    num = {str(i): c["id"] for i, c in enumerate(cands, 1)}
+    slim = [{"id": i, "媒體": c["source"], "標題": c["title"]} for i, c in enumerate(cands, 1)]
     ids = {c["id"]: c for c in cands}
     by_low = {c["id"].lower(): c["id"] for c in cands}
     by_title = {c["title"].strip(): c["id"] for c in cands}
 
     def match(it):
         for k in ("id", "ID", "候選id", "news_id"):
-            v = str(it.get(k, "")).strip()
+            v = str(it.get(k, "")).strip().lstrip("#")
+            if v in num:
+                return num[v]
             if v in ids:
                 return v
             if v.lower() in by_low:
@@ -177,8 +192,8 @@ def stage_rank(llm, cands):
     top, used = [], set()
     for attempt in range(2):
         out = llm.chat(sys, _j(slim) if attempt == 0 else
-                       _j(slim) + "\n\n注意：上一次輸出的 id 都對不上，每一則都必須使用上面列表中的 id（例如 "
-                       + cands[0]["id"] + "），並放在 top 陣列裡。", task="rank")
+                       _j(slim) + "\n\n注意：上一次輸出的 id 都對不上。每一則的 id 必須是上面列表中的數字編號（1 到 "
+                       + str(len(cands)) + "），並放在 top 陣列裡。", task="rank")
         cand_items = items(out, "top")
         for it in cand_items:
             mid = match(it)
@@ -194,7 +209,14 @@ def stage_rank(llm, cands):
         it["equity"] = max(0, min(5, int(it.get("equity", 0) or 0)))
         it["score"] = it["econ"] + it["equity"]
         it["topics"] = [t for t in it.get("topics", []) if t in TOPICS][:3] or ["us-stocks"]
-        it["companies"] = [c for c in it.get("companies", []) if isinstance(c, dict) and is_slug(c.get("slug", ""))][:3]
+        comps, seen_c = [], set()
+        for c in it.get("companies") or []:
+            if isinstance(c, dict):
+                sl = company_slug(c.get("slug"))
+                if is_slug(sl) and sl not in seen_c:
+                    seen_c.add(sl)
+                    comps.append({"slug": sl, "name": c.get("name") or sl})
+        it["companies"] = comps[:3]
         if it.get("status") not in ("fact", "expectation", "opinion"):
             it["status"] = "fact"
         for k, default in (("title_zh", ids[it["id"]]["title"]), ("summary", ids[it["id"]]["title"]), ("why", "")):
@@ -233,8 +255,11 @@ def stage_plan(llm, cards, existing):
     by_slug = {c["slug"]: c for c in cards}
     steps, covered = {}, set()
     for st in items(out, "steps"):
-        page = st.get("page", "")
+        page = str(st.get("page", "")).strip().strip("/")
         kind, _, slug = page.partition("/")
+        if kind == "companies":
+            slug = company_slug(slug)
+            page = f"companies/{slug}"
         if kind == "topics" and slug not in TOPICS:
             continue
         if kind not in ("topics", "companies") or not is_slug(slug):
@@ -314,6 +339,28 @@ def stage_revise(llm, entries, review, cards):
     return new
 
 
+def enforce(entries, review, cards):
+    """審查到最後一輪仍有問題：被點名的狀態句刪掉，被點名的時間軸改回新聞卡標題（最保守的寫法）。"""
+    notes = []
+    for e in entries:
+        for it in review["issues"]:
+            if it.get("page") != e["page"]:
+                continue
+            key = re.sub(r"\[\[.*", "", str(it.get("sentence", ""))).strip()[:12]
+            if it.get("where") == "timeline":
+                for t in e["timeline"]:
+                    if t["news"] == it.get("news") or (key and key in t["text"]):
+                        t["text"] = by_title(cards, t["news"])
+                        notes.append(f"{e['page']}：時間軸「{key}…」審查未通過，改回新聞卡標題")
+            elif key:
+                sents = [x for x in re.split(r"(?<=[。！？])", e["state"]) if x.strip()]
+                keep = [x for x in sents if key not in x]
+                if len(keep) < len(sents):
+                    notes.append(f"{e['page']}：刪掉審查未通過的句子「{key}…」")
+                e["state"] = "".join(keep)
+    return entries, notes
+
+
 def precheck(entries, cards):
     """寫入前的程式檢查與清理：
     - 時間軸文字移除 [[連結]]、換行、全形直線（格式由系統統一加）
@@ -348,15 +395,18 @@ def by_title(cards, slug):
     return next((c["title_zh"] for c in cards if c["slug"] == slug), slug)
 
 
-def render_card(c):
+def render_card(c, written=()):
+    """written：這則新聞真的寫進去的頁面 slug（主題或公司），只連到存在的頁面。"""
+    written = list(dict.fromkeys(written))
+    comps = [w for w in written if w not in TOPICS]
     meta = {"title": c["title_zh"], "type": "news", "date": c["date"], "source": c["source"], "url": c["url"],
             "status": c["status"], "econ": c["econ"], "equity": c["equity"], "score": c["score"], "rank": c["rank"],
-            "topics": c["topics"], "companies": [x["slug"] for x in c["companies"]], "summary": c["summary"]}
+            "topics": c["topics"], "companies": comps, "summary": c["summary"]}
     status_zh = {"fact": "已發生", "expectation": "預期／預測", "opinion": "評論／看法"}[c["status"]]
     body = (f"## 一句話重點\n\n{c['summary']}\n\n## 為什麼重要\n\n{c['why']}\n\n"
             f"## 原始報導\n\n- 原標題：{c['original_title']}\n- 媒體：{c['source']}（{c['date']}）\n"
             f"- 連結：<{c['url']}>\n- 性質：{status_zh}\n\n"
-            f"## 寫進了哪些頁面\n\n" + "、".join(f"[[{t}]]" for t in c["topics"] + [x["slug"] for x in c["companies"]]) + "\n")
+            f"## 寫進了哪些頁面\n\n" + ("、".join(f"[[{t}]]" for t in written) or "—") + "\n")
     return dump(meta, body)
 
 
@@ -395,16 +445,20 @@ def apply_page(entry, step, cards_by_slug, news_day):
     have = set(links("\n".join(old_lines)))
     new_lines = [f"- {cards_by_slug[t['news']]['date']}｜{t['text']}（[[{t['news']}]]）"
                  for t in entry["timeline"] if t["news"] not in have]
-    secs["時間軸"] = "\n".join(new_lines + old_lines)
-    # 最新狀態：舊的不直接丟掉，移到「狀態演變」
+    all_lines = new_lines + old_lines
+    all_lines.sort(key=lambda l: l[2:12], reverse=True)          # 依日期新到舊（補跑舊日子時順序也正確）
+    secs["時間軸"] = "\n".join(all_lines)
+    # 最新狀態：舊的不直接丟掉，移到「狀態演變」；補跑較舊的日子時不覆蓋較新的狀態
     old_state = secs["最新狀態"].strip()
-    if entry["state"] and entry["state"] != old_state:
+    prev_upd = meta.get("updated", "-")
+    newer_exists = prev_upd not in ("-", "") and prev_upd > news_day.isoformat()
+    if entry["state"] and entry["state"] != old_state and not newer_exists:
         if old_state and old_state != wiki.EMPTY_STATE:
             hist = [l for l in secs["狀態演變"].splitlines() if l.strip()]
             hist.insert(0, f"- **截至 {meta.get('updated', '-')}**：{old_state}")
             secs["狀態演變"] = "\n".join(hist[:12])
         secs["最新狀態"] = entry["state"]
-    meta["updated"] = news_day.isoformat()
+    meta["updated"] = max(news_day.isoformat(), prev_upd if prev_upd not in ("-", "") else "")
     meta["news_count"] = len([l for l in secs["時間軸"].splitlines() if l.strip()])
     return dump(meta, join_sections(secs))
 
@@ -487,13 +541,21 @@ def run_day(brief_date, llm, log=print, fetch=None, max_review_rounds=2):
         entries = stage_revise(llm, entries, rv, cards)
         save(f"draft-{r}.json", entries)
     res["reviews"] = reviews
-    res["precheck"] = precheck(entries, cards)
+    if reviews and reviews[-1]["verdict"] == "fail":
+        entries, notes = enforce(entries, reviews[-1], cards)
+    else:
+        notes = []
+    res["precheck"] = notes + precheck(entries, cards)
     res["entries"] = entries
 
     # 寫入（先備份，lint 沒過就還原）
     by_slug = {c["slug"]: c for c in cards}
     step_of = {s["page"]: s for s in plan["steps"]}
-    files = {f"raw/news/{c['slug']}.md": render_card(c) for c in cards}
+    written = {}
+    for st in plan["steps"]:
+        for t in st["timeline"]:
+            written.setdefault(t["news"], []).append(st["page"].split("/")[1])
+    files = {f"raw/news/{c['slug']}.md": render_card(c, written.get(c["slug"], [])) for c in cards}
     files[f"briefs/{brief_date}.md"] = render_brief(brief_date, cards, plan)
     for e in entries:
         files[f"wiki/{e['page']}.md"] = apply_page(e, step_of[e["page"]], by_slug, news_day)
@@ -535,18 +597,19 @@ def _report(rundir, res, cards, plan, reviews, lint, llm, calls_before, t_start,
     if plan["steps"]:
         rows = ["| 頁面 | 動作 | 寫入幾則 | 理由 |", "|---|---|---|---|"]
         for s in plan["steps"]:
-            rows.append(f"| {s['page']} | {'新建' if s['action'] == 'create' else '更新'} | {len(s['timeline'])} | {s['reason'][:40]} |")
+            rows.append(f"| {s['page']} | {'新建' if s['action'] == 'create' else '更新'} | {len(s['timeline'])} | {safe_text(s['reason'])[:40]} |")
         lines.append("## 1. 規劃（Planning）：今日 ingest 計畫\n\n" + "\n".join(rows))
         if plan["skipped"]:
-            lines.append("跳過：" + "；".join(f"{s['news']}（{s['reason']}）" for s in plan["skipped"]))
+            lines.append("跳過：" + "；".join(f"{s['news']}（{safe_text(s.get('reason', ''))}）" for s in plan["skipped"]))
     if reviews:
         rv_lines = []
         for i, rv in enumerate(reviews, 1):
             rv_lines.append(f"**第 {i} 輪：{'通過' if rv['verdict'] == 'pass' else '退回'}**")
             for it in rv["issues"]:
-                rv_lines.append(f"- `{it.get('page')}`（{it.get('where', '')}）「{str(it.get('sentence', ''))[:50]}」→ {it.get('problem', '')}；建議：{it.get('fix', '')}")
+                rv_lines.append(f"- `{safe_text(it.get('page'))}`（{safe_text(it.get('where', ''))}）「{safe_text(it.get('sentence', ''))[:60]}」→ "
+                                f"{safe_text(it.get('problem', ''))}；建議：{safe_text(it.get('fix', ''))}")
         if res.get("precheck"):
-            rv_lines.append("**程式檢查**：" + "；".join(res["precheck"]))
+            rv_lines.append("**程式檢查**：" + "；".join(safe_text(x) for x in res["precheck"]))
         lines.append("## 2. 審查（Reflection）\n\n" + "\n".join(rv_lines))
     lint_txt = "通過" if not lint["errors"] else "\n".join(f"- {e}" for e in lint["errors"][:20])
     if lint.get("warnings"):

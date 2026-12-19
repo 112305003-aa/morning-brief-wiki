@@ -8,11 +8,11 @@ import json
 import re
 import time
 
-from .config import MODELS
+from .config import FALLBACK_HINTS, MODELS
 
 
 def parse_json(text):
-    text = (text or "").strip()
+    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()   # 推理模型的思考過程
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     try:
         return json.loads(text)
@@ -23,11 +23,43 @@ def parse_json(text):
         raise
 
 
+def groq_models():
+    """向 Groq 查詢目前帳號能用的聊天模型（查不到就回傳 None）。"""
+    import os
+    import urllib.request
+    key = os.getenv("GROQ_API_KEY")
+    if not key:
+        return None
+    try:
+        req = urllib.request.Request("https://api.groq.com/openai/v1/models",
+                                     headers={"Authorization": f"Bearer {key}", "User-Agent": "morning-brief-wiki"})
+        data = json.loads(urllib.request.urlopen(req, timeout=15).read())
+        skip = ("whisper", "guard", "tts", "playai", "orpheus", "compound", "prompt-guard", "distil")
+        return [m["id"] for m in data.get("data", []) if m.get("active", True) and not any(k in m["id"] for k in skip)]
+    except Exception:
+        return None
+
+
+def pick_models(preferred=None):
+    """設定的模型裡，只留 Groq 現在真的有的；再依 FALLBACK_HINTS 補上備援模型。"""
+    preferred = list(preferred or MODELS)
+    avail = groq_models()
+    if not avail:
+        return preferred
+    ids = [m.split(":", 1)[1] for m in preferred if m.startswith("groq:")]
+    chosen = [f"groq:{i}" for i in ids if i in avail]
+    for hint in FALLBACK_HINTS:
+        for a in avail:
+            if hint in a and f"groq:{a}" not in chosen:
+                chosen.append(f"groq:{a}")
+    return chosen or preferred
+
+
 class LLM:
     def __init__(self, models=None, reasoning_effort="low", log=print):
         import aisuite as ai
         self.client = ai.Client()
-        self.models = list(models or MODELS)
+        self.models = pick_models(models)
         self.i = 0
         self.reasoning_effort = reasoning_effort
         self.calls = []          # 每次呼叫的紀錄：任務、模型、tokens、秒數
@@ -55,6 +87,12 @@ class LLM:
                     model=self.model, messages=messages, temperature=temperature, **self._extra(use_json))
             except Exception as e:
                 msg = str(e)
+                if "model_not_found" in msg or "decommissioned" in msg or "does not exist" in msg:
+                    if self.i + 1 < len(self.models):
+                        self.log(f"   ⚠️ {self.model} 已下架或無權限，改用 {self.models[self.i + 1]}")
+                        self.i += 1
+                        continue
+                    raise RuntimeError("清單中沒有可用的模型了") from e
                 if "per day" in msg or "TPD" in msg or "RPD" in msg:
                     if self.i + 1 < len(self.models):
                         self.log(f"   ⚠️ {self.model} 今日額度用完，改用 {self.models[self.i + 1]}")

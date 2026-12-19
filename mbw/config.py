@@ -6,7 +6,9 @@ ROOT = Path(os.getenv("MBW_ROOT", Path(__file__).resolve().parents[1]))
 
 # 模型：依序嘗試，前一個的每日額度（TPD）用完就換下一個
 MODELS = [m.strip() for m in os.getenv(
-    "MBW_MODELS", "groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:llama-3.3-70b-versatile").split(",") if m.strip()]
+    "MBW_MODELS", "groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b").split(",") if m.strip()]
+# 上面的模型額度都用完時，從 Groq 目前提供的模型裡，依這個順序挑可用的備援（每個模型有各自的每日額度）
+FALLBACK_HINTS = ["qwen3", "kimi", "llama-4-maverick", "llama-4-scout", "llama-3.3", "llama", "gemma", "mistral"]
 
 # 網站網址（問答介面把 [[slug]] 轉成可點的連結用）
 SITE_URL = os.getenv("MBW_SITE_URL", "https://112305003-aa.github.io/morning-brief-wiki/")
@@ -55,4 +57,13 @@ TOPICS = {
 SEED_COMPANIES = {
     "tsmc": "台積電",
     "nvidia": "NVIDIA",
+}
+
+# 模型常用股票代號或其他寫法稱呼公司，統一對到同一個公司頁
+COMPANY_ALIASES = {
+    "nvda": "nvidia", "nvidia-corp": "nvidia", "nvidia-corporation": "nvidia", "輝達": "nvidia",
+    "tsm": "tsmc", "2330": "tsmc", "taiwan-semiconductor": "tsmc", "台積電": "tsmc",
+    "aapl": "apple", "msft": "microsoft", "googl": "alphabet", "goog": "alphabet", "google": "alphabet",
+    "amzn": "amazon", "meta-platforms": "meta", "tsla": "tesla", "amd-inc": "amd", "avgo": "broadcom",
+    "2317": "foxconn", "hon-hai": "foxconn", "鴻海": "foxconn", "2454": "mediatek", "聯發科": "mediatek",
 }

@@ -63,11 +63,10 @@ code("""
 import json, datetime as dt, pandas as pd
 from mbw.llm import LLM
 from mbw import wiki, agent, run
-from mbw.config import MODELS
 
 pd.set_option("display.max_colwidth", 80)
 llm = LLM()                                    # ← 想換模型：LLM(models=["groq:llama-3.3-70b-versatile"])
-print("模型順序：", MODELS)
+print("可用的模型（依序備援）：", llm.models)
 r = llm.chat("你是測試助理，只輸出 JSON。", '請回 {"ok": true, "msg": "一句繁中問候"}', task="test")
 print(r, "｜", llm.calls[-1])
 """)
