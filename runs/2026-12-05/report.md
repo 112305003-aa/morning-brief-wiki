@@ -29,43 +29,43 @@ summary: ⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則
 ## 2. 審查（Reflection）
 
 **第 1 輪：退回**
-- `topics/semiconductors-ai`（state）「截至今日，市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降[[20」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲[[2026-12-18-ai-chip-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/taiwan-stocks`（state）「外資單日買超342億元，其中ETF佔成交量一半[[2026-11-29-foreign-buy-34」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素[[2026-11-29-foreign-sell-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例[[2026-11-30-us-stock」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價[[2026-11-29-foreign-buy-ts」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/semiconductors-ai`（state）「截至今日，市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降「20」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲「2026-12-18-ai-chip-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/taiwan-stocks`（state）「外資單日買超342億元，其中ETF佔成交量一半「2026-11-29-foreign-buy-34」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素「2026-11-29-foreign-sell-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例「2026-11-30-us-stock」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價「2026-11-29-foreign-buy-ts」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
 **第 2 輪：退回**
-- `topics/fed-rates`（state）「市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月加息一次[[2026-12-04-fed-ex」→ 引用的新聞卡標題為『聯準會預計12月加息，投資者需調整投資策略』，並未說明聖誕節前後是否會再升息，且句子中加入了『聖誕節前後再度升息』的內容未在新聞卡中支持。；建議：改為『市場預期美聯儲可能在12月加息一次[[2026-12-04-fed-expected-rate-hike]]。』
-- `topics/fed-rates`（state）「分析師指出若第四季不再升息，銀行存放利差將持續擴大[[2026-12-04-fed-rate-for」→ 新聞卡僅提到『聯準會估計升息一碼，市場討論標普500是否能持續上漲』，未提及銀行存放利差或第四季是否升息。；建議：改為『分析師指出聯準會估計升息一碼[[2026-12-04-fed-rate-forecast]]，市場討論標普500是否能持續上漲。』
-- `topics/fed-rates`（state）「美元因升息預期走強，帶動新台幣小幅上漲[[2026-12-04-fed-expected-rate-」→ 新聞卡未提及美元走強或新台幣上漲。；建議：刪除此句或改為僅引用升息預期。
+- `topics/fed-rates`（state）「市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月加息一次「2026-12-04-fed-ex」→ 引用的新聞卡標題為『聯準會預計12月加息，投資者需調整投資策略』，並未說明聖誕節前後是否會再升息，且句子中加入了『聖誕節前後再度升息』的內容未在新聞卡中支持。；建議：改為『市場預期美聯儲可能在12月加息一次「2026-12-04-fed-expected-rate-hike」。』
+- `topics/fed-rates`（state）「分析師指出若第四季不再升息，銀行存放利差將持續擴大「2026-12-04-fed-rate-for」→ 新聞卡僅提到『聯準會估計升息一碼，市場討論標普500是否能持續上漲』，未提及銀行存放利差或第四季是否升息。；建議：改為『分析師指出聯準會估計升息一碼「2026-12-04-fed-rate-forecast」，市場討論標普500是否能持續上漲。』
+- `topics/fed-rates`（state）「美元因升息預期走強，帶動新台幣小幅上漲「2026-12-04-fed-expected-rate-」→ 新聞卡未提及美元走強或新台幣上漲。；建議：刪除此句或改為僅引用升息預期。
 - `topics/semiconductors-ai`（state）「截至今日，市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降。」→ 新聞卡僅提到台積電美國第5廠動土與A14製程，未提及CoWoS需求或輝達、Google。；建議：刪除此句或改為『截至今日，市場關注台積電美國第5廠動土。』
-- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲。」→ 新聞卡僅說明投資者可關注3家AI晶片股，未提及股票表現或納斯達克指數。；建議：改為『AI 晶片相關股票表現強勁[[2026-12-04-ai-chip-watchlist]]。』
+- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲。」→ 新聞卡僅說明投資者可關注3家AI晶片股，未提及股票表現或納斯達克指數。；建議：改為『AI 晶片相關股票表現強勁「2026-12-04-ai-chip-watchlist」。』
 - `topics/taiwan-stocks`（state）「外資單日買超342億元，其中ETF佔成交量一半。」→ 新聞卡未提及外資買超342億元或ETF成交量。；建議：刪除此句或改為僅引用台積電ADR跌超4%。
-- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素。」→ 新聞卡未提及外資11月賣超或AI多頭。；建議：刪除此句或改為『外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。』
-- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例。」→ 新聞卡未提及美股11月大幅下跌、企業高層抄底或18個月新高。；建議：刪除此句或改為『輝達下殺近8%[[2026-12-04-nvidia-adr-drop]]。』
-- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價。」→ 新聞卡未提及外資加碼83億元或股價推升。；建議：刪除此句或改為『外資翻空台積電，失血逾154億元[[2026-12-04-tsmc-outflow]]。』
+- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素。」→ 新聞卡未提及外資11月賣超或AI多頭。；建議：刪除此句或改為『外資翻空台積電，失血逾154億元「2026-12-04-tsmc-outflow」。』
+- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例。」→ 新聞卡未提及美股11月大幅下跌、企業高層抄底或18個月新高。；建議：刪除此句或改為『輝達下殺近8%「2026-12-04-nvidia-adr-drop」。』
+- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價。」→ 新聞卡未提及外資加碼83億元或股價推升。；建議：刪除此句或改為『外資翻空台積電，失血逾154億元「2026-12-04-tsmc-outflow」。』
 **程式檢查**：topics/semiconductors-ai：刪掉 1 句沒有來源的句子；companies/nvidia：刪掉 1 句沒有來源的句子；companies/nvidia：沒有可用的句子，保留舊狀態
 
 ## 3. 自動檢查（lint）
 
-- raw/news/2026-12-04-ai-chip-watchlist.md：連結 [[nvda]] 指到不存在的頁面
-- raw/news/2026-12-04-fce-rally.md：連結 [[fce]] 指到不存在的頁面
-- raw/news/2026-12-04-nvidia-adr-drop.md：連結 [[nvda]] 指到不存在的頁面
-- raw/news/2026-12-04-tsmc-outflow.md：連結 [[panasonic]] 指到不存在的頁面
-- raw/news/2026-12-04-tsmc-outflow.md：連結 [[samsung]] 指到不存在的頁面
-- runs/2026-12-05/report.md：連結 [[20」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲[[2026-12-18-ai-chip-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/taiwan-stocks`（state）「外資單日買超342億元，其中ETF佔成交量一半[[2026-11-29-foreign-buy-34」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素[[2026-11-29-foreign-sell-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例[[2026-11-30-us-stock」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
-- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價[[2026-11-29-foreign-buy-ts」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- raw/news/2026-12-04-ai-chip-watchlist.md：連結 「nvda」 指到不存在的頁面
+- raw/news/2026-12-04-fce-rally.md：連結 「fce」 指到不存在的頁面
+- raw/news/2026-12-04-nvidia-adr-drop.md：連結 「nvda」 指到不存在的頁面
+- raw/news/2026-12-04-tsmc-outflow.md：連結 「panasonic」 指到不存在的頁面
+- raw/news/2026-12-04-tsmc-outflow.md：連結 「samsung」 指到不存在的頁面
+- runs/2026-12-05/report.md：連結 「20」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲「2026-12-18-ai-chip-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/taiwan-stocks`（state）「外資單日買超342億元，其中ETF佔成交量一半「2026-11-29-foreign-buy-34」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/taiwan-stocks`（state）「外資11月賣超創新高，法人指出AI多頭是關鍵因素「2026-11-29-foreign-sell-」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `topics/us-stocks`（state）「美股11月大幅下跌，企業高層逆勢抄底，創下18個月新高比例「2026-11-30-us-stock」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
+- `companies/tsmc`（state）「外資在台積電加碼83億元，外資買超持續推升股價「2026-11-29-foreign-buy-ts」→ 引用的 slug 不存在於新聞卡中；建議：移除或替換為存在的 slug
 **第 2 輪：退回**
-- `topics/fed-rates`（state）「市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月加息一次[[2026-12-04-fed-ex」→ 引用的新聞卡標題為『聯準會預計12月加息，投資者需調整投資策略』，並未說明聖誕節前後是否會再升息，且句子中加入了『聖誕節前後再度升息』的內容未在新聞卡中支持。；建議：改為『市場預期美聯儲可能在12月加息一次[[2026-12-04-fed-expected-rate-hike]] 指到不存在的頁面
-- runs/2026-12-05/report.md：連結 [[2026-12-04-fed-rate-for」→ 新聞卡僅提到『聯準會估計升息一碼，市場討論標普500是否能持續上漲』，未提及銀行存放利差或第四季是否升息。；建議：改為『分析師指出聯準會估計升息一碼[[2026-12-04-fed-rate-forecast]] 指到不存在的頁面
-- runs/2026-12-05/report.md：連結 [[2026-12-04-fed-expected-rate-」→ 新聞卡未提及美元走強或新台幣上漲。；建議：刪除此句或改為僅引用升息預期。
+- `topics/fed-rates`（state）「市場預期美聯儲可能在聖誕節前後再度升息，並可能在12月加息一次「2026-12-04-fed-ex」→ 引用的新聞卡標題為『聯準會預計12月加息，投資者需調整投資策略』，並未說明聖誕節前後是否會再升息，且句子中加入了『聖誕節前後再度升息』的內容未在新聞卡中支持。；建議：改為『市場預期美聯儲可能在12月加息一次「2026-12-04-fed-expected-rate-hike」 指到不存在的頁面
+- runs/2026-12-05/report.md：連結 「2026-12-04-fed-rate-for」→ 新聞卡僅提到『聯準會估計升息一碼，市場討論標普500是否能持續上漲』，未提及銀行存放利差或第四季是否升息。；建議：改為『分析師指出聯準會估計升息一碼「2026-12-04-fed-rate-forecast」 指到不存在的頁面
+- runs/2026-12-05/report.md：連結 「2026-12-04-fed-expected-rate-」→ 新聞卡未提及美元走強或新台幣上漲。；建議：刪除此句或改為僅引用升息預期。
 - `topics/semiconductors-ai`（state）「截至今日，市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降。」→ 新聞卡僅提到台積電美國第5廠動土與A14製程，未提及CoWoS需求或輝達、Google。；建議：刪除此句或改為『截至今日，市場關注台積電美國第5廠動土。』
-- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲。」→ 新聞卡僅說明投資者可關注3家AI晶片股，未提及股票表現或納斯達克指數。；建議：改為『AI 晶片相關股票表現強勁[[2026-12-04-ai-chip-watchlist]] 指到不存在的頁面
+- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲。」→ 新聞卡僅說明投資者可關注3家AI晶片股，未提及股票表現或納斯達克指數。；建議：改為『AI 晶片相關股票表現強勁「2026-12-04-ai-chip-watchlist」 指到不存在的頁面
 
 ## 4. 工具呼叫（Tool Use）
 

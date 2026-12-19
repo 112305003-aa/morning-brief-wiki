@@ -27,9 +27,9 @@ summary: ✅ 已發布｜候選 84 則 → 早報 10 則
 ## 2. 審查（Reflection）
 
 **第 1 輪：退回**
-- `companies/nvidia`（state）「黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，可能影響 NVIDIA 股價走勢[[2」→ 引用的 slug 2026-12-05-nvidia-ceo 未在新聞卡中提供，無法驗證內容。；建議：刪除或替換為已存在的新聞卡 slug，或提供相應新聞卡以支持此句子。
+- `companies/nvidia`（state）「黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度，可能影響 NVIDIA 股價走勢「2」→ 引用的 slug 2026-12-05-nvidia-ceo 未在新聞卡中提供，無法驗證內容。；建議：刪除或替換為已存在的新聞卡 slug，或提供相應新聞卡以支持此句子。
 **第 2 輪：退回**
-- `companies/tsmc`（state）「外資持續加碼買進台積電，外資買超推升股價，並在AI訂單強勁的背景下加碼投資[[2026-12-12-」→ The referenced news only reports AI orders and supply constraints; it does not mention external investors buying or stock price support. The sentence adds unsupported claims.；建議：Remove the unsupported claims or add a separate sentence citing a news card that actually reports external investment activity.
+- `companies/tsmc`（state）「外資持續加碼買進台積電，外資買超推升股價，並在AI訂單強勁的背景下加碼投資「2026-12-12-」→ The referenced news only reports AI orders and supply constraints; it does not mention external investors buying or stock price support. The sentence adds unsupported claims.；建議：Remove the unsupported claims or add a separate sentence citing a news card that actually reports external investment activity.
 **程式檢查**：companies/nvidia：刪掉 1 句沒有來源的句子；companies/nvidia：沒有可用的句子，保留舊狀態
 
 ## 3. 自動檢查（lint）

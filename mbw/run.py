@@ -51,13 +51,16 @@ def backfill(days=21, until=None, llm=None, fake=False, log=print, fetch=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["init", "day", "backfill", "build", "lint"])
+    ap.add_argument("cmd", choices=["init", "day", "backfill", "build", "lint", "repair"])
     ap.add_argument("--date")
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--fake", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "init":
         wiki.init(); wiki.build(); print("已建立主題頁與公司頁")
+    elif a.cmd == "repair":
+        for n in wiki.repair():
+            print(n)
     elif a.cmd == "build":
         print(wiki.build())
     elif a.cmd == "lint":

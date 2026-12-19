@@ -2,7 +2,7 @@
 title: 半導體與 AI
 type: topic
 summary: 晶片供應鏈、AI 需求、出口管制
-updated: 2026-12-12
+updated: 2026-12-18
 news_count: 11
 ---
 
@@ -12,6 +12,8 @@ news_count: 11
 
 ## 時間軸
 
+- 2026-12-18｜小摩下調台積電 CoWoS 需求預測，指出輝達與 Google 相關產品供應受限（[[2026-12-18-moodys-cuts-tsmc-demand]]）
+- 2026-12-18｜AI 晶片相關股票表現強勁，推升納斯達克指數（[[2026-12-18-ai-chip-stocks-rebound]]）
 - 2026-12-12｜台積電AI訂單沒煞車，3奈米、CoWoS產能供不應求，投顧喊目標價3300元（[[2026-12-12-tsmc-ai-order]]）
 - 2026-12-12｜Anthropic上市全解析，Claude母公司賺多少，台積電入股原因（[[2026-12-12-anthropic-tsmc]]）
 - 2026-12-10｜AI融資疑慮再起，美股四大指數收黑 1211（[[2026-12-10-us-stocks-black-1211]]）
@@ -21,8 +23,6 @@ news_count: 11
 - 2026-12-05｜台積電美國第5廠正式動土（[[2026-12-05-tsmc-us-factory]]）
 - 2026-12-05｜OpenAI營收不及預期，費半重挫逾6%（[[2026-12-05-openai-revenue]]）
 - 2026-11-30｜大摩指出台積電等10檔半導體股修正已結束，市場有望進入牛市（[[2026-11-30-damodaran-semiconductor-bull]]）
-- 2026-12-18｜小摩下調台積電 CoWoS 需求預測，指出輝達與 Google 相關產品供應受限（[[2026-12-18-moodys-cuts-tsmc-demand]]）
-- 2026-12-18｜AI 晶片相關股票表現強勁，推升納斯達克指數（[[2026-12-18-ai-chip-stocks-rebound]]）
 
 ## 狀態演變
 

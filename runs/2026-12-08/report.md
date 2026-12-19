@@ -29,8 +29,8 @@ summary: ⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則
 ## 2. 審查（Reflection）
 
 **第 1 輪：退回**
-- `topics/fed-rates`（state）「市場預期美聯儲12/10將升息1碼，暗示未來仍有加息可能 [[2026-12-07-fed-rate」→ The referenced article is a fact report, not an expectation. The sentence treats it as an expectation.；建議：Rewrite as: "市場預期美聯儲12/10將升息1碼，根據報導暗示未來仍有加息可能 [[2026-12-07-fed-rate-hike]]。"
-- `topics/fed-rates`（state）「此前市場預期聖誕節前後再度升息 [[2026-11-30-christmas-market-fed-」→ The slug [[2026-11-30-christmas-market-fed-rate-forecast]] does not exist in the provided news cards.；建議：Remove the reference or add the missing news card.
+- `topics/fed-rates`（state）「市場預期美聯儲12/10將升息1碼，暗示未來仍有加息可能 「2026-12-07-fed-rate」→ The referenced article is a fact report, not an expectation. The sentence treats it as an expectation.；建議：Rewrite as: "市場預期美聯儲12/10將升息1碼，根據報導暗示未來仍有加息可能 「2026-12-07-fed-rate-hike」。"
+- `topics/fed-rates`（state）「此前市場預期聖誕節前後再度升息 「2026-11-30-christmas-market-fed-」→ The slug [[2026-11-30-christmas-market-fed-rate-forecast]] does not exist in the provided news cards.；建議：Remove the reference or add the missing news card.
 - `topics/fed-rates`（timeline）「」→ The article is a fact report; the text implies an expectation.；建議：Change to: "聯準會升息關鍵利率，報導指出可能再加息"
 **第 2 輪：退回**
 - `companies/tsmc`（timeline）「外資在台積電加碼83億元，外資買超持續推升股價」→ 引用的新聞卡未提及外資加碼83億元，內容超出新聞卡範圍；建議：改為"台積電股價跌至史上第三大跌點，台股跌至2077點，失守39000點"或刪除未支持的數字
@@ -38,8 +38,8 @@ summary: ⛔ lint 未通過，未發布｜候選 84 則 → 早報 10 則
 
 ## 3. 自動檢查（lint）
 
-- runs/2026-12-08/report.md：連結 [[2026-12-07-fed-rate」→ The referenced article is a fact report, not an expectation. The sentence treats it as an expectation.；建議：Rewrite as: "市場預期美聯儲12/10將升息1碼，根據報導暗示未來仍有加息可能 [[2026-12-07-fed-rate-hike]] 指到不存在的頁面
-- runs/2026-12-08/report.md：連結 [[2026-11-30-christmas-market-fed-」→ The slug [[2026-11-30-christmas-market-fed-rate-forecast]] 指到不存在的頁面
+- runs/2026-12-08/report.md：連結 「2026-12-07-fed-rate」→ The referenced article is a fact report, not an expectation. The sentence treats it as an expectation.；建議：Rewrite as: "市場預期美聯儲12/10將升息1碼，根據報導暗示未來仍有加息可能 「2026-12-07-fed-rate-hike」 指到不存在的頁面
+- runs/2026-12-08/report.md：連結 「2026-11-30-christmas-market-fed-」→ The slug [[2026-11-30-christmas-market-fed-rate-forecast]] 指到不存在的頁面
 
 ## 4. 工具呼叫（Tool Use）
 

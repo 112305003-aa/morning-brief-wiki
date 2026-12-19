@@ -10,7 +10,7 @@ equity: 4
 score: 8
 rank: 6
 topics: [fed-rates, us-stocks, taiwan-stocks]
-companies: [msft, tsm]
+companies: [msft, tsmc]
 summary: Fed升息1碼，美光飆11％
 ---
 
@@ -31,4 +31,4 @@ Fed升息1碼，美光飆11％
 
 ## 寫進了哪些頁面
 
-[[fed-rates]]、[[us-stocks]]、[[taiwan-stocks]]、[[msft]]、[[tsm]]
+[[fed-rates]]、[[us-stocks]]、[[taiwan-stocks]]、[[msft]]、[[tsmc]]

@@ -2,7 +2,7 @@
 title: 美國通膨
 type: topic
 summary: CPI、PCE、PPI 與物價預期
-updated: 2026-12-10
+updated: 2026-12-18
 news_count: 4
 ---
 
@@ -12,10 +12,10 @@ news_count: 4
 
 ## 時間軸
 
+- 2026-12-18｜CBO 公布 2026 年美國 GDP 成長與利率走向的預測（[[2026-12-18-cbo-gdp-interest-projections]]）
 - 2026-12-10｜美聯準會升息以抑制通膨（[[2026-12-10-fed-hike-1-code]]）
 - 2026-12-10｜美國通膨壓力影響台灣央行政策（[[2026-12-10-fed-hike-taiwan-pressure]]）
 - 2026-11-29｜美國公布不含能源與商品的核心CPI指標（[[2026-11-29-core-cpi-release]]）
-- 2026-12-18｜CBO 公布 2026 年美國 GDP 成長與利率走向的預測（[[2026-12-18-cbo-gdp-interest-projections]]）
 
 ## 狀態演變
 

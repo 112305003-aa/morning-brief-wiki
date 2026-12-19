@@ -189,3 +189,82 @@ def lint(only_files=None):
     return {"errors": errors, "warnings": warnings,
             "stats": {"statements": total, "sourced": sourced,
                       "sourced_ratio": round(sourced / total, 3) if total else None}}
+
+
+# ---------------------------------------------------------------- repair
+def safe_links(text, known):
+    """保留指到存在頁面的 [[連結]]；其餘（含被截斷的）改成「…」純文字。"""
+    keep = []
+
+    def hold(m):
+        if m.group(1) in known:
+            keep.append(m.group(0))
+            return f"\u0000{len(keep) - 1}\u0000"
+        return "「" + m.group(1) + "」"
+    text = re.sub(r"\[\[([a-z0-9-]+)(?:\|[^\]\[]*)?\]\]", hold, text)
+    text = text.replace("[[", "「").replace("]]", "」")
+    return re.sub(r"\u0000(\d+)\u0000", lambda m: keep[int(m.group(1))], text)
+
+
+def merge_company(old, new):
+    """把公司頁 old 合併進 new，並把所有 [[old]] 改成 [[new]]。"""
+    po, pn = ROOT / "wiki/companies" / f"{old}.md", ROOT / "wiki/companies" / f"{new}.md"
+    if not po.exists():
+        return False
+    mo, bo = parse(po.read_text(encoding="utf-8"))
+    if pn.exists():
+        mn, bn = parse(pn.read_text(encoding="utf-8"))
+    else:
+        mn, bn = mo, bo
+    so, sn = sections(bo), sections(bn)
+    lines = [l for l in (sn.get("時間軸", "") + "\n" + so.get("時間軸", "")).splitlines() if l.strip()]
+    sn["時間軸"] = "\n".join(dict.fromkeys(lines))
+    if sn.get("最新狀態", EMPTY_STATE).strip() in ("", EMPTY_STATE):
+        sn["最新狀態"] = so.get("最新狀態", EMPTY_STATE)
+    from .pages import join_sections
+    pn.write_text(dump(mn, join_sections(sn)), encoding="utf-8")
+    po.unlink()
+    for folder in ["raw/news", "briefs", "wiki/topics", "wiki/companies", "runs"]:
+        for f in (ROOT / folder).rglob("*.md"):
+            t = f.read_text(encoding="utf-8")
+            t2 = re.sub(rf"\[\[{re.escape(old)}(\|[^\]]*)?\]\]", lambda m: f"[[{new}{m.group(1) or ''}]]", t)
+            t2 = re.sub(rf"(companies: \[.*?)\b{re.escape(old)}\b", rf"\g<1>{new}", t2)
+            if t2 != t:
+                f.write_text(t2, encoding="utf-8")
+    return True
+
+
+def repair():
+    """整理既有資料：合併重複公司頁、時間軸依日期排序、重算 updated／news_count、清掉執行紀錄裡的壞連結。"""
+    from .config import COMPANY_ALIASES
+    from .pages import join_sections
+    notes = []
+    for old in [p.stem for p in (ROOT / "wiki/companies").glob("*.md")]:
+        new = COMPANY_ALIASES.get(old)
+        if new and new != old and merge_company(old, new):
+            notes.append(f"合併公司頁 {old} → {new}")
+    for folder in ["wiki/topics", "wiki/companies"]:
+        for f in (ROOT / folder).glob("*.md"):
+            meta, body = parse(f.read_text(encoding="utf-8"))
+            secs = sections(body)
+            lines = [l.strip() for l in secs.get("時間軸", "").splitlines() if l.strip()]
+            lines = sorted(dict.fromkeys(lines), key=lambda l: l[2:12], reverse=True)
+            lines = [re.sub(r" 預期（\[\[", "（預期）（[[", l) for l in lines]
+            secs["時間軸"] = "\n".join(lines)
+            dates = [l[2:12] for l in lines if TIMELINE_RE.match(l)]
+            meta["updated"] = max(dates) if dates else meta.get("updated", "-")
+            meta["news_count"] = len(lines)
+            new_text = dump(meta, join_sections(secs))
+            if new_text != f.read_text(encoding="utf-8"):
+                f.write_text(new_text, encoding="utf-8")
+                notes.append(f"整理 {f.relative_to(ROOT)}")
+    known = {p["slug"] for p in all_pages()}
+    for f in (ROOT / "runs").glob("*/report.md"):
+        t = f.read_text(encoding="utf-8")
+        meta, body = parse(t)
+        body2 = safe_links(body, known)
+        if body2 != body:
+            f.write_text(dump(meta, body2), encoding="utf-8")
+            notes.append(f"清理 {f.relative_to(ROOT)}")
+    build()
+    return notes

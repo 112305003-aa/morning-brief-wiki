@@ -63,7 +63,7 @@ SEED_COMPANIES = {
 COMPANY_ALIASES = {
     "nvda": "nvidia", "nvidia-corp": "nvidia", "nvidia-corporation": "nvidia", "輝達": "nvidia",
     "tsm": "tsmc", "2330": "tsmc", "taiwan-semiconductor": "tsmc", "台積電": "tsmc",
-    "aapl": "apple", "msft": "microsoft", "googl": "alphabet", "goog": "alphabet", "google": "alphabet",
+    "aapl": "apple", "microsoft": "msft", "googl": "google", "goog": "google", "alphabet": "google",
     "amzn": "amazon", "meta-platforms": "meta", "tsla": "tesla", "amd-inc": "amd", "avgo": "broadcom",
     "2317": "foxconn", "hon-hai": "foxconn", "鴻海": "foxconn", "2454": "mediatek", "聯發科": "mediatek",
 }

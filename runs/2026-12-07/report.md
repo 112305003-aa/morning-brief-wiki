@@ -27,25 +27,25 @@ summary: ⛔ lint 未通過，未發布｜候選 83 則 → 早報 8 則
 ## 2. 審查（Reflection）
 
 **第 1 輪：退回**
-- `topics/taiwan-stocks`（state）「外資今日仍持續買超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-fore」→ The referenced news card reports 外資賣超107億, not 買超. The sentence incorrectly states that 外資買超.；建議：改為『外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-foreign-traders-sell-107b]]。』
+- `topics/taiwan-stocks`（state）「外資今日仍持續買超，ETF成交量占一半，顯示投資者對台股仍抱持信心「2026-12-06-fore」→ The referenced news card reports 外資賣超107億, not 買超. The sentence incorrectly states that 外資買超.；建議：改為『外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心「2026-12-06-foreign-traders-sell-107b」。』
 **第 2 輪：退回**
-- `topics/taiwan-stocks`（state）「外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-fore」→ 引用的新聞卡未提及ETF成交量占一半，屬於超出新聞卡內容。；建議：移除「ETF成交量占一半」或改為僅引用已證實的賣超數字。
-- `topics/taiwan-stocks`（state）「市場預期台股短期內仍可能因外資流入而支撐，但需警惕法人賣超帶來的壓力[[2026-12-06-thr」→ 新聞卡為事實報導，未表達預期，且未提及外資流入支撐。；建議：改寫為事實陳述，例如「市場觀察到外資流入可能支撐台股，但法人賣超仍帶來壓力」或移除預期語句。
+- `topics/taiwan-stocks`（state）「外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心「2026-12-06-fore」→ 引用的新聞卡未提及ETF成交量占一半，屬於超出新聞卡內容。；建議：移除「ETF成交量占一半」或改為僅引用已證實的賣超數字。
+- `topics/taiwan-stocks`（state）「市場預期台股短期內仍可能因外資流入而支撐，但需警惕法人賣超帶來的壓力「2026-12-06-thr」→ 新聞卡為事實報導，未表達預期，且未提及外資流入支撐。；建議：改寫為事實陳述，例如「市場觀察到外資流入可能支撐台股，但法人賣超仍帶來壓力」或移除預期語句。
 - `topics/fed-rates`（state）「⚠️ 預期轉變：原本市場預期美聯儲在聖誕節前後可能再度升息，但近期降息預期提前到明年下半年，顯示政策」→ 引用的 slug 不在新聞卡列表，無法驗證。；建議：使用已存在的新聞卡 slug 或刪除該引用。
-- `topics/fed-rates`（state）「分析師指出若第四季不再升息，銀行存放利差將持續擴大，進一步影響金融市場[[2026-12-05-ba」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
-- `topics/fed-rates`（state）「美元因升息預期走強，帶動新台幣小幅上漲，顯示匯率仍受利率預期影響[[2026-12-05-fed-r」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
+- `topics/fed-rates`（state）「分析師指出若第四季不再升息，銀行存放利差將持續擴大，進一步影響金融市場「2026-12-05-ba」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
+- `topics/fed-rates`（state）「美元因升息預期走強，帶動新台幣小幅上漲，顯示匯率仍受利率預期影響「2026-12-05-fed-r」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
 - `topics/semiconductors-ai`（state）「市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降，可能影響其營收表」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
-- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，推升納斯達克指數，顯示投資者對 AI 產業仍保持熱情[[2026-」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
-- `topics/us-stocks`（state）「企業高層仍在逆勢抄底，創下18個月新高比例，顯示長期投資者對美股仍持樂觀態度[[2026-11-30」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
-- `topics/us-stocks`（state）「美股四大指數今日全數走低，特斯拉、輝達及台積電ADR均下跌，市場情緒短暫轉為負面[[2026-12-」→ 新聞卡未提及輝達及台積電ADR下跌，屬於超出新聞卡內容。；建議：改寫為僅包含已證實的特斯拉跌幅，或補充正確的輝達與台積電ADR資訊。
+- `topics/semiconductors-ai`（state）「同時，AI 晶片相關股票表現強勁，推升納斯達克指數，顯示投資者對 AI 產業仍保持熱情「2026-」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
+- `topics/us-stocks`（state）「企業高層仍在逆勢抄底，創下18個月新高比例，顯示長期投資者對美股仍持樂觀態度「2026-11-30」→ 引用的 slug 不在新聞卡列表。；建議：使用正確的新聞卡 slug 或刪除該引用。
+- `topics/us-stocks`（state）「美股四大指數今日全數走低，特斯拉、輝達及台積電ADR均下跌，市場情緒短暫轉為負面「2026-12-」→ 新聞卡未提及輝達及台積電ADR下跌，屬於超出新聞卡內容。；建議：改寫為僅包含已證實的特斯拉跌幅，或補充正確的輝達與台積電ADR資訊。
 **程式檢查**：topics/fed-rates：移除 2 個不存在的連結；topics/fed-rates：刪掉 2 句沒有來源的句子
 
 ## 3. 自動檢查（lint）
 
-- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 [[tsla]] 指到不存在的頁面
-- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 [[nvda]] 指到不存在的頁面
-- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 [[tsec]] 指到不存在的頁面
-- runs/2026-12-07/report.md：連結 [[2026-12-06-fore」→ The referenced news card reports 外資賣超107億, not 買超. The sentence incorrectly states that 外資買超.；建議：改為『外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心[[2026-12-06-foreign-traders-sell-107b]] 指到不存在的頁面
+- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 「tsla」 指到不存在的頁面
+- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 「nvda」 指到不存在的頁面
+- raw/news/2026-12-06-tech-stocks-sell-off.md：連結 「tsec」 指到不存在的頁面
+- runs/2026-12-07/report.md：連結 「2026-12-06-fore」→ The referenced news card reports 外資賣超107億, not 買超. The sentence incorrectly states that 外資買超.；建議：改為『外資今日仍持續賣超，ETF成交量占一半，顯示投資者對台股仍抱持信心「2026-12-06-foreign-traders-sell-107b」 指到不存在的頁面
 
 ## 4. 工具呼叫（Tool Use）
 

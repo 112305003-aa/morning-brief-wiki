@@ -30,15 +30,15 @@ summary: ✅ 已發布｜候選 84 則 → 早報 10 則
 ## 2. 審查（Reflection）
 
 **第 1 輪：退回**
-- `topics/fed-rates`（state）「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動[[2026-12-05-us-rat」→ status is expectation but sentence treats it as fact；建議：將句子改為「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動。」
-- `topics/fed-rates`（state）「分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益[[2026-12-05-us-」→ status is expectation but sentence treats it as fact；建議：將句子改為「分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益。」
-- `topics/fed-rates`（state）「同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策[[2026-12-05-trump」→ status is opinion but sentence treats it as fact；建議：將句子改為「同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策。」
-- `topics/taiwan-stocks`（state）「台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱[[2026-12-0」→ status is fact but sentence uses future tense "今日大幅下跌" implying future; should be past tense；建議：將句子改為「台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱。」
-- `topics/taiwan-stocks`（state）「外資在前一個交易日已大量買進台積電，然而今日跌勢仍使其股價受挫[[2026-12-05-tsmc-d」→ status is fact but sentence uses future tense "今日跌勢"; should be past tense；建議：將句子改為「外資在前一個交易日已大量買進台積電，然而昨日跌勢仍使其股價受挫。」
+- `topics/fed-rates`（state）「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動「2026-12-05-us-rat」→ status is expectation but sentence treats it as fact；建議：將句子改為「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動。」
+- `topics/fed-rates`（state）「分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益「2026-12-05-us-」→ status is expectation but sentence treats it as fact；建議：將句子改為「分析師指出，若美國降息，美元走弱將進一步推升新台幣，並可能使台股受益。」
+- `topics/fed-rates`（state）「同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策「2026-12-05-trump」→ status is opinion but sentence treats it as fact；建議：將句子改為「同時，特朗普批評聯準會預期升息，暗示政治壓力可能影響貨幣政策決策。」
+- `topics/taiwan-stocks`（state）「台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱「2026-12-0」→ status is fact but sentence uses future tense "今日大幅下跌" implying future; should be past tense；建議：將句子改為「台股今日大幅下跌，跌幅達2077點，台積電亦重挫120元，導致市場情緒急劇轉弱。」
+- `topics/taiwan-stocks`（state）「外資在前一個交易日已大量買進台積電，然而今日跌勢仍使其股價受挫「2026-12-05-tsmc-d」→ status is fact but sentence uses future tense "今日跌勢"; should be past tense；建議：將句子改為「外資在前一個交易日已大量買進台積電，然而昨日跌勢仍使其股價受挫。」
 - `topics/semiconductors-ai`（state）「市場預期台積電的 CoWoS 需求將因輝達與 Google 相關產品供應受限而下降，進一步影響其營收」→ 引用的新聞 slug 不在新聞卡中；建議：刪除或改為正確的 slug；若無可用新聞，移除引用
-- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲，顯示投資者仍對 AI 產業保持熱情[[2026」→ 引用的新聞 slug 不在新聞卡中；建議：刪除或改為正確的 slug；若無可用新聞，移除引用
-- `topics/us-stocks`（state）「美股延長交易7日上路，可能對台股及台灣投資人產生影響，市場情緒仍保持樂觀[[2026-12-05-u」→ status is fact but sentence uses future tense "可能對台股"; should be past tense；建議：將句子改為「美股延長交易7日上路，對台股及台灣投資人產生影響，市場情緒仍保持樂觀。」
-- `companies/tsmc`（state）「外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價[[202」→ status is fact but sentence使用未來式 "加碼"；應改為過去式；建議：將句子改為「外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價。」
+- `topics/semiconductors-ai`（state）「AI 晶片相關股票表現強勁，帶動納斯達克指數大幅上漲，顯示投資者仍對 AI 產業保持熱情「2026」→ 引用的新聞 slug 不在新聞卡中；建議：刪除或改為正確的 slug；若無可用新聞，移除引用
+- `topics/us-stocks`（state）「美股延長交易7日上路，可能對台股及台灣投資人產生影響，市場情緒仍保持樂觀「2026-12-05-u」→ status is fact but sentence uses future tense "可能對台股"; should be past tense；建議：將句子改為「美股延長交易7日上路，對台股及台灣投資人產生影響，市場情緒仍保持樂觀。」
+- `companies/tsmc`（state）「外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價「202」→ status is fact but sentence使用未來式 "加碼"；應改為過去式；建議：將句子改為「外資在台積電加碼83億元，雖然近期市場對 CoWoS 需求持悲觀態度，但外資買盤仍推升股價。」
 **第 2 輪：退回**
 - `topics/fed-rates`（state）「市場預期美聯儲將於明年下半年提前降息，可能會對美股造成短期波動。分析師指出，若美國降息，美元走弱將進」→ 引用的新聞卡「2026-12-05-us-rate-cut」只說「美國降息提前到明年下半年」，並未提及美元走弱、台股受益或新台幣走強。；建議：刪除或改寫為「市場預期美聯儲將於明年下半年提前降息，可能對美股造成短期波動。」
 **程式檢查**：topics/fed-rates：刪掉 1 句沒有來源的句子；topics/fed-rates：沒有可用的句子，保留舊狀態；topics/taiwan-stocks：刪掉 2 句沒有來源的句子；topics/taiwan-stocks：沒有可用的句子，保留舊狀態；topics/semiconductors-ai：刪掉 2 句沒有來源的句子；topics/semiconductors-ai：沒有可用的句子，保留舊狀態；topics/us-stocks：刪掉 1 句沒有來源的句子；topics/us-stocks：沒有可用的句子，保留舊狀態；companies/tsmc：刪掉 1 句沒有來源的句子；companies/tsmc：沒有可用的句子，保留舊狀態；companies/amd：刪掉 3 句沒有來源的句子；companies/amd：沒有可用的句子，保留舊狀態

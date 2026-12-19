@@ -371,7 +371,9 @@ def precheck(entries, cards):
     notes = []
     for e in entries:
         for t in e["timeline"]:
-            t["text"] = re.sub(r"\s+", " ", re.sub(r"\[\[[^\]]*\]\]|[｜|（）()]", " ", t["text"])).strip(" 。") or by_title(cards, t["news"])
+            txt = re.sub(r"\[\[[^\]]*\]\]|[｜|]", " ", t["text"])
+            txt = re.sub(r"（\s*）|\(\s*\)", "", txt)               # 刪掉連結後留下的空括號
+            t["text"] = re.sub(r"\s+", " ", txt).strip(" 。") or by_title(cards, t["news"])
         st = re.sub(r"^\s*[-*•]\s*", "", e["state"] or "", flags=re.M)
         st = re.sub(r"\s*\n+\s*", "", st)
         dropped = [l for l in links(st) if l not in known and l not in pages_known]
@@ -451,7 +453,8 @@ def apply_page(entry, step, cards_by_slug, news_day):
     # 最新狀態：舊的不直接丟掉，移到「狀態演變」；補跑較舊的日子時不覆蓋較新的狀態
     old_state = secs["最新狀態"].strip()
     prev_upd = meta.get("updated", "-")
-    newer_exists = prev_upd not in ("-", "") and prev_upd > news_day.isoformat()
+    state_date = max(re.findall(r"\[\[(\d{4}-\d{2}-\d{2})-", old_state) or [""])
+    newer_exists = state_date > news_day.isoformat()       # 舊狀態引用的新聞比今天的還新，才不覆蓋
     if entry["state"] and entry["state"] != old_state and not newer_exists:
         if old_state and old_state != wiki.EMPTY_STATE:
             hist = [l for l in secs["狀態演變"].splitlines() if l.strip()]
