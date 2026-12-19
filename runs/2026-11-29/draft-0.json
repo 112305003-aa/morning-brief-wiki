@@ -1,151 +1,139 @@
 [
  {
   "page": "topics/fed-rates",
-  "state": "美聯儲官員暗示將再升息一碼，市場預期通膨升溫將迫使央行維持緊縮[[2026-11-28-fed-hints-another-rate-hike]]。就業市場持續增長，聯儲可能因此維持高利率政策以抑制通膨[[2026-11-28-us-job-growth-feds-watch]]。此前美聯儲已於12月12日再次加息，並暗示未來可能持續收緊貨幣政策[[2026-12-12-fed-raises-rates]]。",
+  "state": "美聯儲於12月12日執行加息並暗示未來可能持續收緊貨幣政策[[2026-12-12-fed-raises-rates]]。市場此前已預期12月決議將升息，且華爾街認為就業數據與利率觀點將是後續考驗[[2026-11-28-fed-dec-hike-tsmc-dividend]]。有分析師指出，輝達被視為「大到不能倒」企業，聯準會政策已成為美股後市關鍵變數[[2026-11-28-nvidia-too-big-fed-policy]]。",
   "timeline": [
    {
-    "news": "2026-11-28-fed-hints-another-rate-hike",
-    "text": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注"
+    "news": "2026-11-28-fed-dec-hike-tsmc-dividend",
+    "text": "市場預期聯準會將於12月9日決議升息"
    },
    {
-    "news": "2026-11-28-us-job-growth-feds-watch",
-    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
-   }
-  ]
- },
- {
-  "page": "topics/us-inflation",
-  "state": "美聯儲官員暗示將再升息一碼，顯示市場預期通膨壓力仍存[[2026-11-28-fed-hints-another-rate-hike]]。就業市場持續增長，聯儲關注通膨或維持緊縮政策[[2026-11-28-us-job-growth-feds-watch]]。此前核心CPI指標顯示通膨壓力仍在，市場持續關注美國通膨走勢[[2026-11-29-core-cpi-release]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-fed-hints-another-rate-hike",
-    "text": "美聯儲官員暗示將再升息一碼，通膨升溫引發市場關注"
+    "news": "2026-11-28-us-jobs-fed-view-volatility",
+    "text": "華爾街預期下周將面對聯準會利率觀點的考驗，市場波動性上升"
    },
    {
-    "news": "2026-11-28-us-job-growth-feds-watch",
-    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
-   }
-  ]
- },
- {
-  "page": "topics/us-jobs",
-  "state": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策[[2026-11-28-us-job-growth-feds-watch]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-us-job-growth-feds-watch",
-    "text": "美國就業市場持續增長，聯儲關注通膨或維持緊縮政策"
-   }
-  ]
- },
- {
-  "page": "topics/us-stocks",
-  "state": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。此前美股估值已飆升至155年罕見高點，聯準會升息引發市場修正疑慮[[2026-12-12-us-stocks-valuation]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-nvidia-ai-stock-rally",
-    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
-   }
-  ]
- },
- {
-  "page": "companies/nvidia",
-  "state": "Nvidia 股價再度上漲，AI 晶片股受零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。此前輝達在夜盤領軍，但60%機構投資人沒興趣[[2026-12-12-nvidia-micron-night-trade]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-nvidia-ai-stock-rally",
-    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
+    "news": "2026-11-28-nvidia-too-big-fed-policy",
+    "text": "市場觀點認為聯準會政策將成為美股後市關鍵變數"
    }
   ]
  },
  {
   "page": "topics/taiwan-stocks",
-  "state": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動[[2026-11-28-taiwan-stock-surge-ai-funds]]。外資賣超 3.5 兆台股，集中在兩檔重點標的[[2026-11-28-foreign-selloff-taiwan-stocks]]。此前台股曾大幅下跌，外資再砍82億，三大法人賣超74.92億元[[2026-12-10-taiwan-stock-3w9]]。",
+  "state": "台股近期大幅波動，12月10日大盤失守關鍵關卡，外資賣超導致台積電與0050遭提款逾3兆[[2026-12-10-taiwan-stock-3w9]]。此前台股曾重返4萬大關，但分析師警告AI估值過高可能引發震盪[[2026-11-28-tw-stock-40k-ai-risk]]。央行透過減發存單穩定匯率，台幣終止連三黑，外資則在賣超近3.5兆後等待AI題材重整[[2026-11-28-tw-cb-stabilize-ntd]]。",
   "timeline": [
    {
-    "news": "2026-11-28-taiwan-stock-surge-ai-funds",
-    "text": "台股狂噴 927 點重返 4 萬大關，AI 資金或再掀波動"
+    "news": "2026-11-28-tw-stock-40k-ai-risk",
+    "text": "台股大漲重返4萬點，分析師警告AI估值過高可能引發下一波震盪"
    },
    {
-    "news": "2026-11-28-foreign-selloff-taiwan-stocks",
-    "text": "外資賣超 3.5 兆台股，集中在兩檔重點標的"
+    "news": "2026-11-28-tw-cb-stabilize-ntd",
+    "text": "央行減發存單2,080億元以穩定匯率，台幣周線終止連續三週下跌"
+   },
+   {
+    "news": "2026-11-28-foreign-sell-taiwan-ai-reset",
+    "text": "外資今年賣超台股近3.5兆元，市場等待AI題材重整後再進攻"
    }
   ]
  },
  {
   "page": "topics/semiconductors-ai",
-  "state": "台積電 A14 製程已就緒，預計 2028 年下半年量產 1.4 奈米晶片[[2026-11-28-tsmc-a14-ready-2028]]。Nvidia 股價再度上漲，顯示 AI 晶片股持續受到零售投資者關注[[2026-11-28-nvidia-ai-stock-rally]]。台積電 AI 訂單依然強勁，3 奈米與 CoWoS 產能供不應求，投顧目標價上調至 3300 元[[2026-12-12-tsmc-ai-order]]。",
+  "state": "台積電AI訂單強勁，3奈米與CoWoS產能供不應求，投顧上調目標價至3300元[[2026-12-12-tsmc-ai-order]]。台積電A14製程已就緒，1.4奈米晶片預計2028下半年量產[[2026-11-28-tsmc-a14-14nm-2028]]。市場觀點認為，輝達作為「大到不能倒」企業，其表現與聯準會政策將決定後市走向[[2026-11-28-nvidia-too-big-fed-policy]]。",
   "timeline": [
    {
-    "news": "2026-11-28-tsmc-a14-ready-2028",
-    "text": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產"
+    "news": "2026-11-28-tsmc-a14-14nm-2028",
+    "text": "台積電A14製程就緒，1.4奈米晶片設計啟動，預計2028下半年量產"
    },
    {
-    "news": "2026-11-28-nvidia-ai-stock-rally",
-    "text": "Nvidia股價再度上漲，AI晶片股受零售投資者關注"
-   }
-  ]
- },
- {
-  "page": "companies/tsmc",
-  "state": "台積電 A14 製程已就緒，預計 2028 年下半年量產 1.4 奈米晶片[[2026-11-28-tsmc-a14-ready-2028]]。市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。外資持續加碼買進台積電，並在 AI 訂單強勁的背景下加碼投資[[2026-12-12-tsmc-ai-order]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-tsmc-a14-ready-2028",
-    "text": "台積電 A14 製程就緒，1.4 奈米晶片設計啟動，預計 2028 年下半年量產"
+    "news": "2026-11-28-nvidia-too-big-fed-policy",
+    "text": "輝達被視為「大到不能倒」企業，聯準會政策成為美股後市關鍵變數"
    },
    {
-    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
-    "text": "台積電除息倒數、聯準會 12 月決議升息、AI 供應鏈雙法說"
-   }
-  ]
- },
- {
-  "page": "companies/delta-electronics",
-  "state": "市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。台達電預計與廣達同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
-    "text": "台達電與廣達同步出招"
-   }
-  ]
- },
- {
-  "page": "companies/quanta-computing",
-  "state": "市場關注台積電除息倒數、聯準會 12 月決議升息及 AI 供應鏈法說等後續發展[[2026-11-28-tsmc-dividend-fed-rate-ai]]。廣達預計與台達電同步在 AI 供應鏈法說中出招[[2026-11-28-tsmc-dividend-fed-rate-ai]]。",
-  "timeline": [
-   {
-    "news": "2026-11-28-tsmc-dividend-fed-rate-ai",
-    "text": "台達電與廣達同步出招"
+    "news": "2026-11-28-dollar-strong-ai-trade",
+    "text": "美元因美國數據與AI交易焦點，創下7月以來最強月漲幅"
    }
   ]
  },
  {
   "page": "topics/oil-energy",
-  "state": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅[[2026-11-28-oil-prices-wait-opec-decision]]。受中東油輪襲擊影響，油價預計本週上漲[[2026-12-18-oil-price-raises-on-attacks]]。此前油價創新高曾推動新英格蘭熱泵需求[[2026-11-29-oil-price-heat-pumps]]。",
+  "state": "OPEC延後2027年產量目標，加上伊朗戰爭不確定性，導致油價隔夜上漲[[2026-11-28-opec-delay-iran-war-oil]]。受中東油輪襲擊影響，市場預計本週油價將進一步上漲[[2026-12-18-oil-price-raises-on-attacks]]。此前油價創新高已推動新英格蘭地區熱泵需求增加[[2026-11-29-oil-price-heat-pumps]]。",
   "timeline": [
    {
-    "news": "2026-11-28-oil-prices-wait-opec-decision",
-    "text": "油價下跌，市場等待 OPEC+ 決策，布倫特創十一月首週漲幅"
+    "news": "2026-11-28-opec-delay-iran-war-oil",
+    "text": "OPEC延後2027年產量目標，伊朗戰爭不確定性導致油價隔夜上漲"
    }
   ]
  },
  {
-  "page": "topics/treasury-yields",
-  "state": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。分析師認為 CD 與國庫券的收益率比較仍具吸引力，投資者可依需求選擇較佳工具[[2026-11-29-cd-vs-tb-yield]]。市場預期全球利率緊縮將持續，使國銀存放利差進一步擴大[[2026-11-29-global-rate-tightening]]。",
+  "page": "topics/us-jobs",
+  "state": "華爾街預計下周將面對就業數據與聯準會利率觀點的考驗[[2026-11-28-us-jobs-fed-view-volatility]]。市場預期這些數據將影響波動性，目前尚無最新就業數據發布[[2026-11-28-us-jobs-fed-view-volatility]]。",
   "timeline": [
    {
-    "news": "2026-11-28-central-bank-reduces-cd-2080b",
-    "text": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑"
+    "news": "2026-11-28-us-jobs-fed-view-volatility",
+    "text": "華爾街預期下周將面對就業數據的考驗，市場波動性上升"
    }
   ]
  },
  {
-  "page": "topics/tw-central-bank",
-  "state": "央行透過減發 2,080 億元存單來穩定匯率，帶動台幣周線止跌並結束連三黑[[2026-11-28-central-bank-reduces-cd-2080b]]。學者認為若央行明年升息，弱勢族群將面臨更大財務壓力[[2026-11-30-rate-hike-weak-groups-impact]]。",
+  "page": "topics/us-stocks",
+  "state": "美股估值已飆升至155年罕見高點，聯準會升息引發市場修正疑慮[[2026-12-12-us-stocks-valuation]]。美元因美國數據與AI交易焦點，創下7月以來最強月漲幅[[2026-11-28-dollar-strong-ai-trade]]。夜盤交易中，輝達與美光領軍，但60%機構投資人未顯興趣[[2026-12-12-nvidia-micron-night-trade]]。",
   "timeline": [
    {
-    "news": "2026-11-28-central-bank-reduces-cd-2080b",
-    "text": "央行穩匯減發存單 2,080 億元，台幣周線止跌三黑"
+    "news": "2026-11-28-dollar-strong-ai-trade",
+    "text": "美元因美國數據與AI交易焦點，創下7月以來最強月漲幅"
+   }
+  ]
+ },
+ {
+  "page": "topics/tariffs-trade",
+  "state": "加拿大與印度宣布減免或消除近乎所有關稅的貿易協議，將對雙方貿易結構產生重大影響[[2026-12-12-canada-india-trade]]。華府方面，由於越南對美貿易逆差超過中國，市場預期美國將準備對過剩產能徵收關稅[[2026-11-28-vietnam-trade-gap-tariffs]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-vietnam-trade-gap-tariffs",
+    "text": "越南對美貿易逆差超過中國，華府準備對過剩產能徵收關稅"
+   }
+  ]
+ },
+ {
+  "page": "companies/tsmc",
+  "state": "台積電A14製程已就緒，1.4奈米晶片設計啟動，預計2028下半年量產[[2026-11-28-tsmc-a14-14nm-2028]]。市場預期聯準會12月決議升息，同時台積電即將除息，這與AI法說會同週登場[[2026-11-28-fed-dec-hike-tsmc-dividend]]。外資持續加碼買進台積電，並在AI訂單強勁的背景下加碼投資[[2026-12-12-tsmc-ai-order]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-fed-dec-hike-tsmc-dividend",
+    "text": "台積電即將除息，台達電與廣達將同日法說"
+   },
+   {
+    "news": "2026-11-28-tsmc-a14-14nm-2028",
+    "text": "台積電A14製程就緒，1.4奈米晶片設計啟動，預計2028下半年量產"
+   }
+  ]
+ },
+ {
+  "page": "companies/nvidia",
+  "state": "有觀點認為輝達已成為「大到不能倒」企業，聯準會政策成為美股後市關鍵變數[[2026-11-28-nvidia-too-big-fed-policy]]。黃仁勳的去留仍由董事會決定，市場對降息能否抑制通膨持觀望態度[[2026-12-05-nvidia-ceo]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-nvidia-too-big-fed-policy",
+    "text": "輝達被視為「大到不能倒」企業，聯準會政策成為美股後市關鍵變數"
+   }
+  ]
+ },
+ {
+  "page": "companies/delta-electronics",
+  "state": "市場預期聯準會12月決議升息，同時台達電與廣達將與台積電除息同週舉行法說會[[2026-11-28-fed-dec-hike-tsmc-dividend]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-fed-dec-hike-tsmc-dividend",
+    "text": "台達電將與台積電除息同日進行法說"
+   }
+  ]
+ },
+ {
+  "page": "companies/quanta-computer",
+  "state": "市場預期聯準會12月決議升息，同時廣達將與台積電除息同週舉行法說會[[2026-11-28-fed-dec-hike-tsmc-dividend]]。",
+  "timeline": [
+   {
+    "news": "2026-11-28-fed-dec-hike-tsmc-dividend",
+    "text": "廣達將與台積電除息同日進行法說"
    }
   ]
  }
