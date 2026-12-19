@@ -19,7 +19,7 @@
 
 | 元件 | 技術 |
 |---|---|
-| 大型語言模型 | aisuite → Groq `openai/gpt-oss-120b`（額度用完自動換 `gpt-oss-20b`、`llama-3.3-70b-versatile`） |
+| 大型語言模型 | aisuite → Groq `openai/gpt-oss-120b`；每日額度用完自動改用 `gpt-oss-20b` → Gemini（Google AI Studio，選填）→ Groq 其他模型 |
 | 新聞收集 | `feedparser` 讀 Google News RSS，用 `after:`／`before:` 日期搜尋，所以可以回補過去的日子 |
 | Agent | 自己寫的流程：Tool Use（工具呼叫都有紀錄）→ Planning（先產計畫）→ Reflection（審查員退回修改） |
 | 知識庫 | Markdown＋`AGENTS.md` 規則＋`mbw/wiki.py`（build、lint） |

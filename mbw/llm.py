@@ -40,14 +40,77 @@ def groq_models():
         return None
 
 
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
+
+
+def gemini_models():
+    """Gemini（Google AI Studio）的 OpenAI 相容介面：列出可用的文字模型，依偏好排序。"""
+    import os
+    import urllib.request
+    key = os.getenv("GEMINI_API_KEY")
+    if not key:
+        return []
+    try:
+        req = urllib.request.Request(f"{GEMINI_BASE}/models", headers={"Authorization": f"Bearer {key}"})
+        ids = [m["id"].split("/")[-1] for m in json.loads(urllib.request.urlopen(req, timeout=15).read()).get("data", [])]
+    except Exception:
+        ids = ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+    skip = ("embedding", "tts", "image", "live", "audio", "aqa", "learnlm", "gemma", "imagen", "veo", "computer", "robotics")
+    ids = [i for i in ids if i.startswith("gemini") and not any(k in i for k in skip)]
+    order = ["flash-lite", "flash", "pro"]          # 免費額度：flash 系列最寬鬆，pro 最少
+    def rank(i):
+        kind = 0 if ("flash" in i and "lite" not in i) else 1 if "lite" in i else 2
+        return (kind, "preview" in i or "exp" in i, -float(re.search(r"(\d+(?:\.\d+)?)", i).group(1)) if re.search(r"\d", i) else 0)
+    return [f"gemini:{i}" for i in sorted(dict.fromkeys(ids), key=rank)][:4]
+
+
+class _Msg:
+    def __init__(self, content):
+        self.content = content
+
+
+class _Choice:
+    def __init__(self, content):
+        self.message = _Msg(content)
+
+
+class _Resp:
+    def __init__(self, data):
+        self.choices = [_Choice(data["choices"][0]["message"].get("content") or "")]
+        u = data.get("usage") or {}
+        self.usage = type("U", (), {"prompt_tokens": u.get("prompt_tokens"), "completion_tokens": u.get("completion_tokens")})()
+
+
+def gemini_chat(model, messages, temperature=0.2, response_format=None, **_):
+    import os
+    import urllib.error
+    import urllib.request
+    body = {"model": model, "messages": messages, "temperature": temperature}
+    if response_format:
+        body["response_format"] = response_format
+    req = urllib.request.Request(f"{GEMINI_BASE}/chat/completions", data=json.dumps(body).encode(),
+                                 headers={"Authorization": f"Bearer {os.getenv('GEMINI_API_KEY')}",
+                                          "Content-Type": "application/json"})
+    try:
+        return _Resp(json.loads(urllib.request.urlopen(req, timeout=180).read()))
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "ignore")[:600]
+        if e.code == 429 and ("PerDay" in detail or "per day" in detail.lower()):
+            raise RuntimeError(f"429 Gemini tokens per day 額度用完：{detail}")
+        raise RuntimeError(f"Error code: {e.code} - {detail}")
+
+
 def pick_models(preferred=None):
     """設定的模型裡，只留 Groq 現在真的有的；再依 FALLBACK_HINTS 補上備援模型。"""
     preferred = list(preferred or MODELS)
+    gem = gemini_models()
     avail = groq_models()
     if not avail:
-        return preferred
+        return preferred + [g for g in gem if g not in preferred]
     ids = [m.split(":", 1)[1] for m in preferred if m.startswith("groq:")]
     chosen = [f"groq:{i}" for i in ids if i in avail]
+    chosen += [m for m in preferred if m.startswith("gemini:")]
+    chosen += [g for g in gem if g not in chosen]          # Groq 的 gpt-oss 用完 → Gemini → 其他 Groq 小模型
     for hint in FALLBACK_HINTS:
         for a in avail:
             if hint in a and f"groq:{a}" not in chosen:
@@ -57,8 +120,11 @@ def pick_models(preferred=None):
 
 class LLM:
     def __init__(self, models=None, reasoning_effort="low", log=print):
-        import aisuite as ai
-        self.client = ai.Client()
+        try:
+            import aisuite as ai
+            self.client = ai.Client()
+        except Exception:
+            self.client = None
         self.models = pick_models(models)
         self.i = 0
         self.reasoning_effort = reasoning_effort
@@ -88,8 +154,12 @@ class LLM:
         for attempt in range(max_retries):
             t0 = time.time()
             try:
-                resp = self.client.chat.completions.create(
-                    model=self.model, messages=messages, temperature=temperature, **self._extra(use_json))
+                if self.model.startswith("gemini:"):
+                    resp = gemini_chat(self.model.split(":", 1)[1], messages, temperature,
+                                       **({"response_format": {"type": "json_object"}} if use_json else {}))
+                else:
+                    resp = self.client.chat.completions.create(
+                        model=self.model, messages=messages, temperature=temperature, **self._extra(use_json))
             except Exception as e:
                 msg = str(e)
                 if "model_not_found" in msg or "decommissioned" in msg or "does not exist" in msg:

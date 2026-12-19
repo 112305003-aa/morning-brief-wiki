@@ -28,10 +28,11 @@ md("""
 **使用前準備**：左側 🔑「密鑰」新增兩個 Secret，並打開「筆記本存取權」：
 - `Groq`：Groq 的 API key（必填）
 - `Github`：GitHub fine-grained token，只給這個 repo 的 Contents 讀寫權限（第 4 部分推回 GitHub 用）
+- `Gemini`（選填）：Google AI Studio 的 API key，Groq 每日額度用完時自動改用 Gemini
 
 > 如果你的密鑰名稱不同，改下面「0. 安裝與設定」第二格的名稱即可。
 
-**模型**：aisuite → Groq `openai/gpt-oss-120b`；每日額度用完會自動改用 `gpt-oss-20b`、`llama-3.3-70b-versatile`。
+**模型**：aisuite → Groq `openai/gpt-oss-120b`；每日額度用完會依序改用 `gpt-oss-20b` → Gemini（有設定時）→ Groq 其他模型。
 """)
 
 md("## 0. 安裝與設定")
@@ -48,6 +49,10 @@ if not os.path.exists(DIR):
 code("""
 from google.colab import userdata
 os.environ["GROQ_API_KEY"] = (userdata.get("Groq") or "").strip()      # ← Colab 密鑰名稱
+try:
+    os.environ["GEMINI_API_KEY"] = (userdata.get("Gemini") or "").strip()   # 選填：Groq 額度用完時的備援
+except Exception:
+    pass
 GH_TOKEN = None
 for name in ("Github", "GitHub", "GH_TOKEN"):           # ← Colab 密鑰名稱（大小寫不同都試）
     try:
@@ -58,6 +63,7 @@ for name in ("Github", "GitHub", "GH_TOKEN"):           # ← Colab 密鑰名稱
         pass
 print("Groq key：", "已設定" if os.environ["GROQ_API_KEY"] else "❌ 沒有設定")
 print("GitHub token：", "已設定" if GH_TOKEN else "沒有（第 4 部分無法推回 GitHub）")
+print("Gemini key（備援）：", "已設定" if os.environ.get("GEMINI_API_KEY") else "沒有（只用 Groq）")
 """)
 
 md("""
