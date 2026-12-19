@@ -130,7 +130,16 @@ class LLM:
                         self.log(f"   ⚠️ 輸入太長，超過 {self.model} 的上限，改用 {self.models[self.i + 1]}")
                         self.i += 1
                         continue
-                    raise ValueError("輸入太長，所有模型都無法處理") from e
+                    # 已經是最後一個模型：把輸入從中間截短（保留開頭的任務說明與結尾的最新資料）再試
+                    m = re.search(r"Limit (\d+), Requested (\d+)", msg)
+                    ratio = min(0.85, int(m.group(1)) / int(m.group(2)) * 0.8) if m else 0.7
+                    u = messages[-1]["content"]
+                    if len(u) < 800:
+                        raise ValueError("輸入太長，所有模型都無法處理") from e
+                    keep = int(len(u) * ratio)
+                    messages = messages[:-1] + [{"role": "user", "content": u[: keep // 3] + "\n……（中間省略）……\n" + u[-(keep - keep // 3):]}]
+                    self.log(f"   ✂️ 輸入超過 {self.model} 的上限，截短到 {keep} 字再試")
+                    continue
                 if "per day" in msg or "TPD" in msg or "RPD" in msg:
                     if self.i + 1 < len(self.models):
                         self.log(f"   ⚠️ {self.model} 今日額度用完，改用 {self.models[self.i + 1]}")

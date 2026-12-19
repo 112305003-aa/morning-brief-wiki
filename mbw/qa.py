@@ -62,7 +62,7 @@ class KB:
             secs = sections(body)
             tl = secs.get("時間軸", "").splitlines()[:25]
             body = f"## 最新狀態\n{secs.get('最新狀態', '')}\n\n## 時間軸（最新 25 則）\n" + "\n".join(tl)
-        return {"slug": p["slug"], "title": p["meta"].get("title"), "type": p["type"], "content": body[:1700]}
+        return {"slug": p["slug"], "title": p["meta"].get("title"), "type": p["type"], "content": body[:1300]}
 
     def search_news(self, query, k=8):
         if not self.news:
@@ -94,10 +94,10 @@ def ask(llm, kb, question, history=None, max_steps=6):
     steps_txt = []          # 每一步的（摘要, 完整結果）
 
     def prompt():
-        # 輸入保持精簡：較早的步驟只留摘要，最近 3 步才放完整結果（各最多 1,800 字）
+        # 輸入保持精簡：較早的步驟只留摘要，最近 2 步才放完整結果（各最多 1,400 字）
         parts = [head]
         for i, (summ, full) in enumerate(steps_txt):
-            parts.append(full if i >= len(steps_txt) - 3 else summ)
+            parts.append(full if i >= len(steps_txt) - 2 else summ)
         return "\n\n".join(parts)
 
     trace = []
@@ -124,7 +124,7 @@ def ask(llm, kb, question, history=None, max_steps=6):
                       "result": (f"{len(result)} 筆" if isinstance(result, list) else
                                  result.get("title") or result.get("error", "") if isinstance(result, dict) else "")})
         call = f"[第 {step + 1} 步] 你呼叫了 {name}({json.dumps(args, ensure_ascii=False)})"
-        full = call + "，結果：\n" + json.dumps(result, ensure_ascii=False)[:1800]
+        full = call + "，結果：\n" + json.dumps(result, ensure_ascii=False)[:1400]
         summ = call + f"（結果已讀過：{trace[-1]['result']}）"
         steps_txt.append((summ, full))
     head += ""
