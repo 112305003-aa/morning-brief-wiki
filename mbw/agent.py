@@ -134,6 +134,21 @@ def _j(obj):
     return json.dumps(obj, ensure_ascii=False)
 
 
+def items(out, key):
+    """模型有時回 {"key": [...]}、有時直接回 [...]，也可能包一層別的名字；一律整理成 dict 的 list。"""
+    if isinstance(out, list):
+        val = out
+    elif isinstance(out, dict):
+        val = out.get(key)
+        if val is None:      # 例如回成 {"result": [...]}：取第一個 list 欄位
+            val = next((v for v in out.values() if isinstance(v, list)), [])
+        if isinstance(val, dict):
+            val = [val]
+    else:
+        val = []
+    return [x for x in (val or []) if isinstance(x, dict)]
+
+
 # ---------------------------------------------------------------- 各階段
 def stage_rank(llm, cands):
     topics = ", ".join(TOPICS)
@@ -142,7 +157,7 @@ def stage_rank(llm, cands):
     out = llm.chat(sys, _j(slim), task="rank")
     ids = {c["id"]: c for c in cands}
     top, used = [], set()
-    for it in out.get("top", []):
+    for it in items(out, "top"):
         if it.get("id") not in ids or it["id"] in used:
             continue
         used.add(it["id"])
@@ -155,7 +170,8 @@ def stage_rank(llm, cands):
             it["status"] = "fact"
         top.append(it)
     top.sort(key=lambda x: -x["score"])
-    return {"top": top[:TOP_N], "merged": out.get("merged", [])}
+    merged = out.get("merged", []) if isinstance(out, dict) else []
+    return {"top": top[:TOP_N], "merged": [m for m in merged if isinstance(m, list)]}
 
 
 def build_cards(top, cands, news_day):
@@ -183,7 +199,7 @@ def stage_plan(llm, cards, existing):
     known = {e["page"] for e in existing}
     by_slug = {c["slug"]: c for c in cards}
     steps, covered = {}, set()
-    for st in out.get("steps", []):
+    for st in items(out, "steps"):
         page = st.get("page", "")
         kind, _, slug = page.partition("/")
         if kind == "topics" and slug not in TOPICS:
@@ -193,7 +209,7 @@ def stage_plan(llm, cards, existing):
         action = "update" if page in known else "create"
         if kind == "topics" and action == "create":
             continue
-        tl = [t for t in st.get("timeline", []) if t.get("news") in by_slug and t.get("text")]
+        tl = [t for t in (st.get("timeline") or []) if isinstance(t, dict) and t.get("news") in by_slug and t.get("text")]
         if not tl:
             continue
         s = steps.setdefault(page, {"page": page, "action": action, "name": st.get("name") or slug,
@@ -202,7 +218,8 @@ def stage_plan(llm, cards, existing):
             if t["news"] not in {x["news"] for x in s["timeline"]}:
                 s["timeline"].append({"news": t["news"], "text": t["text"].strip().rstrip("。")})
                 covered.add(t["news"])
-    skipped = [s for s in out.get("skipped", []) if s.get("news") in by_slug and s["news"] not in covered]
+    skipped = [s for s in (items(out, "skipped") if isinstance(out, dict) and "skipped" in out else [])
+               if s.get("news") in by_slug and s["news"] not in covered]
     # 保底：規劃漏掉的新聞，自動放進它的第一個主題頁
     for c in cards:
         if c["slug"] not in covered and c["slug"] not in {s["news"] for s in skipped}:
@@ -227,8 +244,8 @@ def stage_state(llm, plan, cards, tools):
     states = {}
     for i in range(0, len(jobs), 6):         # 一次最多 6 頁，避免單次輸入太長
         out = llm.chat(STATE_SYS.format(rules=rules("最新狀態的寫法")), _j(jobs[i:i + 6]), task="state")
-        for p in out.get("pages", []):
-            if p.get("page") and p.get("state"):
+        for p in items(out, "pages"):
+            if p.get("page") and isinstance(p.get("state"), str) and p["state"].strip():
                 states[p["page"]] = p["state"].strip()
     entries = []
     for st in plan["steps"]:
@@ -240,7 +257,7 @@ def stage_review(llm, entries, cards):
     view_cards = [{"slug": c["slug"], "標題": c["title_zh"], "重點": c["summary"], "status": c["status"],
                    "原始標題": c["original_title"]} for c in cards]
     out = llm.chat(REVIEW_SYS, _j({"新聞卡": view_cards, "準備寫入": entries}), task="review")
-    issues = [i for i in out.get("issues", []) if i.get("page")]
+    issues = [i for i in items(out, "issues") if i.get("page")]
     verdict = "pass" if not issues else "fail"
     return {"verdict": verdict, "issues": issues}
 
@@ -250,13 +267,14 @@ def stage_revise(llm, entries, review, cards):
     todo = [e for e in entries if e["page"] in bad]
     view_cards = [{"slug": c["slug"], "標題": c["title_zh"], "重點": c["summary"], "status": c["status"]} for c in cards]
     out = llm.chat(REVISE_SYS, _j({"新聞卡": view_cards, "審查意見": review["issues"], "原稿": todo}), task="revise")
-    fixed = {p["page"]: p for p in out.get("pages", []) if p.get("page") in bad}
+    fixed = {p["page"]: p for p in items(out, "pages") if p.get("page") in bad}
     new = []
     for e in entries:
         f = fixed.get(e["page"])
         if f:
-            tl_fix = {t.get("news"): t.get("text") for t in f.get("timeline", []) if t.get("text")}
-            e = {"page": e["page"], "state": (f.get("state") or e["state"]).strip(),
+            tl_fix = {t.get("news"): t.get("text") for t in (f.get("timeline") or []) if isinstance(t, dict) and t.get("text")}
+            new_state = f.get("state") if isinstance(f.get("state"), str) and f["state"].strip() else e["state"]
+            e = {"page": e["page"], "state": new_state.strip(),
                  "timeline": [{"news": t["news"], "text": (tl_fix.get(t["news"]) or t["text"]).strip().rstrip("。")}
                               for t in e["timeline"]]}
         new.append(e)

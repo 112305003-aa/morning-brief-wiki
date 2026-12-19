@@ -95,6 +95,8 @@ def ask(llm, kb, question, history=None, max_steps=6):
              "search_news": kb.search_news, "get_brief": kb.get_brief}
     for step in range(max_steps):
         out = llm.chat(sys, msgs, task="qa")
+        if isinstance(out, list):      # 模型偶爾把 JSON 包成 list
+            out = next((x for x in out if isinstance(x, dict)), {})
         if "answer" in out:
             cites = [c for c in out.get("citations", []) if c in kb.pages]
             cites += [l for l in re.findall(r"\[\[([^\]|]+)", out["answer"]) if l in kb.pages and l not in cites]
@@ -115,6 +117,8 @@ def ask(llm, kb, question, history=None, max_steps=6):
                 + json.dumps(result, ensure_ascii=False)[:6000]
     msgs += "\n\n已經查了很多步，請根據目前查到的內容直接回答（JSON 格式，含 answer 與 citations）。"
     out = llm.chat(sys, msgs, task="qa")
+    if isinstance(out, list):
+        out = next((x for x in out if isinstance(x, dict)), {})
     return out.get("answer", "抱歉，這題我沒能整理出答案。"), out.get("citations", []), trace
 
 
