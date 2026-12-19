@@ -27,7 +27,7 @@ md("""
 
 **使用前準備**：左側 🔑「密鑰」新增兩個 Secret，並打開「筆記本存取權」：
 - `Groq`：Groq 的 API key（必填）
-- `GitHub`：GitHub fine-grained token，只給這個 repo 的 Contents 讀寫權限（第 4 部分推回 GitHub 用）
+- `Github`：GitHub fine-grained token，只給這個 repo 的 Contents 讀寫權限（第 4 部分推回 GitHub 用）
 
 > 如果你的密鑰名稱不同，改下面「0. 安裝與設定」第二格的名稱即可。
 
@@ -48,10 +48,14 @@ if not os.path.exists(DIR):
 code("""
 from google.colab import userdata
 os.environ["GROQ_API_KEY"] = (userdata.get("Groq") or "").strip()      # ← Colab 密鑰名稱
-try:
-    GH_TOKEN = (userdata.get("GitHub") or "").strip()   # ← Colab 密鑰名稱（去掉前後空白與換行）
-except Exception:
-    GH_TOKEN = None
+GH_TOKEN = None
+for name in ("Github", "GitHub", "GH_TOKEN"):           # ← Colab 密鑰名稱（大小寫不同都試）
+    try:
+        GH_TOKEN = (userdata.get(name) or "").strip() or None
+        if GH_TOKEN:
+            break
+    except Exception:
+        pass
 print("Groq key：", "已設定" if os.environ["GROQ_API_KEY"] else "❌ 沒有設定")
 print("GitHub token：", "已設定" if GH_TOKEN else "沒有（第 4 部分無法推回 GitHub）")
 """)
